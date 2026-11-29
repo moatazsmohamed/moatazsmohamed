@@ -64,9 +64,9 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 
 <h2 align="center">🚀 Launchpad · مشاريع تستحق الاستكشاف</h2>
 
-**Real public projects, captured from the live sites.** Every card drifts, sweeps and lifts its caption on its own — click one to open the project.
+**Real public projects, captured from the live sites.** Every card now scrolls through the live site on its own — page by page, with a progress bar and a light sweep — click one to open the project.
 
-**مشاريع منشورة، مأخوذة من مواقعها الحيّة.** كل كارت بيتحرك لوحده — اضغط عليه تفتح المشروع.
+**مشاريع منشورة، مأخوذة من مواقعها الحيّة.** كل كارت بيتصفح الموقع الحي لوحده وينزل بين الأقسام — اضغط عليه تفتح المشروع.
 
 <table>
   <tr>
