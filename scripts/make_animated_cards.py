@@ -123,9 +123,8 @@ PROJECTS = [
          frames=["folio_f0.png", "folio_f2.png", "folio_f3.png", "folio_f4.png"]),
     dict(slug="sanad", name="SANAD", kind="AI ACADEMIC ECOSYSTEM", stack="React · tRPC · Drizzle · Neon", file="sanad_tall.png", dur=18),
     dict(slug="social", name="SOCIAL INTELLIGENCE", kind="ANALYTICS DASHBOARD", stack="React 19 · Supabase · Recharts", file="social_tall.png", dur=18),
-    dict(slug="zakhraf", name="ZAKHRAF", kind="ARABIC DESIGN HOUSE", stack="HTML · CSS · Vanilla JS",
-         frames=["zakhraf_f0.png", "zakhraf_f1.png", "zakhraf_f3.png", "zakhraf_f4.png"]),
-    dict(slug="wood", name="MS WOODWORKS", kind="CLIENT SITE · WOOD ATELIER", stack="Express · PostgreSQL", file="wood_tall.png", dur=18),
+    dict(slug="rahma", name="RAHMA & NOOR", kind="ISLAMIC SADAQA JARIYA · AR", stack="React · PWA · Offline-first",
+         frames=["rahma_f0.png", "rahma_f1.png", "rahma_f2.png"], hold=3.4),
     dict(slug="tasheela", name="TASHEELA", kind="ACCOUNTING & OPS PLATFORM", stack="React · tRPC · Drizzle", file="tasheela_tall.png", dur=10),
 ]
 
