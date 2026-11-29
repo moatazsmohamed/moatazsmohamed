@@ -71,13 +71,13 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 <table>
   <tr>
     <td colspan="2" width="100%" align="center" valign="top">
-      <h3><a href="https://m3t-z.vercel.app/">M3T Portfolio</a></h3>
-      <a href="https://m3t-z.vercel.app/">
-        <img src="./assets/projects/card-m3t.svg" alt="Project card: the M3T portfolio homepage, live screenshot" width="100%" loading="lazy" />
+      <h3><a href="https://moataz.is-a.dev/">Moataz Folio</a></h3>
+      <a href="https://moataz.is-a.dev/">
+        <img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage, live screenshot" width="100%" loading="lazy" />
       </a>
-      <p><strong>My own space · مساحتي الشخصية</strong></p>
-      <p>A bilingual space for my work, journey and the stories behind each build.</p>
-      <p>مساحة ثنائية اللغة لعرض أعمالي ورحلتي وقصص كل مشروع.</p>
+      <p><strong>My new portfolio · البورتفوليو الجديد</strong></p>
+      <p>My personal portfolio: work, services and the stories behind each build.</p>
+      <p>البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.</p>
     </td>
   </tr>
   <tr>
