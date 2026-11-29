@@ -102,26 +102,15 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://zakhraf.vercel.app/">ZAKHRAF · زخرف</a></h3>
-      <a href="https://zakhraf.vercel.app/">
-        <img src="./assets/projects/card-zakhraf.svg" alt="Project card: Zakhraf, an Arabic design house, live screenshot" width="100%" loading="lazy" />
+      <h3><a href="https://rahma-noor.vercel.app/">RAHMA &amp; NOOR · رحمة ونور</a></h3>
+      <a href="https://rahma-noor.vercel.app/">
+        <img src="./assets/projects/card-rahma.svg" alt="Project card: Rahma and Noor, an Islamic sadaqa jariya website, live screenshot" width="100%" loading="lazy" />
       </a>
-      <p><strong>Arabic design house · بيت تصميم عربي</strong></p>
-      <p>An ornamental identity built on Islamic geometry — pattern systems, quiet motion and a bilingual type pairing.</p>
-      <p>هوية زخرفية مبنية على الهندسة الإسلامية: أنماط وحركة هادئة وتناغم طباعي ثنائي اللغة.</p> <code>HTML · CSS · Vanilla JS</code>
+      <p><strong>Sadaqa jariya · صدقة جارية</strong></p>
+      <p>A calm, free, ad-free Islamic site built for the people we pray for: the full Quran, adhkar, duas and a shared khatma, with a private dedication page for anyone you want to remember. Installable and works offline.</p>
+      <p>موقع إسلامي هادئ ومجاني بلا إعلانات: القرآن كاملاً والأذكار والأدعية وختمة جماعية، مع صفحة إهداء خاصة لمن تحب أن تترحم عليه. يُثبَّت كتطبيق ويعمل بدون إنترنت.</p> <code>React · PWA · Offline-first</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://ms-wood-works.vercel.app/">MS Woodworks</a></h3>
-      <a href="https://ms-wood-works.vercel.app/">
-        <img src="./assets/projects/card-wood.svg" alt="Project card: MS Woodworks, a wood atelier website, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>Client site · موقع عميل</strong></p>
-      <p>A workshop site for Mohamed Ismail &amp; Sons — catalogue, gallery and an enquiry flow behind a session-based admin.</p>
-      <p>موقع ورشة محمد إسماعيل وأولاده: كتالوج ومعرض ومسار استفسار مع لوحة إدارة محمية بجلسة.</p> <code>Express · PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
       <h3><a href="https://tasheela.vercel.app/">TASHEELA · تسهيلا</a></h3>
       <a href="https://tasheela.vercel.app/">
         <img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform, live screenshot" width="100%" loading="lazy" />
