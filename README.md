@@ -127,7 +127,51 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
   </tr>
 </table>
 
-**More public code:** [arabic-intl](https://github.com/moatazsmohamed/arabic-intl) · Arabic-first formatting and timezone-safe date utilities built on Intl, zero dependencies. [fullstack-starter](https://github.com/moatazsmohamed/fullstack-starter) · Arabic-first Next.js starter with Prisma, PostgreSQL, tests and CI, published as a template. [warehouse-manager-showcase](https://github.com/moatazsmohamed/warehouse-manager-showcase) · stock-count walkthrough with manager approval and an atomic movement log.
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">🧩 Product showcases · عروض المنتجات</h2>
+
+The source of these two products is private, so each has its own showcase page with real screenshots and a short walkthrough.
+
+كود المنتجين دول خاص، فكل واحد ليه صفحة عرض فيها لقطات حقيقية وشرح مختصر.
+
+- **[NEXO · نِكسو](https://github.com/moatazsmohamed/nexo-showcase)** — a 3D digital-safety game in Egyptian Arabic for children. لعبة أمان رقمي للأطفال بالعامية المصرية.
+- **[Warehouse manager · نظام المخازن](https://github.com/moatazsmohamed/warehouse-manager-showcase)** — an inventory-count walkthrough where every balance change is a recorded movement. جرد خطوة بخطوة وكل تغيير في الرصيد بيتسجّل كحركة.
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">🛠️ Arsenal & Tech Stack</h2>
+
+<div align="center">
+
+<img src="assets/tech-icons.svg" width="460" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase, PostgreSQL, Git, GitHub, Figma, Vite, Vercel"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/React_Native-Expo-000000?style=for-the-badge&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-Auth_%2B_Edge_Functions-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-Relational_Data-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/GSAP-Scroll_Motion-88CE02?style=for-the-badge&logo=greensock&logoColor=white"/>
+<img src="https://img.shields.io/badge/Framer_Motion-Interaction-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</div>
+
+<details>
+  <summary><strong>Engineering details · تفاصيل التنفيذ</strong></summary>
+
+  <h3>How I build</h3>
+  <p>I start with the user journey, define reusable components, and refine interaction details across languages and screen sizes.</p>
+  <p>أبدأ بمسار المستخدم، وأقسم الواجهة إلى مكوّنات قابلة لإعادة الاستخدام، وأراجع التفاعل على أحجام الشاشات المختلفة.</p>
+
+  <ul>
+    <li><strong>Bilingual by design:</strong> Arabic RTL and English LTR navigation, content direction, and responsive layouts.</li>
+    <li><strong>Predictable UI:</strong> clear loading, empty, success, and error states.</li>
+    <li><strong>Connected products:</strong> practical API integration, product data, and auth/session handling.</li>
+    <li><strong>Interaction craft:</strong> purposeful motion, 3D experiences, and clear feedback where the product benefits.</li>
+    <li><strong>Delivery:</strong> source control, deployment, and iterative refinement.</li>
+  </ul>
+</details>
 
 <img src="assets/divider.svg" width="100%"/>
 
