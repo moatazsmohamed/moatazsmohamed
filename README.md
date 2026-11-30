@@ -40,7 +40,7 @@
 </div>
 
 <p align="center">
-I build Arabic-first interfaces — React and Next.js on the front, Supabase and PostgreSQL underneath, and a stubborn attention to how a page reads once the text starts running right-to-left. Six of those products are live right now: an academic ecosystem for my own university, an analytics workspace, an Arabic design house, a wood atelier's client site, an accounting platform — and this profile itself. Most nights I'm either shipping the next one or rebuilding a layout until both directions feel native.
+I build Arabic-first interfaces — React and Next.js on the front, Supabase and PostgreSQL underneath, and a stubborn attention to how a page reads once the text starts running right-to-left. Selected products are live right now: an academic ecosystem for my own university, an analytics workspace, a sadaqa jariya site, an accounting platform — and my portfolio. Most nights I'm either shipping the next one or rebuilding a layout until both directions feel native.
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
@@ -121,6 +121,17 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
     </td>
   </tr>
 </table>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">🧩 Product showcases · عروض المنتجات</h2>
+
+The source of these two products is private, so each has its own showcase page with real screenshots and a short walkthrough.
+
+كود المنتجين دول خاص، فكل واحد ليه صفحة عرض فيها لقطات حقيقية وشرح مختصر.
+
+- **[NEXO · نِكسو](https://github.com/moatazsmohamed/nexo-showcase)** — a 3D digital-safety game in Egyptian Arabic for children. لعبة أمان رقمي للأطفال بالعامية المصرية.
+- **[Warehouse manager · نظام المخازن](https://github.com/moatazsmohamed/warehouse-manager-showcase)** — an inventory-count walkthrough where every balance change is a recorded movement. جرد خطوة بخطوة وكل تغيير في الرصيد بيتسجّل كحركة.
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -238,7 +249,6 @@ Open to **junior roles, internships, and collaborations** in product-focused tea
 
 - [portfolio](https://github.com/moatazsmohamed/portfolio) — bilingual portfolio and AI assistant.
 - [moataz-portfolio-v4](https://github.com/moatazsmohamed/moataz-portfolio-v4) — Next.js, Prisma, and PostgreSQL portfolio.
-- [moneytrack](https://github.com/moatazsmohamed/moneytrack) — finance-tracking project.
 - [moatazsmohamed.github.io](https://github.com/moatazsmohamed/moatazsmohamed.github.io) — personal website.
 
 <h2 align="center">✉️ Contact · تواصل</h2>
