@@ -124,6 +124,17 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 
 <img src="assets/divider.svg" width="100%"/>
 
+<h2 align="center">🧩 Product showcases · عروض المنتجات</h2>
+
+The source of these two products is private, so each has its own showcase page with real screenshots and a short walkthrough.
+
+كود المنتجين دول خاص، فكل واحد ليه صفحة عرض فيها لقطات حقيقية وشرح مختصر.
+
+- **[NEXO · نِكسو](https://github.com/moatazsmohamed/nexo-showcase)** — a 3D digital-safety game in Egyptian Arabic for children. لعبة أمان رقمي للأطفال بالعامية المصرية.
+- **[Warehouse manager · نظام المخازن](https://github.com/moatazsmohamed/warehouse-manager-showcase)** — an inventory-count walkthrough where every balance change is a recorded movement. جرد خطوة بخطوة وكل تغيير في الرصيد بيتسجّل كحركة.
+
+<img src="assets/divider.svg" width="100%"/>
+
 <h2 align="center">🛠️ Arsenal & Tech Stack</h2>
 
 <div align="center">
