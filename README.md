@@ -162,9 +162,9 @@ Second year. Coursework: web development, C programming, networking and cybersec
 
 <div align="center">
 
-<img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="90" alt="Pull Shark x3"/> <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="YOLO"/> <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="90" alt="Quickdraw"/>
+<img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="90" alt="Pair Extraordinaire"/> <img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="90" alt="Pull Shark x3"/> <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="YOLO"/> <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="90" alt="Quickdraw"/>
 
-<sub>Pull Shark x3 · YOLO · Quickdraw</sub>
+<sub>Pair Extraordinaire · Pull Shark x3 · YOLO · Quickdraw</sub>
 
 </div>
 
