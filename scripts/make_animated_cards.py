@@ -126,6 +126,8 @@ PROJECTS = [
     dict(slug="rahma", name="RAHMA & NOOR", kind="ISLAMIC SADAQA JARIYA · AR", stack="React · PWA · Offline-first",
          frames=["rahma_f0.png", "rahma_f1.png", "rahma_f2.png"], hold=3.4),
     dict(slug="tasheela", name="TASHEELA", kind="ACCOUNTING & OPS PLATFORM", stack="React · tRPC · Drizzle", file="tasheela_tall.png", dur=10),
+    dict(slug="madar", name="MADAR · مدار", kind="TEAM OPERATIONS PLATFORM · AR RTL", stack="Expo · Supabase · PostgreSQL RLS",
+         frames=["madar_f0.png", "madar_f1.png", "madar_f2.png"], hold=3.2),
 ]
 
 if __name__ == "__main__":
