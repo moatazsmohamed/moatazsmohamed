@@ -62,7 +62,11 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 
 Second-year IT student who builds Arabic-first full-stack web products and games end to end: database schema, permissions, server logic, responsive RTL interfaces and deployment. 80+ repositories on GitHub, more than 60 of them with a live deployment. Looking for an internship or junior developer role.
 
+<div dir="rtl" align="right">
+
 طالب في تانية تكنولوجيا معلومات بيبني منتجات ويب وألعاب عربية كاملة من الأول للآخر: قاعدة البيانات والصلاحيات ومنطق الخادم وواجهات RTL متجاوبة والنشر. أكتر من 80 ريبو على جيت هاب، وأكتر من 60 منهم عليهم نسخة شغالة. بدور على تدريب أو وظيفة مطور Junior.
+
+</div>
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -82,7 +86,11 @@ Second year. Coursework: web development, C programming, networking and cybersec
 
 Built a web app and a mobile app from one Expo codebase, fully Arabic RTL, with five roles, departments, daily tasks with a server-side timer, review workflow and monthly reports. Enforced access rules in PostgreSQL (row-level security, triggers), so web, mobile and API clients get the same guarantees. [Live: madar-m.vercel.app](https://madar-m.vercel.app/)
 
+<div dir="rtl" align="right">
+
 بنيت تطبيق ويب وتطبيق موبايل من كود Expo واحد بواجهة عربية RTL كاملة، بخمس أدوار وأقسام ومهام يومية بمؤقت على الخادم وسير مراجعة وتقارير شهرية. قواعد الوصول متطبقة داخل PostgreSQL نفسها.
+
+</div>
 
 **Saffron House** · restaurant platform · `React 19` `TypeScript` `Hono` `tRPC` `PostgreSQL` `Drizzle`
 
@@ -90,7 +98,11 @@ Built a web app and a mobile app from one Expo codebase, fully Arabic RTL, with 
 
 Built a customer store, a 13-page admin dashboard, plus kitchen, cashier and delivery screens on one 40-table PostgreSQL schema. Enforced six roles on the server for every procedure and validated prices and stock server-side. [Live: saffron-house-beige.vercel.app](https://saffron-house-beige.vercel.app/)
 
+<div dir="rtl" align="right">
+
 بنيت متجر للعملاء ولوحة إدارة من 13 صفحة وشاشات للمطبخ والكاشير والتوصيل على قاعدة بيانات من 40 جدول. الأدوار الستة متفحصة على الخادم في كل إجراء، والأسعار والمخزون بتتراجع على الخادم.
+
+</div>
 
 **Sanad** · academic platform for university students · `React 19` `Hono` `tRPC` `Drizzle` `PostgreSQL`
 
@@ -98,7 +110,11 @@ Built a customer store, a 13-page admin dashboard, plus kitchen, cashier and del
 
 Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. [Live: sanad-academic.vercel.app](https://sanad-academic.vercel.app/)
 
+<div dir="rtl" align="right">
+
 منصة من 62 جدول ولوحة إدارة من 12 صفحة و16 صلاحية على 7 أدوار وبوت تلجرام، مع 107 جامعة مصرية و785 كلية و203 اختبار آلي.
+
+</div>
 
 **Social Intelligence** · social media intelligence platform · `React` `TypeScript` `Supabase`
 
@@ -114,7 +130,11 @@ Built 54 database migrations and 8 Supabase edge functions (AI, checkout and web
 
 Built and published a finished Arabic-first game with an English toggle, 8 islands, 12 selectable heroes, per-world music, adaptive quality for weak phones, keyboard and screen-reader accessibility, and a teacher's guide. [Live: nexo-game-eight.vercel.app](https://nexo-game-eight.vercel.app/) · [Showcase](https://github.com/moatazsmohamed/nexo-showcase)
 
+<div dir="rtl" align="right">
+
 لعبة كاملة بالعربي مع زر إنجليزي: 8 جزر و12 شخصية وموسيقى لكل عالم وجودة تتأقلم مع الموبايلات الضعيفة ودعم الكيبورد وقارئ الشاشة ودليل للمعلم.
+
+</div>
 
 <img src="assets/divider.svg" width="100%"/>
 
