@@ -22,7 +22,6 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=moatazsmohamed&color=ffff23&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/moatazsmohamed?style=for-the-badge&color=ffff23&labelColor=0A0A0A&logo=github&logoColor=white&label=FOLLOWERS" alt="GitHub followers"/>
 </p>
 
 </div>
