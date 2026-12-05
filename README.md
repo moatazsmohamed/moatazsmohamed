@@ -40,7 +40,7 @@
 </div>
 
 <p align="center">
-I build Arabic-first interfaces — React and Next.js on the front, Supabase and PostgreSQL underneath, and a stubborn attention to how a page reads once the text starts running right-to-left. Selected products are live right now: an academic ecosystem for my own university, an analytics workspace, a sadaqa jariya site, an accounting platform — and my portfolio. Most nights I'm either shipping the next one or rebuilding a layout until both directions feel native.
+I build Arabic-first interfaces — React and Next.js on the front, Supabase and PostgreSQL underneath, and a stubborn attention to how a page reads once the text starts running right-to-left. Selected products are live right now: an academic ecosystem for my own university, an analytics workspace, a sadaqa jariya site, an accounting platform, a team-operations platform — and my portfolio. Most nights I'm either shipping the next one or rebuilding a layout until both directions feel native.
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
@@ -118,6 +118,17 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
       <p><strong>Accounting &amp; operations · محاسبة وتشغيل</strong></p>
       <p>An Arabic platform that runs a working accounting team's day: records, review and reporting in one place.</p>
       <p>منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.</p> <code>React · tRPC · Drizzle</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center" valign="top">
+      <h3><a href="https://madar-m.vercel.app/">MADAR · مدار</a></h3>
+      <a href="https://madar-m.vercel.app/">
+        <img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform, live screenshot" width="100%" loading="lazy" />
+      </a>
+      <p><strong>Team operations · إدارة الفريق والمهام</strong></p>
+      <p>A multi-tenant platform for Arabic-speaking companies: daily tasks with a server-side work timer, departments and roles, a review workflow and monthly reports. Every rule lives in PostgreSQL row-level security, so web and mobile get the same guarantees.</p>
+      <p>منصة متعددة الشركات لإدارة الموظفين والمهام ووقت العمل، بواجهة عربية RTL كاملة وسير مراجعة وتقارير شهرية. كل القواعد داخل قاعدة البيانات نفسها.</p> <code>Expo · Supabase · PostgreSQL RLS</code>
     </td>
   </tr>
 </table>
