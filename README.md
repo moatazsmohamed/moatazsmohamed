@@ -29,35 +29,6 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<h2 align="center">🖥️ System Diagnostics</h2>
-
-<div align="center">
-
-<a href="https://moataz.is-a.dev/"><img src="assets/terminal-portrait.svg" width="940" alt="Animated terminal that paints Moataz Mohamed's portrait from 1,692 real-colour dots, then prints a neofetch-style profile readout"/></a>
-
-<sub>⚡ The terminal above is a <b>live animation</b>, not a screenshot — <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> slices my photo into a 48×48 grid, quantises it to 14 colours and repaints it band by band: <b>1,692 dots</b>, then the readout types itself. Pure SVG with SMIL motion inside GitHub markdown — no JavaScript, no CSS keyframes and no third-party service.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<h2 align="center">🧬 Interface Engine</h2>
-
-<div align="center">
-
-The terminal above <i>is</i> the engine's output. The raw artifacts — one photo turned into a dot-matrix portrait — live behind these buttons:
-
-[![Live_Portfolio](https://img.shields.io/badge/%E2%96%B6_LIVE_PORTFOLIO-moataz.is--a.dev-ffff23?style=for-the-badge&labelColor=0A0A0A)](https://moataz.is-a.dev/)
-[![SVG_Source](https://img.shields.io/badge/SVG_SOURCE-1,692_dots-ffff8a?style=for-the-badge&labelColor=0A0A0A)](assets/terminal-portrait.svg)
-[![Generator](https://img.shields.io/badge/GENERATOR-make_terminal_portrait.py-0A0A0A?style=for-the-badge&labelColor=0A0A0A&logo=python&logoColor=ffff23)](scripts/make_terminal_portrait.py)
-[![Telemetry](https://img.shields.io/badge/TELEMETRY-make_telemetry.py-0A0A0A?style=for-the-badge&labelColor=0A0A0A&logo=gnubash&logoColor=ffff23)](scripts/make_telemetry.py)
-
-<sub><b>pipeline:</b> photo → 14-colour palette quantisation → 48×48 dot grid → luminance cut → 12 staggered bands → <b>1,692 dots</b> → SVG + SMIL timeline · <b>zero manual drawing</b> — every dot, every panel below, is computed by <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> and <a href="scripts/make_telemetry.py">make_telemetry.py</a>, then refreshed daily by GitHub Actions.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
 <h2 align="center">Profile</h2>
 
 Second-year IT student who builds Arabic-first full-stack web products and games end to end: database schema, permissions, server logic, responsive RTL interfaces and deployment. 80+ repositories on GitHub, more than 60 of them with a live deployment. Looking for an internship or junior developer role.
@@ -173,7 +144,40 @@ Built and published a finished Arabic-first game with an English toggle, 8 islan
 
 <img src="assets/divider.svg" width="100%"/>
 
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">🖥️ System Diagnostics</h2>
+
+<div align="center">
+
+<a href="https://moataz.is-a.dev/"><img src="assets/terminal-portrait.svg" width="940" alt="Animated terminal that paints Moataz Mohamed's portrait from 1,692 real-colour dots, then prints a neofetch-style profile readout"/></a>
+
+<sub>⚡ The terminal above is a <b>live animation</b>, not a screenshot — <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> slices my photo into a 48×48 grid, quantises it to 14 colours and repaints it band by band: <b>1,692 dots</b>, then the readout types itself. Pure SVG with SMIL motion inside GitHub markdown — no JavaScript, no CSS keyframes and no third-party service.</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">🧬 Interface Engine</h2>
+
+<div align="center">
+
+The terminal above <i>is</i> the engine's output. The raw artifacts — one photo turned into a dot-matrix portrait — live behind these buttons:
+
+[![Live_Portfolio](https://img.shields.io/badge/%E2%96%B6_LIVE_PORTFOLIO-moataz.is--a.dev-ffff23?style=for-the-badge&labelColor=0A0A0A)](https://moataz.is-a.dev/)
+[![SVG_Source](https://img.shields.io/badge/SVG_SOURCE-1,692_dots-ffff8a?style=for-the-badge&labelColor=0A0A0A)](assets/terminal-portrait.svg)
+[![Generator](https://img.shields.io/badge/GENERATOR-make_terminal_portrait.py-0A0A0A?style=for-the-badge&labelColor=0A0A0A&logo=python&logoColor=ffff23)](scripts/make_terminal_portrait.py)
+[![Telemetry](https://img.shields.io/badge/TELEMETRY-make_telemetry.py-0A0A0A?style=for-the-badge&labelColor=0A0A0A&logo=gnubash&logoColor=ffff23)](scripts/make_telemetry.py)
+
+<sub><b>pipeline:</b> photo → 14-colour palette quantisation → 48×48 dot grid → luminance cut → 12 staggered bands → <b>1,692 dots</b> → SVG + SMIL timeline · <b>zero manual drawing</b> — every dot, every panel below, is computed by <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> and <a href="scripts/make_telemetry.py">make_telemetry.py</a>, then refreshed daily by GitHub Actions.</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
 <h2 align="center">📡 Live Telemetry</h2>
+
+<sub><b>Public repositories only.</b> These panels and the terminal above count public repositories and public contributions, so they are lower than the 80+ repositories in the profile section, most of which are private.</sub>
 
 <div align="center">
 
