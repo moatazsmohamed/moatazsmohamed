@@ -26,6 +26,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://moataz.is-a.dev/"><img src="assets/terminal-portrait.svg" width="940" alt="Animated terminal that paints Moataz Mohamed's portrait from 1,692 real-colour dots, then prints a neofetch-style profile readout"/></a>
+
+<sub>A live SVG animation, not a screenshot. Details in <a href="#interface-engine">Interface Engine</a> below.</sub>
+
+</div>
+
 <img src="assets/divider.svg" width="100%"/>
 
 <h2 align="center">Profile</h2>
@@ -75,7 +83,7 @@ Second year. Coursework: web development, C programming, networking and cybersec
     <td width="33%" valign="top">
       <p><b>Sanad</b><br/><sub>academic platform for university students · <code>React 19</code> <code>Hono</code> <code>tRPC</code> <code>Drizzle</code> <code>PostgreSQL</code></sub></p>
       <a href="https://sanad-academic.vercel.app/"><img src="./assets/projects/card-sanad.svg" alt="Project card: Sanad academic platform" width="100%" loading="lazy" /></a>
-      <p>Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. <a href="https://sanad-academic.vercel.app/">Live: sanad-academic.vercel.app</a></p>
+      <p>Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. <a href="https://sanad-academic.vercel.app/">Live: sanad-academic.vercel.app</a> · <a href="https://github.com/moatazsmohamed/sanad-showcase">Showcase</a></p>
       <p dir="rtl" align="right">منصة من 62 جدول ولوحة إدارة من 12 صفحة و16 صلاحية على 7 أدوار وبوت تلجرام، مع 107 جامعة مصرية و785 كلية و203 اختبار آلي.</p>
     </td>
   </tr>
@@ -162,23 +170,11 @@ Second year. Coursework: web development, C programming, networking and cybersec
 
 <img src="assets/divider.svg" width="100%"/>
 
-<h2 align="center">🖥️ System Diagnostics</h2>
-
-<div align="center">
-
-<a href="https://moataz.is-a.dev/"><img src="assets/terminal-portrait.svg" width="940" alt="Animated terminal that paints Moataz Mohamed's portrait from 1,692 real-colour dots, then prints a neofetch-style profile readout"/></a>
-
-<sub>⚡ The terminal above is a <b>live animation</b>, not a screenshot — <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> slices my photo into a 48×48 grid, quantises it to 14 colours and repaints it band by band: <b>1,692 dots</b>, then the readout types itself. Pure SVG with SMIL motion inside GitHub markdown — no JavaScript, no CSS keyframes and no third-party service.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
 <h2 align="center">🧬 Interface Engine</h2>
 
 <div align="center">
 
-The terminal above <i>is</i> the engine's output. The raw artifacts — one photo turned into a dot-matrix portrait — live behind these buttons:
+The terminal at the top <i>is</i> the engine's output. The raw artifacts — one photo turned into a dot-matrix portrait — live behind these buttons:
 
 [![Live_Portfolio](https://img.shields.io/badge/%E2%96%B6_LIVE_PORTFOLIO-moataz.is--a.dev-ffff23?style=for-the-badge&labelColor=0A0A0A)](https://moataz.is-a.dev/)
 [![SVG_Source](https://img.shields.io/badge/SVG_SOURCE-1,692_dots-ffff8a?style=for-the-badge&labelColor=0A0A0A)](assets/terminal-portrait.svg)
@@ -193,7 +189,7 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 
 <h2 align="center">📡 Live Telemetry</h2>
 
-<sub><b>Public repositories only.</b> These panels and the terminal above count public repositories and public contributions, so they are lower than the 80+ repositories in the profile section, most of which are private.</sub>
+<sub><b>Public repositories only.</b> These panels count public repositories and public contributions, so they are lower than the 80+ repositories in the profile section, most of which are private.</sub>
 
 <div align="center">
 

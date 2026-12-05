@@ -18,7 +18,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-W, H = 940, 452
+W, H = 940, 350
 BG = "#0A0A0A"
 BAR = "#141414"
 STROKE = "#262626"
@@ -128,14 +128,10 @@ def build(avatar_path, out_path, static=False):
     rows = [
         ("OS", "Alexandria, Egypt"),
         ("Role", "Junior Full-Stack Developer"),
-        ("Focus", "Arabic-first web & mobile"),
-        ("Shell", "zsh 5.9"),
-        ("Editor", "VS Code · Cursor"),
         ("Stack", "React · Next.js · TypeScript"),
         ("Data", "Supabase · PostgreSQL"),
-        ("Motion", "GSAP · Framer Motion"),
         ("Study", "IT @ BATU"),
-        ("Live", "6 deployments in production"),
+        ("Live", "60+ live deployments"),
     ]
 
     info_x = 306
