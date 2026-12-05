@@ -221,4 +221,3 @@ Built and published a finished Arabic-first game with an English toggle, 8 islan
   <img src="assets/footer.svg" width="100%" alt="Moataz Mohamed — thanks for stopping by">
 </picture>
 </div>
-<sub>53 × 7 cells of real contribution data, drawn by the same <a href="scripts/make_telemetry.py">make_telemetry.py</a> pass — hover any cell to read its date and count. The snake is a single CSS dash travelling a closed path, so it keeps crawling inside an <code>&lt;img&gt;</code> with no JavaScript.</sub>
