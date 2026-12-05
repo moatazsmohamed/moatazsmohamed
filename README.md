@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.svg">
-  <img src="assets/hero-banner.svg" width="100%" alt="Moataz Mohamed — frontend developer, Arabic-first web and mobile, Alexandria, Egypt">
+  <img src="assets/hero-banner.svg" width="100%" alt="Moataz Mohamed — junior full-stack developer, Arabic-first web and mobile, Alexandria, Egypt">
 </picture>
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/typing-line-light.svg">
-  <img src="assets/typing-line.svg" width="760" alt="Frontend Developer · Arabic-first by design">
+  <img src="assets/typing-line.svg" width="760" alt="Junior Full-Stack Developer · Next.js / TypeScript">
 </picture>
 
 <br/>
@@ -22,8 +22,136 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=moatazsmohamed&color=ffff23&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/moatazsmohamed?style=for-the-badge&color=ffff23&labelColor=0A0A0A&logo=github&logoColor=white&label=FOLLOWERS" alt="GitHub followers"/>
 </p>
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Profile</h2>
+
+Second-year IT student who builds Arabic-first full-stack web products and games end to end: database schema, permissions, server logic, responsive RTL interfaces and deployment. 80+ repositories on GitHub, more than 60 of them with a live deployment. Looking for an internship or junior developer role.
+
+<div dir="rtl" align="right">
+
+طالب في تانية تكنولوجيا معلومات بيبني منتجات ويب وألعاب عربية كاملة من الأول للآخر: قاعدة البيانات والصلاحيات ومنطق الخادم وواجهات RTL متجاوبة والنشر. أكتر من 80 ريبو على جيت هاب، وأكتر من 60 منهم عليهم نسخة شغالة. بدور على تدريب أو وظيفة مطور Junior.
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Education</h2>
+
+**Borg El Arab Technological University** · B.Sc. Information Technology (Faculty of Industry and Energy Technology) · Alexandria, Egypt · expected graduation 2028
+
+Second year. Coursework: web development, C programming, networking and cybersecurity fundamentals, IoT.
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Projects</h2>
+
+**Madar** · multi-tenant team-operations platform · `Expo` `React Native` `TypeScript` `Supabase`
+
+<a href="https://madar-m.vercel.app/"><img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform" width="100%" loading="lazy" /></a>
+
+Built a web app and a mobile app from one Expo codebase, fully Arabic RTL, with five roles, departments, daily tasks with a server-side timer, review workflow and monthly reports. Enforced access rules in PostgreSQL (row-level security, triggers), so web, mobile and API clients get the same guarantees. [Live: madar-m.vercel.app](https://madar-m.vercel.app/)
+
+<div dir="rtl" align="right">
+
+بنيت تطبيق ويب وتطبيق موبايل من كود Expo واحد بواجهة عربية RTL كاملة، بخمس أدوار وأقسام ومهام يومية بمؤقت على الخادم وسير مراجعة وتقارير شهرية. قواعد الوصول متطبقة داخل PostgreSQL نفسها.
+
+</div>
+
+**Saffron House** · restaurant platform · `React 19` `TypeScript` `Hono` `tRPC` `PostgreSQL` `Drizzle`
+
+<a href="https://saffron-house-beige.vercel.app/"><img src="./assets/projects/card-saffron.svg" alt="Project card: Saffron House restaurant platform" width="100%" loading="lazy" /></a>
+
+Built a customer store, a 13-page admin dashboard, plus kitchen, cashier and delivery screens on one 40-table PostgreSQL schema. Enforced six roles on the server for every procedure and validated prices and stock server-side. [Live: saffron-house-beige.vercel.app](https://saffron-house-beige.vercel.app/)
+
+<div dir="rtl" align="right">
+
+بنيت متجر للعملاء ولوحة إدارة من 13 صفحة وشاشات للمطبخ والكاشير والتوصيل على قاعدة بيانات من 40 جدول. الأدوار الستة متفحصة على الخادم في كل إجراء، والأسعار والمخزون بتتراجع على الخادم.
+
+</div>
+
+**Sanad** · academic platform for university students · `React 19` `Hono` `tRPC` `Drizzle` `PostgreSQL`
+
+<a href="https://sanad-academic.vercel.app/"><img src="./assets/projects/card-sanad.svg" alt="Project card: Sanad academic platform" width="100%" loading="lazy" /></a>
+
+Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. [Live: sanad-academic.vercel.app](https://sanad-academic.vercel.app/)
+
+<div dir="rtl" align="right">
+
+منصة من 62 جدول ولوحة إدارة من 12 صفحة و16 صلاحية على 7 أدوار وبوت تلجرام، مع 107 جامعة مصرية و785 كلية و203 اختبار آلي.
+
+</div>
+
+**Social Intelligence** · social media intelligence platform · `React` `TypeScript` `Supabase`
+
+<a href="https://social-intelligence-gilt.vercel.app/"><img src="./assets/projects/card-social.svg" alt="Project card: Social Intelligence analytics platform" width="100%" loading="lazy" /></a>
+
+Built 54 database migrations and 8 Supabase edge functions (AI, checkout and webhook, notifications, reports) and integrated online payments. [Live: social-intelligence-gilt.vercel.app](https://social-intelligence-gilt.vercel.app/)
+
+54 ترحيل لقاعدة البيانات و8 دوال Supabase (ذكاء اصطناعي، دفع وwebhook، إشعارات، تقارير) مع ربط الدفع الإلكتروني.
+
+**NEXO** · 3D digital-safety game for kids · `TypeScript` `Three.js` `Vite` `Vitest`
+
+<a href="https://nexo-game-eight.vercel.app/"><img src="./assets/projects/card-nexo.svg" alt="Project card: NEXO digital-safety game" width="100%" loading="lazy" /></a>
+
+Built and published a finished Arabic-first game with an English toggle, 8 islands, 12 selectable heroes, per-world music, adaptive quality for weak phones, keyboard and screen-reader accessibility, and a teacher's guide. [Live: nexo-game-eight.vercel.app](https://nexo-game-eight.vercel.app/) · [Showcase](https://github.com/moatazsmohamed/nexo-showcase)
+
+<div dir="rtl" align="right">
+
+لعبة كاملة بالعربي مع زر إنجليزي: 8 جزر و12 شخصية وموسيقى لكل عالم وجودة تتأقلم مع الموبايلات الضعيفة ودعم الكيبورد وقارئ الشاشة ودليل للمعلم.
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Experience</h2>
+
+- **Branch Manager / Operational Lead (retail)**, 2024 to present: directed daily operations, managed branch workflows and led team members to meet sales targets.
+- **Online Moderator and Content Specialist**, 2024 to present: managed online sales teams, moderated platform engagement and created visual assets for educational tech communities.
+- **Warehouse Manager**, 2025 to present: supervised inventory management and kept organized stock logs.
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Skills</h2>
+
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, React Native (Expo), Arabic RTL layouts
+- **Backend and data:** Node.js, PostgreSQL, Supabase (row-level security)
+- **Tools:** Git, GitHub, Vercel
+- **Soft skills:** self-motivated learner, leadership and team management, problem solving
+- **Languages spoken:** Arabic (native), English (intermediate)
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Leadership &amp; Activities</h2>
+
+- **Wasla Tech** (student tech team, Borg El Arab Technological University): lead the Software group; the team works on hardware and software projects and is currently building the game Cybo.
+- **BATU Talent Hub:** built a skills and jobs marketplace for university students ([batu-hub.vercel.app](https://batu-hub.vercel.app)).
+- **MS Woodworks:** designed and built the workshop's website and catalog ([ms-wood-works.vercel.app](https://ms-wood-works.vercel.app)).
+- **Online Front-End Development Course** (2026 to present): weekly assignments built as personal projects.
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">Certifications</h2>
+
+- Cisco Networking and Cybersecurity Basics (coursework), 2026 to present.
+- Front-End Web Development coursework: HTML5, CSS3 and JavaScript.
+
+<img src="assets/divider.svg" width="100%"/>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<h2 align="center">GitHub Achievements</h2>
+
+<div align="center">
+
+<img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="90" alt="Pull Shark x3"/> <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="YOLO"/> <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="90" alt="Quickdraw"/>
+
+<sub>Pull Shark x3 · YOLO · Quickdraw</sub>
 
 </div>
 
@@ -38,10 +166,6 @@
 <sub>⚡ The terminal above is a <b>live animation</b>, not a screenshot — <a href="scripts/make_terminal_portrait.py">make_terminal_portrait.py</a> slices my photo into a 48×48 grid, quantises it to 14 colours and repaints it band by band: <b>1,692 dots</b>, then the readout types itself. Pure SVG with SMIL motion inside GitHub markdown — no JavaScript, no CSS keyframes and no third-party service.</sub>
 
 </div>
-
-<p align="center">
-I build Arabic-first interfaces — React and Next.js on the front, Supabase and PostgreSQL underneath, and a stubborn attention to how a page reads once the text starts running right-to-left. Selected products are live right now: an academic ecosystem for my own university, an analytics workspace, a sadaqa jariya site, an accounting platform, a team-operations platform — and my portfolio. Most nights I'm either shipping the next one or rebuilding a layout until both directions feel native.
-</p>
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -62,126 +186,9 @@ The terminal above <i>is</i> the engine's output. The raw artifacts — one phot
 
 <img src="assets/divider.svg" width="100%"/>
 
-<h2 align="center">🚀 Launchpad · مشاريع تستحق الاستكشاف</h2>
-
-**Real public projects, captured from the live sites.** Every card now scrolls through the live site on its own — page by page, with a progress bar and a light sweep — click one to open the project.
-
-**مشاريع منشورة، مأخوذة من مواقعها الحيّة.** كل كارت بيتصفح الموقع الحي لوحده وينزل بين الأقسام — اضغط عليه تفتح المشروع.
-
-<table>
-  <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
-      <h3><a href="https://moataz.is-a.dev/">Moataz Folio</a></h3>
-      <a href="https://moataz.is-a.dev/">
-        <img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>My new portfolio · البورتفوليو الجديد</strong></p>
-      <p>My personal portfolio: work, services and the stories behind each build.</p>
-      <p>البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://sanad-academic.vercel.app/">SANAD · سَنَد</a></h3>
-      <a href="https://sanad-academic.vercel.app/">
-        <img src="./assets/projects/card-sanad.svg" alt="Project card: SANAD, an Arabic academic platform, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>AI academic ecosystem · نظام أكاديمي متكامل</strong></p>
-      <p>Six connected layers — library, student community, project centre, AI assistant, defence academy and admin — with server-side permissions and per-university isolation.</p>
-      <p>ست طبقات مترابطة: المكتبة والمجتمع الطلابي ومركز المشاريع والمساعد الذكي وأكاديمية المناقشة ولوحة الإدارة — بصلاحيات على الخادم وعزل بيانات لكل جامعة.</p> <code>React · tRPC · Drizzle · Neon</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://social-intelligence-gilt.vercel.app/">Social Intelligence</a></h3>
-      <a href="https://social-intelligence-gilt.vercel.app/">
-        <img src="./assets/projects/card-social.svg" alt="Project card: Social Intelligence, an analytics dashboard, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>Analytics workspace · مساحة تحليلات</strong></p>
-      <p>A React 19 + Supabase dashboard that turns raw social data into reach, engagement and growth signals you can read at a glance.</p>
-      <p>لوحة تحوّل بيانات السوشيال الخام إلى مؤشرات وصول وتفاعل ونمو تُقرأ من نظرة واحدة.</p> <code>React 19 · Supabase · Recharts</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://rahma-noor.vercel.app/">RAHMA &amp; NOOR · رحمة ونور</a></h3>
-      <a href="https://rahma-noor.vercel.app/">
-        <img src="./assets/projects/card-rahma.svg" alt="Project card: Rahma and Noor, an Islamic sadaqa jariya website, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>Sadaqa jariya · صدقة جارية</strong></p>
-      <p>A calm, free, ad-free Islamic site built for the people we pray for: the full Quran, adhkar, duas and a shared khatma, with a private dedication page for anyone you want to remember. Installable and works offline.</p>
-      <p>موقع إسلامي هادئ ومجاني بلا إعلانات: القرآن كاملاً والأذكار والأدعية وختمة جماعية، مع صفحة إهداء خاصة لمن تحب أن تترحم عليه. يُثبَّت كتطبيق ويعمل بدون إنترنت.</p> <code>React · PWA · Offline-first</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://tasheela.vercel.app/">TASHEELA · تسهيلا</a></h3>
-      <a href="https://tasheela.vercel.app/">
-        <img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>Accounting &amp; operations · محاسبة وتشغيل</strong></p>
-      <p>An Arabic platform that runs a working accounting team's day: records, review and reporting in one place.</p>
-      <p>منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.</p> <code>React · tRPC · Drizzle</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
-      <h3><a href="https://madar-m.vercel.app/">MADAR · مدار</a></h3>
-      <a href="https://madar-m.vercel.app/">
-        <img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform, live screenshot" width="100%" loading="lazy" />
-      </a>
-      <p><strong>Team operations · إدارة الفريق والمهام</strong></p>
-      <p>A multi-tenant platform for Arabic-speaking companies: daily tasks with a server-side work timer, departments and roles, a review workflow and monthly reports. Every rule lives in PostgreSQL row-level security, so web and mobile get the same guarantees.</p>
-      <p>منصة متعددة الشركات لإدارة الموظفين والمهام ووقت العمل، بواجهة عربية RTL كاملة وسير مراجعة وتقارير شهرية. كل القواعد داخل قاعدة البيانات نفسها.</p> <code>Expo · Supabase · PostgreSQL RLS</code>
-    </td>
-  </tr>
-</table>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<h2 align="center">🧩 Product showcases · عروض المنتجات</h2>
-
-The source of these two products is private, so each has its own showcase page with real screenshots and a short walkthrough.
-
-كود المنتجين دول خاص، فكل واحد ليه صفحة عرض فيها لقطات حقيقية وشرح مختصر.
-
-- **[NEXO · نِكسو](https://github.com/moatazsmohamed/nexo-showcase)** — a 3D digital-safety game in Egyptian Arabic for children. لعبة أمان رقمي للأطفال بالعامية المصرية.
-- **[Warehouse manager · نظام المخازن](https://github.com/moatazsmohamed/warehouse-manager-showcase)** — an inventory-count walkthrough where every balance change is a recorded movement. جرد خطوة بخطوة وكل تغيير في الرصيد بيتسجّل كحركة.
-
-<img src="assets/divider.svg" width="100%"/>
-
-<h2 align="center">🛠️ Arsenal & Tech Stack</h2>
-
-<div align="center">
-
-<img src="assets/tech-icons.svg" width="460" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase, PostgreSQL, Git, GitHub, Figma, Vite, Vercel"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/React_Native-Expo-000000?style=for-the-badge&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-Auth_%2B_Edge_Functions-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-Relational_Data-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/GSAP-Scroll_Motion-88CE02?style=for-the-badge&logo=greensock&logoColor=white"/>
-<img src="https://img.shields.io/badge/Framer_Motion-Interaction-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-Production-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-</div>
-
-<details>
-  <summary><strong>Engineering details · تفاصيل التنفيذ</strong></summary>
-
-  <h3>How I build</h3>
-  <p>I start with the user journey, define reusable components, and refine interaction details across languages and screen sizes.</p>
-  <p>أبدأ بمسار المستخدم، وأقسم الواجهة إلى مكوّنات قابلة لإعادة الاستخدام، وأراجع التفاعل على أحجام الشاشات المختلفة.</p>
-
-  <ul>
-    <li><strong>Bilingual by design:</strong> Arabic RTL and English LTR navigation, content direction, and responsive layouts.</li>
-    <li><strong>Predictable UI:</strong> clear loading, empty, success, and error states.</li>
-    <li><strong>Connected products:</strong> practical API integration, product data, and auth/session handling.</li>
-    <li><strong>Interaction craft:</strong> purposeful motion, 3D experiences, and clear feedback where the product benefits.</li>
-    <li><strong>Delivery:</strong> source control, deployment, and iterative refinement.</li>
-  </ul>
-</details>
-
-<img src="assets/divider.svg" width="100%"/>
-
 <h2 align="center">📡 Live Telemetry</h2>
+
+<sub><b>Public repositories only.</b> These panels and the terminal above count public repositories and public contributions, so they are lower than the 80+ repositories in the profile section, most of which are private.</sub>
 
 <div align="center">
 
@@ -206,71 +213,9 @@ The source of these two products is private, so each has its own showcase page w
 
 <img src="assets/divider.svg" width="100%"/>
 
-<h2 align="center">🐍 Contribution Matrix</h2>
+<h2 align="center">Contact</h2>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-matrix-light.svg">
-  <img src="assets/contribution-matrix.svg" width="100%" alt="Pixel matrix of the last twelve months of contributions, with a progress bar of active days">
-</picture>
-
-<sub>53 × 7 cells of real contribution data, drawn by the same <a href="scripts/make_telemetry.py">make_telemetry.py</a> pass — hover any cell to read its date and count.</sub>
-
-</div>
-
-<img src="assets/divider.svg" width="100%"/>
-
-<h2 align="center">🧭 Behind the interface</h2>
-
-I’m **Moataz**, a frontend developer and IT student from Alexandria. I build web and mobile experiences where Arabic RTL and English LTR are both treated as first-class interfaces — not one translated from the other.
-
-Open to **junior roles, internships, and collaborations** in product-focused teams.
-
-<h2 align="center">🇪🇬 بالعربي · النسخة القصيرة</h2>
-
-<div dir="rtl" align="right">
-
-أنا **معتز محمد**، مطوّر Frontend من الإسكندرية وطالب IT في جامعة برج العرب التكنولوجية. بشتغل على منتجات ويب وموبايل بتتعامل مع العربي والإنجليزي كأنهم الاتنين لغة أولى — مش ترجمة بتحصل في الآخر.
-
-**طريقة عملي:** أبدأ من رحلة المستخدم، أفكّك الواجهة لمكوّنات قابلة لإعادة الاستخدام، وأراجع كل تفصيلة على الاتجاهين (RTL / LTR) وعلى أحجام الشاشات المختلفة. أهتم بحالات التحميل والفراغ والخطأ زي ما أهتم بالحالة الطبيعية.
-
-**بحب أبني:** لوحات تحكم عربية، متاجر إلكترونية، ومنتجات فيها حركة وتفاعل مدروس — لأن التفاصيل الصغيرة هي اللي بتخلي المنتج يبان محترم.
-
-**بدور على:** فرصة Junior أو تدريب داخل فريق بيهتم بجودة المنتج، شغل عن بُعد أو من الإسكندرية.
-
-</div>
-
-<h2 align="center">🛰️ Now · الآن</h2>
-
-<div align="center">
-
-| Track | Right now |
-|:---|:---|
-| 🔨 **Building** | **Madar** — a multi-tenant team-operations platform with a fully Arabic RTL interface (tasks, timers, roles, monthly reports) |
-| 🧩 **Refining** | **PCVERSE** — component compatibility rules and a faster 3D explorer |
-| 📚 **Learning** | Postgres data modelling with Prisma · Next.js App Router patterns · RTL-first design systems |
-| 🧪 **Experimenting** | SVG as a rendering target — the dot-portrait terminal above is one output of that |
-| 🎯 **Open to** | Junior frontend roles · internships · freelance UI work |
-| 📍 **Based in** | Alexandria, Egypt · remote-friendly |
-
-</div>
-
-<h2 align="center">📦 Public code · الكود العام</h2>
-
-- [portfolio](https://github.com/moatazsmohamed/portfolio) — bilingual portfolio and AI assistant.
-- [moataz-portfolio-v4](https://github.com/moatazsmohamed/moataz-portfolio-v4) — Next.js, Prisma, and PostgreSQL portfolio.
-- [moatazsmohamed.github.io](https://github.com/moatazsmohamed/moatazsmohamed.github.io) — personal website.
-
-<h2 align="center">✉️ Contact · تواصل</h2>
-
-Have an opportunity, an idea, or a collaboration in mind? I’d love to hear from you.
-
-عندك فرصة أو فكرة مشروع أو حابب نتعاون؟ يسعدني تواصلك.
-
-[Email · mtzm2225@gmail.com](mailto:mtzm2225@gmail.com) · [LinkedIn · Moataz Mohamed](https://www.linkedin.com/in/moataz-mohamed-342b32399)
-
-<img src="assets/divider.svg" width="100%"/>
+[Email · mtzm2225@gmail.com](mailto:mtzm2225@gmail.com) · [LinkedIn · Moataz Mohamed](https://www.linkedin.com/in/moataz-mohamed-342b32399) · [Portfolio · moataz.is-a.dev](https://moataz.is-a.dev/)
 
 <h2 align="center">🤝 Let's Connect</h2>
 
@@ -291,4 +236,3 @@ Have an opportunity, an idea, or a collaboration in mind? I’d love to hear fro
   <img src="assets/footer.svg" width="100%" alt="Moataz Mohamed — thanks for stopping by">
 </picture>
 </div>
-<sub>53 × 7 cells of real contribution data, drawn by the same <a href="scripts/make_telemetry.py">make_telemetry.py</a> pass — hover any cell to read its date and count. The snake is a single CSS dash travelling a closed path, so it keeps crawling inside an <code>&lt;img&gt;</code> with no JavaScript.</sub>

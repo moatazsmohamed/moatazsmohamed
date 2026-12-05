@@ -48,7 +48,7 @@ def hero_banner(t):
     p = []
     p.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
              f'viewBox="0 0 {W} {H}" role="img" aria-label="Moataz Mohamed — '
-             f'Frontend Developer, Arabic-first web and mobile">')
+             f'Junior Full-Stack Developer, Arabic-first web and mobile">')
     p.append("<defs>"
              f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">'
              f'<stop offset="0" stop-color="{t["bg1"]}"/>'
@@ -119,7 +119,7 @@ def hero_banner(t):
              f'stroke="{t["cyan"]}" stroke-opacity="0.55" stroke-width="1.5"/>')
     p.append(f'<text x="{W/2}" y="198" text-anchor="middle" font-size="21" '
              f'font-weight="600" letter-spacing="5.5" '
-             f'fill="{t["cyan"]}">FRONTEND DEVELOPER</text>')
+             f'fill="{t["cyan"]}">JUNIOR FULL-STACK DEVELOPER</text>')
     p.append(f'<text x="{W/2}" y="226" text-anchor="middle" font-size="14" '
              f'letter-spacing="2.6" '
              f'fill="{t["dim"]}">ARABIC-FIRST WEB &amp; MOBILE · ALEXANDRIA, EGYPT</text>')
@@ -130,7 +130,7 @@ def hero_banner(t):
 # ------------------------------------------------------------------ typing ---
 def typing_line(t):
     phrases = [
-        "Frontend Developer · Arabic-first by design",
+        "Junior Full-Stack Developer · Next.js / TypeScript",
         "React · Next.js · TypeScript · Supabase",
         "IT Student @ Borg El Arab Technological University",
         "وابنِ واجهات تُقرأ صح في الاتجاهين",
@@ -225,7 +225,7 @@ def footer(t):
              f'fill="{t["ink1"]}">MOATAZ MOHAMED</text>')
     p.append(f'<text x="{W/2}" y="86" text-anchor="middle" font-size="13" '
              f'letter-spacing="3" '
-             f'fill="{t["cyan"]}">FRONTEND DEVELOPER · ARABIC-FIRST</text>')
+             f'fill="{t["cyan"]}">JUNIOR FULL-STACK DEVELOPER</text>')
     p.append(f'<text x="{W/2}" y="108" text-anchor="middle" font-size="11.5" '
              f'letter-spacing="2.2" '
              f'fill="{t["dim"]}" opacity="0.75">ALEXANDRIA, EGYPT · THANKS FOR '

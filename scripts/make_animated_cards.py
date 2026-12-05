@@ -128,6 +128,10 @@ PROJECTS = [
     dict(slug="tasheela", name="TASHEELA", kind="ACCOUNTING & OPS PLATFORM", stack="React · tRPC · Drizzle", file="tasheela_tall.png", dur=10),
     dict(slug="madar", name="MADAR · مدار", kind="TEAM OPERATIONS PLATFORM · AR RTL", stack="Expo · Supabase · PostgreSQL RLS",
          frames=["madar_f0.png", "madar_f1.png", "madar_f2.png"], hold=3.2),
+    dict(slug="saffron", name="SAFFRON HOUSE", kind="RESTAURANT PLATFORM · STORE + ADMIN + STAFF", stack="React 19 · Hono · tRPC · PostgreSQL",
+         frames=["saffron_f0.png"], hold=4),
+    dict(slug="nexo", name="NEXO · نِكسو", kind="3D DIGITAL-SAFETY GAME FOR KIDS", stack="TypeScript · Three.js · Vite",
+         frames=["nexo_01-worlds.png", "nexo_03-phishing-message.png", "nexo_05-right-choice.png"], hold=3.2),
 ]
 
 if __name__ == "__main__":
