@@ -52,6 +52,14 @@ Second year. Coursework: web development, C programming, networking and cybersec
 
 <table>
   <tr>
+    <td width="100%" valign="top" colspan="3" align="center">
+      <p><b>Moataz Folio</b><br/><sub>personal portfolio</sub></p>
+      <a href="https://moataz.is-a.dev/"><img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage" width="100%" loading="lazy" /></a>
+      <p>My personal portfolio: work, services and the stories behind each build. <a href="https://moataz.is-a.dev/">Live: moataz.is-a.dev</a></p>
+      <p dir="rtl" align="right">البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <p><b>Madar</b><br/><sub>multi-tenant team-operations platform · <code>Expo</code> <code>React Native</code> <code>TypeScript</code> <code>Supabase</code></sub></p>
       <a href="https://madar-m.vercel.app/"><img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform" width="100%" loading="lazy" /></a>
@@ -100,14 +108,6 @@ Second year. Coursework: web development, C programming, networking and cybersec
       <p dir="rtl" align="right">منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.</p>
     </td>
     <td width="33%"></td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top" colspan="3" align="center">
-      <p><b>Moataz Folio</b><br/><sub>personal portfolio</sub></p>
-      <a href="https://moataz.is-a.dev/"><img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage" width="100%" loading="lazy" /></a>
-      <p>My personal portfolio: work, services and the stories behind each build. <a href="https://moataz.is-a.dev/">Live: moataz.is-a.dev</a></p>
-      <p dir="rtl" align="right">البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.</p>
-    </td>
   </tr>
 </table>
 
