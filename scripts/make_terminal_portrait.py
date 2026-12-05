@@ -128,6 +128,9 @@ def build(avatar_path, out_path, static=False):
     rows = [
         ("OS", "Alexandria, Egypt"),
         ("Role", "Junior Full-Stack Developer"),
+        ("Focus", "Arabic-first web & mobile"),
+        ("Shell", "zsh 5.9"),
+        ("Editor", "VS Code · Cursor"),
         ("Stack", "React · Next.js · TypeScript"),
         ("Data", "Supabase · PostgreSQL"),
         ("Study", "IT @ BATU"),
