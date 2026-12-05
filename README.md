@@ -106,6 +106,42 @@ Built and published a finished Arabic-first game with an English toggle, 8 islan
 
 </div>
 
+**Moataz Folio** · personal portfolio
+
+<a href="https://moataz.is-a.dev/"><img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage" width="100%" loading="lazy" /></a>
+
+My personal portfolio: work, services and the stories behind each build. [Live: moataz.is-a.dev](https://moataz.is-a.dev/)
+
+<div dir="rtl" align="right">
+
+البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.
+
+</div>
+
+**Rahma & Noor** · Islamic sadaqa jariya site · `React` `PWA` `Offline-first`
+
+<a href="https://rahma-noor.vercel.app/"><img src="./assets/projects/card-rahma.svg" alt="Project card: Rahma and Noor, an Islamic sadaqa jariya website" width="100%" loading="lazy" /></a>
+
+A calm, free, ad-free Islamic site: the full Quran, adhkar, duas and a shared khatma, with a private dedication page. Installable and works offline. [Live: rahma-noor.vercel.app](https://rahma-noor.vercel.app/)
+
+<div dir="rtl" align="right">
+
+موقع إسلامي هادئ ومجاني بلا إعلانات: القرآن كاملاً والأذكار والأدعية وختمة جماعية، مع صفحة إهداء خاصة. يُثبَّت كتطبيق ويعمل بدون إنترنت.
+
+</div>
+
+**Tasheela** · Arabic accounting platform · `React` `tRPC` `Drizzle`
+
+<a href="https://tasheela.vercel.app/"><img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform" width="100%" loading="lazy" /></a>
+
+An Arabic platform that runs a working accounting team's day: records, review and reporting in one place. [Live: tasheela.vercel.app](https://tasheela.vercel.app/)
+
+<div dir="rtl" align="right">
+
+منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.
+
+</div>
+
 <img src="assets/divider.svg" width="100%"/>
 
 <h2 align="center">Experience</h2>
