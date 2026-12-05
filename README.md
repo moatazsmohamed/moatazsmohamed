@@ -146,6 +146,18 @@ Built and published a finished Arabic-first game with an English toggle, 8 islan
 
 <img src="assets/divider.svg" width="100%"/>
 
+<h2 align="center">GitHub Achievements</h2>
+
+<div align="center">
+
+<img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="90" alt="Pull Shark x3"/> <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="YOLO"/> <img src="https://github.githubassets.com/assets/quickdraw-default--light-medium-5450fadcbe37.png" width="90" alt="Quickdraw"/>
+
+<sub>Pull Shark x3 · YOLO · Quickdraw</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%"/>
+
 <h2 align="center">🖥️ System Diagnostics</h2>
 
 <div align="center">
