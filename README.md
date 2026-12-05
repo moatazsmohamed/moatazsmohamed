@@ -50,97 +50,66 @@ Second year. Coursework: web development, C programming, networking and cybersec
 
 <h2 align="center">Projects</h2>
 
-**Madar** · multi-tenant team-operations platform · `Expo` `React Native` `TypeScript` `Supabase`
-
-<a href="https://madar-m.vercel.app/"><img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform" width="100%" loading="lazy" /></a>
-
-Built a web app and a mobile app from one Expo codebase, fully Arabic RTL, with five roles, departments, daily tasks with a server-side timer, review workflow and monthly reports. Enforced access rules in PostgreSQL (row-level security, triggers), so web, mobile and API clients get the same guarantees. [Live: madar-m.vercel.app](https://madar-m.vercel.app/)
-
-<div dir="rtl" align="right">
-
-بنيت تطبيق ويب وتطبيق موبايل من كود Expo واحد بواجهة عربية RTL كاملة، بخمس أدوار وأقسام ومهام يومية بمؤقت على الخادم وسير مراجعة وتقارير شهرية. قواعد الوصول متطبقة داخل PostgreSQL نفسها.
-
-</div>
-
-**Saffron House** · restaurant platform · `React 19` `TypeScript` `Hono` `tRPC` `PostgreSQL` `Drizzle`
-
-<a href="https://saffron-house-beige.vercel.app/"><img src="./assets/projects/card-saffron.svg" alt="Project card: Saffron House restaurant platform" width="100%" loading="lazy" /></a>
-
-Built a customer store, a 13-page admin dashboard, plus kitchen, cashier and delivery screens on one 40-table PostgreSQL schema. Enforced six roles on the server for every procedure and validated prices and stock server-side. [Live: saffron-house-beige.vercel.app](https://saffron-house-beige.vercel.app/)
-
-<div dir="rtl" align="right">
-
-بنيت متجر للعملاء ولوحة إدارة من 13 صفحة وشاشات للمطبخ والكاشير والتوصيل على قاعدة بيانات من 40 جدول. الأدوار الستة متفحصة على الخادم في كل إجراء، والأسعار والمخزون بتتراجع على الخادم.
-
-</div>
-
-**Sanad** · academic platform for university students · `React 19` `Hono` `tRPC` `Drizzle` `PostgreSQL`
-
-<a href="https://sanad-academic.vercel.app/"><img src="./assets/projects/card-sanad.svg" alt="Project card: Sanad academic platform" width="100%" loading="lazy" /></a>
-
-Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. [Live: sanad-academic.vercel.app](https://sanad-academic.vercel.app/)
-
-<div dir="rtl" align="right">
-
-منصة من 62 جدول ولوحة إدارة من 12 صفحة و16 صلاحية على 7 أدوار وبوت تلجرام، مع 107 جامعة مصرية و785 كلية و203 اختبار آلي.
-
-</div>
-
-**Social Intelligence** · social media intelligence platform · `React` `TypeScript` `Supabase`
-
-<a href="https://social-intelligence-gilt.vercel.app/"><img src="./assets/projects/card-social.svg" alt="Project card: Social Intelligence analytics platform" width="100%" loading="lazy" /></a>
-
-Built 54 database migrations and 8 Supabase edge functions (AI, checkout and webhook, notifications, reports) and integrated online payments. [Live: social-intelligence-gilt.vercel.app](https://social-intelligence-gilt.vercel.app/)
-
-54 ترحيل لقاعدة البيانات و8 دوال Supabase (ذكاء اصطناعي، دفع وwebhook، إشعارات، تقارير) مع ربط الدفع الإلكتروني.
-
-**NEXO** · 3D digital-safety game for kids · `TypeScript` `Three.js` `Vite` `Vitest`
-
-<a href="https://nexo-game-eight.vercel.app/"><img src="./assets/projects/card-nexo.svg" alt="Project card: NEXO digital-safety game" width="100%" loading="lazy" /></a>
-
-Built and published a finished Arabic-first game with an English toggle, 8 islands, 12 selectable heroes, per-world music, adaptive quality for weak phones, keyboard and screen-reader accessibility, and a teacher's guide. [Live: nexo-game-eight.vercel.app](https://nexo-game-eight.vercel.app/) · [Showcase](https://github.com/moatazsmohamed/nexo-showcase)
-
-<div dir="rtl" align="right">
-
-لعبة كاملة بالعربي مع زر إنجليزي: 8 جزر و12 شخصية وموسيقى لكل عالم وجودة تتأقلم مع الموبايلات الضعيفة ودعم الكيبورد وقارئ الشاشة ودليل للمعلم.
-
-</div>
-
-**Moataz Folio** · personal portfolio
-
-<a href="https://moataz.is-a.dev/"><img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage" width="100%" loading="lazy" /></a>
-
-My personal portfolio: work, services and the stories behind each build. [Live: moataz.is-a.dev](https://moataz.is-a.dev/)
-
-<div dir="rtl" align="right">
-
-البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.
-
-</div>
-
-**Rahma & Noor** · Islamic sadaqa jariya site · `React` `PWA` `Offline-first`
-
-<a href="https://rahma-noor.vercel.app/"><img src="./assets/projects/card-rahma.svg" alt="Project card: Rahma and Noor, an Islamic sadaqa jariya website" width="100%" loading="lazy" /></a>
-
-A calm, free, ad-free Islamic site: the full Quran, adhkar, duas and a shared khatma, with a private dedication page. Installable and works offline. [Live: rahma-noor.vercel.app](https://rahma-noor.vercel.app/)
-
-<div dir="rtl" align="right">
-
-موقع إسلامي هادئ ومجاني بلا إعلانات: القرآن كاملاً والأذكار والأدعية وختمة جماعية، مع صفحة إهداء خاصة. يُثبَّت كتطبيق ويعمل بدون إنترنت.
-
-</div>
-
-**Tasheela** · Arabic accounting platform · `React` `tRPC` `Drizzle`
-
-<a href="https://tasheela.vercel.app/"><img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform" width="100%" loading="lazy" /></a>
-
-An Arabic platform that runs a working accounting team's day: records, review and reporting in one place. [Live: tasheela.vercel.app](https://tasheela.vercel.app/)
-
-<div dir="rtl" align="right">
-
-منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.
-
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <p><b>Madar</b><br/><sub>multi-tenant team-operations platform · <code>Expo</code> <code>React Native</code> <code>TypeScript</code> <code>Supabase</code></sub></p>
+      <a href="https://madar-m.vercel.app/"><img src="./assets/projects/card-madar.svg" alt="Project card: Madar, an Arabic RTL team-operations platform" width="100%" loading="lazy" /></a>
+      <p>Built a web app and a mobile app from one Expo codebase, fully Arabic RTL, with five roles, departments, daily tasks with a server-side timer, review workflow and monthly reports. Enforced access rules in PostgreSQL (row-level security, triggers), so web, mobile and API clients get the same guarantees. <a href="https://madar-m.vercel.app/">Live: madar-m.vercel.app</a></p>
+      <p dir="rtl" align="right">بنيت تطبيق ويب وتطبيق موبايل من كود Expo واحد بواجهة عربية RTL كاملة، بخمس أدوار وأقسام ومهام يومية بمؤقت على الخادم وسير مراجعة وتقارير شهرية. قواعد الوصول متطبقة داخل PostgreSQL نفسها.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><b>Saffron House</b><br/><sub>restaurant platform · <code>React 19</code> <code>TypeScript</code> <code>Hono</code> <code>tRPC</code> <code>PostgreSQL</code> <code>Drizzle</code></sub></p>
+      <a href="https://saffron-house-beige.vercel.app/"><img src="./assets/projects/card-saffron.svg" alt="Project card: Saffron House restaurant platform" width="100%" loading="lazy" /></a>
+      <p>Built a customer store, a 13-page admin dashboard, plus kitchen, cashier and delivery screens on one 40-table PostgreSQL schema. Enforced six roles on the server for every procedure and validated prices and stock server-side. <a href="https://saffron-house-beige.vercel.app/">Live: saffron-house-beige.vercel.app</a></p>
+      <p dir="rtl" align="right">بنيت متجر للعملاء ولوحة إدارة من 13 صفحة وشاشات للمطبخ والكاشير والتوصيل على قاعدة بيانات من 40 جدول. الأدوار الستة متفحصة على الخادم في كل إجراء، والأسعار والمخزون بتتراجع على الخادم.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><b>Sanad</b><br/><sub>academic platform for university students · <code>React 19</code> <code>Hono</code> <code>tRPC</code> <code>Drizzle</code> <code>PostgreSQL</code></sub></p>
+      <a href="https://sanad-academic.vercel.app/"><img src="./assets/projects/card-sanad.svg" alt="Project card: Sanad academic platform" width="100%" loading="lazy" /></a>
+      <p>Built a platform with 62 tables, a 12-page admin panel, 16 permissions across 7 roles and a Telegram bot; seeded 107 Egyptian universities and 785 faculties; wrote 203 automated tests. Fixed security issues in its own code (password-reset token leak) and added login rate limiting. <a href="https://sanad-academic.vercel.app/">Live: sanad-academic.vercel.app</a></p>
+      <p dir="rtl" align="right">منصة من 62 جدول ولوحة إدارة من 12 صفحة و16 صلاحية على 7 أدوار وبوت تلجرام، مع 107 جامعة مصرية و785 كلية و203 اختبار آلي.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <p><b>Social Intelligence</b><br/><sub>social media intelligence platform · <code>React</code> <code>TypeScript</code> <code>Supabase</code></sub></p>
+      <a href="https://social-intelligence-gilt.vercel.app/"><img src="./assets/projects/card-social.svg" alt="Project card: Social Intelligence analytics platform" width="100%" loading="lazy" /></a>
+      <p>Built 54 database migrations and 8 Supabase edge functions (AI, checkout and webhook, notifications, reports) and integrated online payments. <a href="https://social-intelligence-gilt.vercel.app/">Live: social-intelligence-gilt.vercel.app</a></p>
+      <p dir="rtl" align="right">54 ترحيل لقاعدة البيانات و8 دوال Supabase (ذكاء اصطناعي، دفع وwebhook، إشعارات، تقارير) مع ربط الدفع الإلكتروني.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><b>NEXO</b><br/><sub>3D digital-safety game for kids · <code>TypeScript</code> <code>Three.js</code> <code>Vite</code> <code>Vitest</code></sub></p>
+      <a href="https://nexo-game-eight.vercel.app/"><img src="./assets/projects/card-nexo.svg" alt="Project card: NEXO digital-safety game" width="100%" loading="lazy" /></a>
+      <p>Built and published a finished Arabic-first game with an English toggle, 8 islands, 12 selectable heroes, per-world music, adaptive quality for weak phones, keyboard and screen-reader accessibility, and a teacher's guide. <a href="https://nexo-game-eight.vercel.app/">Live: nexo-game-eight.vercel.app</a> · <a href="https://github.com/moatazsmohamed/nexo-showcase">Showcase</a></p>
+      <p dir="rtl" align="right">لعبة كاملة بالعربي مع زر إنجليزي: 8 جزر و12 شخصية وموسيقى لكل عالم وجودة تتأقلم مع الموبايلات الضعيفة ودعم الكيبورد وقارئ الشاشة ودليل للمعلم.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><b>Rahma &amp; Noor</b><br/><sub>Islamic sadaqa jariya site · <code>React</code> <code>PWA</code> <code>Offline-first</code></sub></p>
+      <a href="https://rahma-noor.vercel.app/"><img src="./assets/projects/card-rahma.svg" alt="Project card: Rahma and Noor, an Islamic sadaqa jariya website" width="100%" loading="lazy" /></a>
+      <p>A calm, free, ad-free Islamic site: the full Quran, adhkar, duas and a shared khatma, with a private dedication page. Installable and works offline. <a href="https://rahma-noor.vercel.app/">Live: rahma-noor.vercel.app</a></p>
+      <p dir="rtl" align="right">موقع إسلامي هادئ ومجاني بلا إعلانات: القرآن كاملاً والأذكار والأدعية وختمة جماعية، مع صفحة إهداء خاصة. يُثبَّت كتطبيق ويعمل بدون إنترنت.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td width="33%" valign="top">
+      <p><b>Tasheela</b><br/><sub>Arabic accounting platform · <code>React</code> <code>tRPC</code> <code>Drizzle</code></sub></p>
+      <a href="https://tasheela.vercel.app/"><img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform" width="100%" loading="lazy" /></a>
+      <p>An Arabic platform that runs a working accounting team's day: records, review and reporting in one place. <a href="https://tasheela.vercel.app/">Live: tasheela.vercel.app</a></p>
+      <p dir="rtl" align="right">منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.</p>
+    </td>
+    <td width="33%"></td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top" colspan="3" align="center">
+      <p><b>Moataz Folio</b><br/><sub>personal portfolio</sub></p>
+      <a href="https://moataz.is-a.dev/"><img src="./assets/projects/card-folio.svg" alt="Project card: the Moataz Folio portfolio homepage" width="100%" loading="lazy" /></a>
+      <p>My personal portfolio: work, services and the stories behind each build. <a href="https://moataz.is-a.dev/">Live: moataz.is-a.dev</a></p>
+      <p dir="rtl" align="right">البورتفوليو الشخصي الجديد لعرض أعمالي وخدماتي وقصص كل مشروع.</p>
+    </td>
+  </tr>
+</table>
 
 <img src="assets/divider.svg" width="100%"/>
 
