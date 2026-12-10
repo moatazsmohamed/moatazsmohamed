@@ -2,44 +2,44 @@
   "name": "Moataz Mohamed",
   "login": "moatazsmohamed",
   "member_since": "2026-09-03",
-  "followers": 3,
+  "followers": 4,
   "repos": 12,
-  "total": 2823,
-  "current_streak": 16,
+  "total": 3123,
+  "current_streak": 17,
   "current_span": [
     "2026-11-24",
-    "2026-12-09"
+    "2026-12-10"
   ],
-  "longest_streak": 16,
+  "longest_streak": 17,
   "longest_span": [
     "2026-11-24",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "languages": [
     [
-      "TypeScript",
+      "JavaScript",
       3,
-      38
+      33
     ],
     [
-      "JavaScript",
-      2,
-      25
+      "TypeScript",
+      3,
+      33
     ],
     [
       "HTML",
       1,
-      12
+      11
     ],
     [
       "Python",
       1,
-      12
+      11
     ],
     [
       "CSS",
       1,
-      12
+      11
     ]
   ]
 }
