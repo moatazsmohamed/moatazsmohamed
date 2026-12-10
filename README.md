@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.svg">
-  <img src="assets/hero-banner.svg" width="100%" alt="Moataz Mohamed — full-stack software engineer, Arabic-first web products, Alexandria, Egypt">
+  <img src="assets/hero-banner.svg" width="100%" alt="Moataz Mohamed — full-stack developer, Arabic-first web products, Alexandria, Egypt">
 </picture>
 
 <br/>
@@ -13,11 +13,11 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-**Full-stack software engineer** building Arabic-first web products from database to deployment. 90+ repositories, 60+ of them with a live deployment. IT student at Borg El Arab Technological University, Alexandria, expected 2028.
+**Full-stack developer** building Arabic-first web products from database to deployment. 60+ published projects. IT student at Borg El Arab Technological University, Alexandria, expected 2028.
 
 <div dir="rtl" align="right">
 
-مهندس برمجيات Full-stack بيبني منتجات ويب عربية من قاعدة البيانات لحد النشر. أكتر من ٩٠ ريبو، وأكتر من ٦٠ منهم عليهم نسخة شغالة. طالب تكنولوجيا معلومات في جامعة برج العرب التكنولوجية، متوقع التخرج ٢٠٢٨.
+مطور Full-stack بيبني منتجات ويب عربية من قاعدة البيانات لحد النشر. أكتر من ٦٠ مشروع منشور. طالب تكنولوجيا معلومات في جامعة برج العرب التكنولوجية، متوقع التخرج ٢٠٢٨.
 
 </div>
 
@@ -25,7 +25,7 @@
 
 ## Selected work
 
-- **[NEXO](https://nexo.moataz.is-a.dev/)** · a finished 3D browser game that teaches children digital safety. Arabic-first with an English toggle, eight islands, twelve heroes, per-world music and adaptive quality for weak phones. [Screenshots](https://github.com/moatazsmohamed/nexo-showcase)
+- **[NEXO](https://nexo.moataz.is-a.dev/)** · a finished 3D browser game that teaches children digital safety. Arabic-first with an English toggle, five worlds and nine islands, twelve companion owls, per-world music and adaptive quality for weak phones. [Screenshots](https://github.com/moatazsmohamed/nexo-showcase)
 - **[Sanad](https://sanad-academic.vercel.app/)** · academic platform for Egyptian university students: 62 tables, seven roles, 16 permissions, a 12-page admin panel, a Telegram bot and 203 automated tests. [Showcase](https://github.com/moatazsmohamed/sanad-showcase)
 - **[ICPC Hub](https://icpc-hub.vercel.app/)** · training and contest platform for competitive programming: a 500-problem bank with graded hints, contest simulation, and coach and admin dashboards, all Arabic RTL.
 - **[Rahma & Noor](https://rahma-noor.vercel.app/)** · free, ad-free Islamic site with the full Quran, adhkar and a shared khatma; installable and works offline.
