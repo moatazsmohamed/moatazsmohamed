@@ -43,6 +43,31 @@ Arabic-first is the default, not an afterthought: right-to-left layouts, Arabic 
 
 <img src="assets/divider.svg" width="100%"/>
 
+## Signals
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
+  <img src="assets/telemetry.svg" width="100%" alt="Total contributions, current streak and longest streak">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-graph-light.svg">
+  <img src="assets/activity-graph.svg" width="100%" alt="Daily contribution graph for the last 30 days">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/language-spectrum-light.svg">
+  <img src="assets/language-spectrum.svg" width="100%" alt="Language mix across public repositories">
+</picture>
+
+</div>
+
+<sub>Drawn from the GitHub API by <a href="scripts/make_telemetry.py">make_telemetry.py</a> and committed to this repo, so nothing here can rate-limit or go dark. Regenerated daily by <a href=".github/workflows/telemetry.yml">telemetry.yml</a>.</sub>
+
+<img src="assets/divider.svg" width="100%"/>
+
 ## Education
 
 **Borg El Arab Technological University** · Information Technology, Faculty of Industry and Energy Technology · Alexandria, Egypt · expected graduation 2028
