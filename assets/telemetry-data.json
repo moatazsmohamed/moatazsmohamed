@@ -3,43 +3,43 @@
   "login": "moatazsmohamed",
   "member_since": "2026-09-03",
   "followers": 4,
-  "repos": 12,
-  "total": 3406,
-  "current_streak": 18,
+  "repos": 13,
+  "total": 3796,
+  "current_streak": 19,
   "current_span": [
     "2026-11-24",
-    "2026-12-11"
+    "2026-12-12"
   ],
-  "longest_streak": 18,
+  "longest_streak": 19,
   "longest_span": [
     "2026-11-24",
-    "2026-12-11"
+    "2026-12-12"
   ],
   "languages": [
     [
       "TypeScript",
-      3,
-      33
+      4,
+      40
     ],
     [
       "JavaScript",
       3,
-      33
+      30
     ],
     [
       "Python",
       1,
-      11
+      10
     ],
     [
       "CSS",
       1,
-      11
+      10
     ],
     [
       "HTML",
       1,
-      11
+      10
     ]
   ]
 }
