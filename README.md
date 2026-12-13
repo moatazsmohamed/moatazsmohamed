@@ -73,6 +73,14 @@
 
 </div>
 
+<a href="https://tasnim-ahmed.pages.dev"><img src="assets/cv/shots/tasnim-ahmed.png" width="100%" alt="فرح تسنيم وأحمد — دعوة فرح رقمية"></a>
+
+<div dir="rtl" align="right">
+
+**فرح تسنيم وأحمد** — دعوة فرح رقمية بالعربي والإنجليزي: حكايتنا، التفاصيل، عد تنازلي، المكان، البرنامج، والتهاني.
+
+</div>
+
 <a href="https://m3tz.is-a.dev"><img src="assets/cv/shots/folio.png" width="100%" alt="البورتفوليو الشخصي"></a>
 
 <div dir="rtl" align="right">
