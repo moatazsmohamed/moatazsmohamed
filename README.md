@@ -13,11 +13,11 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-**Full-stack developer** building Arabic-first web products from database to deployment. 60+ published projects. IT student at Borg El Arab Technological University, Alexandria, expected 2028.
+**Full-stack developer** building Arabic-first web products from database to deployment. 70+ published projects. IT student at Borg El Arab Technological University, Alexandria, expected 2028.
 
 <div dir="rtl" align="right">
 
-مطور Full-stack بيبني منتجات ويب عربية من قاعدة البيانات لحد النشر. أكتر من ٦٠ مشروع منشور. طالب تكنولوجيا معلومات في جامعة برج العرب التكنولوجية، متوقع التخرج ٢٠٢٨.
+مطور Full-stack بيبني منتجات ويب عربية من قاعدة البيانات لحد النشر. أكتر من ٧٠ مشروع منشور. طالب تكنولوجيا معلومات في جامعة برج العرب التكنولوجية، متوقع التخرج ٢٠٢٨.
 
 </div>
 
@@ -83,18 +83,28 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td width="33%" valign="top">
       <p><b>Tasheela</b><br/><sub>Arabic accounting platform · <code>React</code> <code>tRPC</code> <code>Drizzle</code></sub></p>
       <a href="https://tasheela.vercel.app/"><img src="./assets/projects/card-tasheela.svg" alt="Project card: Tasheela, an Arabic accounting platform" width="100%" loading="lazy" /></a>
       <p>An Arabic platform that runs a working accounting team's day: records, review and reporting in one place. <a href="https://tasheela.vercel.app/">Live: tasheela.vercel.app</a></p>
       <p dir="rtl" align="right">منصة عربية تدير يوم فريق محاسبة كامل: التسجيل والمراجعة والتقارير في مكان واحد.</p>
     </td>
-    <td width="33%"></td>
+    <td width="33%" valign="top">
+      <p><b>ICPC Hub</b><br/><sub>Arabic ICPC training and contest platform · <code>React</code> <code>Express</code> <code>Supabase</code></sub></p>
+      <a href="https://icpc-hub.vercel.app/"><img src="./assets/projects/card-icpc.svg" alt="Project card: ICPC Hub, an Arabic ICPC training and contest platform" width="100%" loading="lazy" /></a>
+      <p>A 545-problem bank with graded hints, a real judge in an isolated sandbox, coach dashboards and contest simulation, Arabic RTL throughout. <a href="https://icpc-hub.vercel.app/">Live: icpc-hub.vercel.app</a></p>
+      <p dir="rtl" align="right">بنك من 545 مسألة بتلميحات متدرجة، وتصحيح حقيقي على sandbox معزول، ولوحة مدرب ومحاكاة مسابقة، بواجهة عربية RTL.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><b>Motrix Hub</b><br/><sub>digital operations center · <code>Next.js</code> <code>Supabase</code></sub></p>
+      <a href="https://motrix-hub.vercel.app/"><img src="./assets/projects/card-motrix.svg" alt="Project card: Motrix Hub, a digital operations center" width="100%" loading="lazy" /></a>
+      <p>One command center for repositories, deployments, websites, environments and incidents, with identity and operations in one place. <a href="https://motrix-hub.vercel.app/">Live: motrix-hub.vercel.app</a></p>
+      <p dir="rtl" align="right">مركز قيادة واحد للمستودعات والنشر والمواقع والبيئات والأعطال، مع الهوية والعمليات في مكان واحد.</p>
+    </td>
   </tr>
 </table>
 
-**More public code:** [ICPC Hub](https://icpc-hub.vercel.app/) · Arabic RTL training and contest platform, 500-problem bank with graded hints and coach dashboards. [fullstack-starter](https://github.com/moatazsmohamed/fullstack-starter) · Arabic-first Next.js starter with Prisma, PostgreSQL, tests and CI, published as a template. [warehouse-manager-showcase](https://github.com/moatazsmohamed/warehouse-manager-showcase) · stock-count walkthrough with manager approval and an atomic movement log.
+**More public code:** [arabic-intl](https://github.com/moatazsmohamed/arabic-intl) · Arabic-first formatting and timezone-safe date utilities built on Intl, zero dependencies. [fullstack-starter](https://github.com/moatazsmohamed/fullstack-starter) · Arabic-first Next.js starter with Prisma, PostgreSQL, tests and CI, published as a template. [warehouse-manager-showcase](https://github.com/moatazsmohamed/warehouse-manager-showcase) · stock-count walkthrough with manager approval and an atomic movement log.
 
 <img src="assets/divider.svg" width="100%"/>
 
