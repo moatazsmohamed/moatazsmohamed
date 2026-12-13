@@ -114,10 +114,12 @@
 
 ## ٠٥ · تواصل
 
+<a href="mailto:mtzm2225@gmail.com"><img src="assets/cv/icons/envelope.svg" width="16" alt="البريد"> &nbsp;mtzm2225@gmail.com</a><br/>
+<a href="https://wa.me/201035712862"><img src="assets/cv/icons/whatsapp.svg" width="16" alt="واتساب"> &nbsp;واتساب</a><br/>
 <a href="https://github.com/moatazsmohamed"><img src="assets/cv/icons/github.svg" width="16" alt="GitHub"> &nbsp;GitHub</a><br/>
 <a href="https://m3tz.is-a.dev"><img src="assets/cv/icons/globe.svg" width="16" alt="البورتفوليو"> &nbsp;البورتفوليو</a><br/>
 <a href="https://x.com/Moataz_Mohame"><img src="assets/cv/icons/x.svg" width="16" alt="X"> &nbsp;X</a><br/>
 <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/cv/icons/linkedin.svg" width="16" alt="LinkedIn"> &nbsp;LinkedIn</a><br/>
-<a href="mailto:mtzm2225@gmail.com"><img src="assets/cv/icons/envelope.svg" width="16" alt="البريد"> &nbsp;mtzm2225@gmail.com</a>
+<a href="tel:+201035712862"><img src="assets/cv/icons/phone.svg" width="16" alt="تليفون"> &nbsp;+20 103 571 2862</a>
 
 </div>
