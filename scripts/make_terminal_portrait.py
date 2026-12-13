@@ -131,7 +131,7 @@ def build(avatar_path, out_path, static=False):
         ("Stack", "React · Next.js · TypeScript"),
         ("Data", "Supabase · PostgreSQL"),
         ("Study", "IT @ BATU"),
-        ("Live", "60+ live deployments"),
+        ("Live", "70+ live deployments"),
     ]
 
     info_x = 306

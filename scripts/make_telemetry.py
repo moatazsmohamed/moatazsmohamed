@@ -92,6 +92,9 @@ def collect():
             totalCount
             nodes { name stargazerCount primaryLanguage { name } }
           }
+          allPublic: repositories(ownerAffiliations:OWNER, privacy:PUBLIC) {
+            totalCount
+          }
           contributionsCollection {
             contributionCalendar {
               totalContributions
@@ -148,7 +151,8 @@ def collect():
         "login": data["login"],
         "member_since": data["createdAt"][:10],
         "followers": data["followers"]["totalCount"],
-        "repos": data["repositories"]["totalCount"],
+        "repos": data["allPublic"]["totalCount"],
+        "origin_repos": data["repositories"]["totalCount"],
         "total": data["contributionsCollection"]["contributionCalendar"]["totalContributions"],
         "days": days,
         "current_streak": current,
@@ -327,7 +331,7 @@ def languages_svg(d, t, light):
     s.append(f'<text x="24" y="32" fill="{t["title"]}" font-size="13.5" font-weight="700">'
              f'Language Spectrum</text>')
     s.append(f'<text x="{W-24}" y="32" text-anchor="end" fill="{t["dim"]}" font-size="11">'
-             f'across {d["repos"]} public repositories</text>')
+             f'across {d["origin_repos"]} original repositories</text>')
 
     bar_x, bar_y, bar_h = 24, 52, 14
     bar_w = W - 48
