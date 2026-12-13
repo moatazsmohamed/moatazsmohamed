@@ -33,7 +33,7 @@
 
 | الريبوهات | المساهمات | اللغات |
 |:--|:--|:--|
-| ١٤ ريبو عام | ٣٩٦٥ مساهمة | TypeScript ٤٠٪ · JavaScript ٣٠٪ |
+| ١٤ ريبو عام | ٣٩٦٥ مساهمة | TypeScript 40% · JavaScript 30% |
 
 <img src="assets/cv/band-4.svg" width="100%" alt="">
 
