@@ -126,6 +126,6 @@
 | <a href="https://m3tz.is-a.dev"><img src="assets/cv/icons/globe.svg" width="18" alt=""></a> | [البورتفوليو](https://m3tz.is-a.dev) |
 | <a href="https://x.com/Moataz_Mohame"><img src="assets/cv/icons/x.svg" width="18" alt=""></a> | [X](https://x.com/Moataz_Mohame) |
 | <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/cv/icons/linkedin.svg" width="18" alt=""></a> | [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399) |
-| <a href="tel:+201035712862"><img src="assets/cv/icons/phone.svg" width="18" alt=""></a> | [+20 103 571 2862](tel:+201035712862) |
+| <a href="tel:+201035712862"><img src="assets/cv/icons/phone.svg" width="18" alt=""></a> | [&lrm;+20&nbsp;103&nbsp;571&nbsp;2862&lrm;](tel:+201035712862) |
 
 </div>
