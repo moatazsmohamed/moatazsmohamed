@@ -10,30 +10,34 @@
 
 <img src="assets/cv/band-1.svg" width="100%" alt="">
 
-## ٠١ · الخبرة
+## الخبرة
 
 **مدير فرع ومخزن** — سمير الاسكندراني · من ٢٠٢٤
 
 <img src="assets/cv/band-2.svg" width="100%" alt="">
 
-## ٠٢ · التعليم
+## التعليم
 
 **جامعة برج العرب التكنولوجية (BATU)** — تكنولوجيا المعلومات · متوقع التخرج ٢٠٢٨
 
 <img src="assets/cv/band-3.svg" width="100%" alt="">
 
-## ٠٣ · المهارات
+## المهارات
 
-- **الواجهة:** React · Next.js · TypeScript · Tailwind CSS
-- **البيانات:** PostgreSQL · Supabase · Drizzle · tRPC
-- **الموبايل:** React Native (Expo)
-- **النشر:** Vercel · GitHub Actions
+| | |
+|:--|:--|
+| **الواجهة** | React · Next.js · TypeScript · Tailwind CSS |
+| **البيانات** | PostgreSQL · Supabase · Drizzle · tRPC |
+| **الموبايل** | React Native (Expo) |
+| **النشر** | Vercel · GitHub Actions |
 
-<sub>١٤ ريبو عام · ٣٩٦٥ مساهمة · TypeScript ٤٠٪ · JavaScript ٣٠٪</sub>
+| الريبوهات | المساهمات | اللغات |
+|:--|:--|:--|
+| ١٤ ريبو عام | ٣٩٦٥ مساهمة | TypeScript ٤٠٪ · JavaScript ٣٠٪ |
 
 <img src="assets/cv/band-4.svg" width="100%" alt="">
 
-## ٠٤ · المشاريع
+## المشاريع
 
 </div>
 
@@ -112,7 +116,7 @@
 
 <img src="assets/cv/band-5.svg" width="100%" alt="">
 
-## ٠٥ · تواصل
+## تواصل
 
 <a href="mailto:mtzm2225@gmail.com"><img src="assets/cv/icons/envelope.svg" width="16" alt="البريد"> &nbsp;mtzm2225@gmail.com</a><br/>
 <a href="https://wa.me/201035712862"><img src="assets/cv/icons/whatsapp.svg" width="16" alt="واتساب"> &nbsp;واتساب</a><br/>
