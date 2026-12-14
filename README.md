@@ -16,7 +16,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/%F0%9F%93%8D-Alexandria%2C_Egypt-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=ffff23" alt="Alexandria, Egypt"/>
-  <img src="https://img.shields.io/badge/%F0%9F%8E%93-IT_Student_%40_BATU-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=ffff8a" alt="IT student at BATU"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93-IT_Graduate_%40_BATU-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=ffff8a" alt="IT graduate, Borg El Arab Technological University"/>
   <img src="https://img.shields.io/badge/Open_to-Junior_roles_%26_internships-0A0A0A?style=for-the-badge&labelColor=0A0A0A&color=ffff23" alt="Open to junior roles and internships"/>
 </p>
 
@@ -30,11 +30,11 @@
 
 <h2 align="center">Profile</h2>
 
-Second-year IT student who builds Arabic-first full-stack web products and games end to end: database schema, permissions, server logic, responsive RTL interfaces and deployment. 80+ repositories on GitHub, more than 60 of them with a live deployment. Looking for an internship or junior developer role.
+IT graduate from Borg El Arab Technological University who builds Arabic-first full-stack web products and games end to end: database schema, permissions, server logic, responsive RTL interfaces and deployment. 80+ repositories on GitHub, more than 60 of them with a live deployment. Looking for a junior developer role or an internship.
 
 <div dir="rtl" align="right">
 
-طالب في تانية تكنولوجيا معلومات بيبني منتجات ويب وألعاب عربية كاملة من الأول للآخر: قاعدة البيانات والصلاحيات ومنطق الخادم وواجهات RTL متجاوبة والنشر. أكتر من 80 ريبو على جيت هاب، وأكتر من 60 منهم عليهم نسخة شغالة. بدور على تدريب أو وظيفة مطور Junior.
+متخرج من قسم تكنولوجيا المعلومات، كلية تكنولوجيا الصناعة والطاقة، جامعة برج العرب التكنولوجية، بيبني منتجات ويب وألعاب عربية كاملة من الأول للآخر: قاعدة البيانات والصلاحيات ومنطق الخادم وواجهات RTL متجاوبة والنشر. أكتر من 80 ريبو على جيت هاب، وأكتر من 60 منهم عليهم نسخة شغالة. بدور على وظيفة مطور Junior أو تدريب.
 
 </div>
 
@@ -42,9 +42,9 @@ Second-year IT student who builds Arabic-first full-stack web products and games
 
 <h2 align="center">Education</h2>
 
-**Borg El Arab Technological University** · B.Sc. Information Technology (Faculty of Industry and Energy Technology) · Alexandria, Egypt · expected graduation 2028
+**Borg El Arab Technological University** · B.Sc. Information Technology (Faculty of Industry and Energy Technology) · Alexandria, Egypt
 
-Second year. Coursework: web development, C programming, networking and cybersecurity fundamentals, IoT.
+Coursework: web development, C programming, networking and cybersecurity fundamentals, IoT.
 
 <img src="assets/divider.svg" width="100%"/>
 
