@@ -5,25 +5,25 @@
   "followers": 5,
   "repos": 27,
   "origin_repos": 23,
-  "total": 6149,
-  "current_streak": 32,
+  "total": 6165,
+  "current_streak": 33,
   "current_span": [
     "2026-11-24",
-    "2026-12-25"
+    "2026-12-26"
   ],
-  "longest_streak": 32,
+  "longest_streak": 33,
   "longest_span": [
     "2026-11-24",
-    "2026-12-25"
+    "2026-12-26"
   ],
   "languages": [
     [
-      "TypeScript",
-      6,
-      30
+      "HTML",
+      7,
+      35
     ],
     [
-      "HTML",
+      "TypeScript",
       6,
       30
     ],
@@ -39,11 +39,6 @@
     ],
     [
       "Shell",
-      1,
-      5
-    ],
-    [
-      "CSS",
       1,
       5
     ]
