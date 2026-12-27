@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-12-27",
-  "source": "GitHub connector: default branch head and push Actions runs; releases await API",
+  "source": "Public GitHub REST: default-branch commit, push Actions runs, latest stable GitHub release, package manifest",
   "projects": [
     {
       "slug": "haris",
@@ -10,32 +10,37 @@
       "head": "5d7d3174d8b195bf388deb4f012eb2d630bf17af",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
+      "manifest": "0.1.0",
+      "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
         "url": "https://github.com/moatazsmohamed/haris/actions/runs/52143717491"
       },
       "release": {
-        "state": "unknown"
-      },
-      "manifest": "0.1.0"
+        "state": "none"
+      }
     },
     {
       "slug": "icpc-hub",
       "label": "ICPC Hub",
       "branch": "main",
-      "head": "c70450f3cfb874c79b21ed7fea0a01b4e9ab9c93",
-      "head_date": "2026-12-18",
+      "head": "1e317d69c9714338bf6e5ca317f353d66737b9eb",
+      "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
+      "manifest": "0.1.0",
+      "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/50384196929"
+        "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/52144714616"
       },
       "release": {
-        "state": "unknown"
-      },
-      "manifest": "0.1.0"
+        "state": "published",
+        "tag": "v0.6.1",
+        "date": "2026-12-15",
+        "url": "https://github.com/moatazsmohamed/icpc-hub/releases/tag/v0.6.1"
+      }
     },
     {
       "slug": "arabic-intl",
@@ -44,15 +49,23 @@
       "head": "ba202c288b2a70e1188f600338c1f025d81f383d",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
+      "manifest": "0.4.0",
+      "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
         "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52143428353"
       },
       "release": {
-        "state": "unknown"
+        "state": "published",
+        "tag": "v0.3.0",
+        "date": "2026-12-17",
+        "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.3.0"
       },
-      "manifest": "0.4.0"
+      "npm": {
+        "state": "published",
+        "version": "0.3.0"
+      }
     },
     {
       "slug": "nexo-game",
@@ -61,15 +74,16 @@
       "head": "5110da57b4c34c833f6edf9f3c35608490f4e137",
       "head_date": "2026-12-14",
       "checked_at": "2026-12-27",
+      "manifest": "0.1.0",
+      "stale": false,
       "ci": {
         "state": "passed",
-        "count": 2,
-        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/51701534290"
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/49336944564"
       },
       "release": {
-        "state": "unknown"
-      },
-      "manifest": "0.1.0"
+        "state": "none"
+      }
     },
     {
       "slug": "fullstack-starter",
@@ -78,15 +92,16 @@
       "head": "e0820c17c1389e697d63aa0106c3d007853772a5",
       "head_date": "2026-12-14",
       "checked_at": "2026-12-27",
+      "manifest": "0.1.0",
+      "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
         "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/49293365436"
       },
       "release": {
-        "state": "unknown"
-      },
-      "manifest": "0.1.0"
+        "state": "none"
+      }
     },
     {
       "slug": "motrix-hub",
@@ -95,15 +110,16 @@
       "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
+      "manifest": "0.1.0",
+      "stale": false,
       "ci": {
         "state": "no_run",
         "count": 0,
         "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
       },
       "release": {
-        "state": "unknown"
-      },
-      "manifest": "0.1.0"
+        "state": "none"
+      }
     }
   ]
 }
