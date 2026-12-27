@@ -5,7 +5,7 @@ on:
     - cron: "17 3 * * *"      # every day, 03:17 UTC
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, profile/motion]   # profile/motion: temporary, for the README preview run
     paths:
       - "scripts/**"
       - ".github/workflows/telemetry.yml"
