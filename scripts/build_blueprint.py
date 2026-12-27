@@ -8,7 +8,7 @@ import json, math
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets'/'blueprint'
 OUT.mkdir(parents=True,exist_ok=True)
-GOLD='#FFD400'; IVORY='#F5F0DE'; DIM='#B5B2A6'; BG='#0A0A0C'; PANEL='#0F1114'; LINE='#3B3E40'
+GOLD='#F4C94E'; IVORY='#F5F0DE'; DIM='#B5B2A6'; BG='#0E1215'; PANEL='#12171C'; LINE='#3B3E40'
 MONO="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
 SANS="DejaVu Sans, Arial, Helvetica, sans-serif"
 def t(x,y,txt,size=16,fill=IVORY,weight=400,mono=False,extra=''):
@@ -41,7 +41,7 @@ def icon(kind,x,y,s=36):
 
 def hero():
     b=rect(0,0,1000,272,BG,LINE,14)
-    b+='<defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#343A3C" stroke-width=".65"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#F5C842" stop-opacity=".22"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#F5C842" stop-opacity=".05"/><stop offset="1" stop-color="#F5C842" stop-opacity=".30"/></linearGradient><linearGradient id="beamL" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="-210" y2="0"><stop stop-color="#FFD400" stop-opacity=".30"/><stop offset=".55" stop-color="#FFD400" stop-opacity=".08"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></linearGradient><linearGradient id="beamR" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="210" y2="0"><stop stop-color="#FFD400" stop-opacity=".30"/><stop offset=".55" stop-color="#FFD400" stop-opacity=".08"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></linearGradient><radialGradient id="lampglow"><stop stop-color="#FFD400" stop-opacity=".55"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></radialGradient><linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F0DE"/><stop offset=".45" stop-color="#FFF6C8"/><stop offset=".5" stop-color="#FFD400"/><stop offset=".56" stop-color="#FFF6C8"/><stop offset="1" stop-color="#F5F0DE"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient><linearGradient id="shimmer2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD400"/><stop offset=".5" stop-color="#FFF3B0"/><stop offset="1" stop-color="#FFD400"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient></defs>'
+    b+='<defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#343A3C" stroke-width=".65"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#F5C842" stop-opacity=".22"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#F5C842" stop-opacity=".05"/><stop offset="1" stop-color="#F5C842" stop-opacity=".30"/></linearGradient><linearGradient id="beamL" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="-210" y2="0"><stop stop-color="#F4C94E" stop-opacity=".30"/><stop offset=".55" stop-color="#F4C94E" stop-opacity=".08"/><stop offset="1" stop-color="#F4C94E" stop-opacity="0"/></linearGradient><linearGradient id="beamR" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="210" y2="0"><stop stop-color="#F4C94E" stop-opacity=".30"/><stop offset=".55" stop-color="#F4C94E" stop-opacity=".08"/><stop offset="1" stop-color="#F4C94E" stop-opacity="0"/></linearGradient><radialGradient id="lampglow"><stop stop-color="#F4C94E" stop-opacity=".55"/><stop offset="1" stop-color="#F4C94E" stop-opacity="0"/></radialGradient><linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F0DE"/><stop offset=".45" stop-color="#FFF6C8"/><stop offset=".5" stop-color="#F4C94E"/><stop offset=".56" stop-color="#FFF6C8"/><stop offset="1" stop-color="#F5F0DE"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient><linearGradient id="shimmer2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4C94E"/><stop offset=".5" stop-color="#FFF3B0"/><stop offset="1" stop-color="#F4C94E"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient></defs>'
     b+=rect(12,12,976,248,'url(#grid)', '#252B30',10)
     for k,seg in enumerate(['M14 43V14H43','M957 14H986V43','M957 258H986V229','M14 229V258H43']):
         b+=f'<g opacity=".5">{path(seg,GOLD,width=1.6)}<animate attributeName="opacity" values=".45;1;.45" keyTimes="0;.5;1" dur="8s" begin="-{k*2}s" repeatCount="indefinite"/></g>'
@@ -91,20 +91,20 @@ def hero():
     svg('hero.svg',1000,272,b,'Moataz Mohamed — original Alexandria lighthouse blueprint')
 
 def status(d):
-    b=panel(0,0,580,166)+panel(590,0,410,166)
+    b=panel(0,0,580,150)+panel(590,0,410,150)
     for a,c in enumerate(['#E66A5E',GOLD,'#62BC7A']): b+=circle(18+a*15,17,4,c)
     b+=t(77,21,'moataz@dev:~',13,DIM,400,True)+path('M1 32H579',LINE,width=1)
     for i,(cmd,val) in enumerate([('whoami','Moataz Mohamed'),('focus','Arabic-first web & mobile products'),('stack','Next.js · TypeScript · React · Supabase')]):
         y=49+33*i
         b+=t(16,y,'> '+cmd,12,GOLD,700,True)+t(27,y+15,val,13,IVORY,400,True)
-    b+=t(26,143,'> building...',12,GOLD,400,True)+rect(129,132,7,12,GOLD,extra='opacity=".9"')
+    b+=t(26,143,'> building...',12,GOLD,400,True)+f'<rect x="129" y="132" width="7" height="12" rx="1" fill="{GOLD}" opacity=".95"><animate attributeName="opacity" values=".95;.95;.18;.18;.95" keyTimes="0;.46;.5;.96;1" dur="1.2s" repeatCount="indefinite"/></rect>'
     b+=icon('bolt',605,9,20)+t(631,23,'GitHub telemetry',15,IVORY,700)+path('M591 32H999',LINE,width=1)
     metrics=[('Public repositories',d['public_repos']),('Followers',d['followers']),('Yearly contributions',f"{d['total']:,}")]
     for i,(label,v) in enumerate(metrics):
         y=54+i*28
         b+=circle(608,y-4,3,GOLD)+t(619,y,label,13,DIM)+t(982,y,str(v),16,GOLD,700,True,'text-anchor="end"')
     b+=t(605,142,'GitHub API snapshot  ·  '+d['as_of'],10,DIM,400,True)
-    svg('status.svg',1000,166,b,'Developer terminal and GitHub telemetry')
+    svg('status.svg',1000,150,b,'Developer terminal and GitHub telemetry')
 
 PROJECTS=[
  ('madar','Madar','Team operations platform','Expo · Supabase · PostgreSQL','layers'),

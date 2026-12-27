@@ -1,48 +1,18 @@
-<div align="center">
-  <img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack and AI developer building Arabic-first products in Alexandria, Egypt. Next.js, TypeScript, Supabase." />
-
-  [Portfolio](https://mo3taz.me) · [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399) · [Email](mailto:mtzm2225@gmail.com) · [Certificates](https://moatazsmohamed.github.io/certificates/)
-
-  <img src="assets/blueprint/status.svg" width="100%" alt="Developer terminal and GitHub account statistics, refreshed daily." />
-</div>
-
-## Featured projects
-
-<div align="center">
-  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-madar.svg"><img width="32%" src="assets/blueprint/card-madar.svg" alt="Madar — team operations project showcase" /></a>
-  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-saffron.svg"><img width="32%" src="assets/blueprint/card-saffron.svg" alt="Saffron House — restaurant platform project showcase" /></a>
-  <a href="https://github.com/moatazsmohamed/sanad-showcase"><img width="32%" src="assets/blueprint/card-sanad.svg" alt="SANAD — Arabic academic platform showcase" /></a>
-</div>
-<div align="center">
-  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-social.svg"><img width="32%" src="assets/blueprint/card-social.svg" alt="Social Intelligence — analytics dashboard showcase" /></a>
-  <a href="https://github.com/moatazsmohamed/nexo-game"><img width="32%" src="assets/blueprint/card-nexo.svg" alt="NEXO — 3D digital safety game" /></a>
-  <a href="https://github.com/moatazsmohamed/arabic-intl"><img width="32%" src="assets/blueprint/card-arabic-intl.svg" alt="arabic-intl — Arabic formatting library" /></a>
-</div>
-
-<div align="center">
-  <img src="assets/blueprint/activity.svg" width="100%" alt="Technical stack and contribution calendar drawn from GitHub data, last 26 weeks." />
-</div>
-
-<sub>Account data is a daily GitHub API snapshot, not a live presence or typing indicator. Contribution colors represent actual contribution counts.</sub>
-
-## More projects
-
-<div align="center">
-  <a href="https://github.com/moatazsmohamed/icpc-hub"><img width="32%" src="assets/blueprint/card-icpc.svg" alt="ICPC Hub — programming contest training" /></a>
-  <a href="https://github.com/moatazsmohamed/haris"><img width="32%" src="assets/blueprint/card-haris.svg" alt="Haris — Arabic website security scanner" /></a>
-  <a href="https://github.com/moatazsmohamed/linkscope"><img width="32%" src="assets/blueprint/card-linkscope.svg" alt="LinkScope — link intelligence" /></a>
-</div>
-
-## About me
-
-I build Arabic-first web and mobile products, from database design and permissions to responsive RTL interfaces and deployment.
-
-<div dir="rtl" align="right">
-
-معتز محمد، مطوّر برمجيات من الإسكندرية. أبني منتجات ويب وموبايل عربية أولًا، وأهتم بتجربة المستخدم والأداء وتصميم الأنظمة.
-
-</div>
-
-<div align="center">
-  <img src="assets/blueprint/lower.svg" width="100%" alt="Selected case studies, engineering approach, open source, learning, technical expertise and the Built in Alexandria footer." />
-</div>
+<!-- Alexandria Blueprint — owner-provided design reference.
+     Static panels preserve the source artwork; dynamic SVGs are refreshed by GitHub Actions. -->
+<div align="center"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack &amp; AI developer building Arabic-first products. Next.js / TypeScript / Supabase. Alexandria, Egypt. Animated Pharos lighthouse." /></div>
+<div align="center"><img src="assets/blueprint/status.svg" width="100%" alt="Developer terminal with blinking cursor and daily GitHub telemetry snapshot: public repositories, followers, yearly contributions." /></div>
+<div align="center"><img src="assets/blueprint/reference/featured-title.webp" width="100%" alt="Featured projects" /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-madar.svg"><img src="assets/blueprint/reference/card-madar.webp" width="32.6%" alt="Madar — Team operations platform. Expo, Supabase, PostgreSQL." /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-saffron.svg"><img src="assets/blueprint/reference/card-saffron.webp" width="32.6%" alt="Saffron House — Restaurant, store &amp; staff platform. React, Hono, tRPC." /></a> <a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/reference/card-sanad.webp" width="32.6%" alt="SANAD — Arabic academic platform. React, tRPC, PostgreSQL." /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-social.svg"><img src="assets/blueprint/reference/card-social.webp" width="32.6%" alt="Social Intelligence — Social media analytics dashboard. React, Supabase, Recharts." /></a> <a href="https://github.com/moatazsmohamed/nexo-game"><img src="assets/blueprint/reference/card-nexo.webp" width="32.6%" alt="NEXO — 3D game teaching digital safety. Three.js, TypeScript." /></a> <a href="https://github.com/moatazsmohamed/arabic-intl"><img src="assets/blueprint/reference/card-arabic-intl.webp" width="32.6%" alt="arabic-intl — Arabic formatting utilities. TypeScript, npm, zero dependencies." /></a></div>
+<div align="center"><img src="assets/blueprint/activity.svg" width="100%" alt="Tech stack and real GitHub contribution activity over the last 26 weeks, with decorative animated snake. Snapshot date shown in the graphic." /></div>
+<div align="center"><img src="assets/blueprint/reference/case-title.webp" width="100%" alt="Selected case studies — a closer look at selected projects." /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/haris"><img src="assets/blueprint/reference/case-haris.webp" width="100%" alt="HARIS — Arabic-first web security surface scanner. Web security, TypeScript, Arabic-first." /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/icpc-hub"><img src="assets/blueprint/reference/case-icpc.webp" width="100%" alt="ICPC HUB — Programming contest training and practice. Competitive programming, full-stack, ICPC." /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/reference/case-sanad.webp" width="100%" alt="SANAD — Academic platform for students and faculty. Academic workflows, resources and announcements." /></a></div>
+<div align="center"><img src="assets/blueprint/reference/engineering.webp" width="100%" alt="Engineering approach: Discover, Design, Build, Test, Ship." /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/arabic-intl"><img src="assets/blueprint/reference/open-source.webp" width="100%" alt="Open source: arabic-intl. TypeScript utilities for Arabic-friendly internationalization, with zero dependencies and ESM + CJS builds." /></a></div>
+<div align="center"><a href="https://moatazsmohamed.github.io/certificates/"><img src="assets/blueprint/reference/learning.webp" width="100%" alt="Learning &amp; certifications: selected Coursera, IBM, Oracle and HP LIFE learning tracks, not a claim of credentials. View certificate portfolio." /></a></div>
+<div align="center"><img src="assets/blueprint/reference/expertise.webp" width="100%" alt="What I work with: RTL and accessibility, APIs and databases, AI and RAG, testing and CI." /></div>
+<div align="center"><img src="assets/blueprint/reference/footer-top.webp" width="100%" alt="Built in Alexandria. Engineering practical solutions from the Mediterranean coast." /></div>
+<div align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/reference/footer-portfolio.webp" width="29.2%" alt="Portfolio: mo3taz.me" /></a><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/blueprint/reference/footer-linkedin.webp" width="16.5%" alt="LinkedIn" /></a><a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/reference/footer-github.webp" width="17.7%" alt="GitHub" /></a><a href="mailto:moataz@mo3taz.me"><img src="assets/blueprint/reference/footer-email.webp" width="36.3%" alt="Email: moataz@mo3taz.me" /></a></div>
