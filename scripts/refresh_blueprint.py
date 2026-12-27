@@ -56,5 +56,12 @@ def main():
     tmp.write_text(json.dumps(d,indent=2)+'\n')
     tmp.replace(DEST)
     render()
+    try:
+        from refresh_engineering import main as refresh_engineering
+        refresh_engineering()
+    except Exception as exc:
+        # Keep the previous engineering snapshot; contribution data still refreshes.
+        print("Engineering refresh unavailable:", type(exc).__name__)
 
 if __name__=='__main__': main()
+

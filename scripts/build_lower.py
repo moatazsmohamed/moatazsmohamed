@@ -259,3 +259,7 @@ if __name__ == '__main__':
 
     from build_profile_v3 import main as build_profile_v3
     build_profile_v3()
+
+
+    from build_engineering import main as build_engineering
+    build_engineering()

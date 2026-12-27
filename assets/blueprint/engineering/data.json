@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-27",
+  "source": "GitHub connector: default branch head and push Actions runs; releases await API",
+  "projects": [
+    {
+      "slug": "haris",
+      "label": "HARIS",
+      "branch": "main",
+      "head": "5d7d3174d8b195bf388deb4f012eb2d630bf17af",
+      "head_date": "2026-12-27",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "passed",
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52143717491"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.1.0"
+    },
+    {
+      "slug": "icpc-hub",
+      "label": "ICPC Hub",
+      "branch": "main",
+      "head": "c70450f3cfb874c79b21ed7fea0a01b4e9ab9c93",
+      "head_date": "2026-12-18",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "passed",
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/50384196929"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.1.0"
+    },
+    {
+      "slug": "arabic-intl",
+      "label": "arabic-intl",
+      "branch": "main",
+      "head": "ba202c288b2a70e1188f600338c1f025d81f383d",
+      "head_date": "2026-12-27",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "passed",
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52143428353"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.4.0"
+    },
+    {
+      "slug": "nexo-game",
+      "label": "NEXO",
+      "branch": "main",
+      "head": "5110da57b4c34c833f6edf9f3c35608490f4e137",
+      "head_date": "2026-12-14",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "passed",
+        "count": 2,
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/51701534290"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.1.0"
+    },
+    {
+      "slug": "fullstack-starter",
+      "label": "Fullstack Starter",
+      "branch": "main",
+      "head": "e0820c17c1389e697d63aa0106c3d007853772a5",
+      "head_date": "2026-12-14",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "passed",
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/49293365436"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.1.0"
+    },
+    {
+      "slug": "motrix-hub",
+      "label": "MOTRIX HUB",
+      "branch": "master",
+      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "head_date": "2026-12-27",
+      "checked_at": "2026-12-27",
+      "ci": {
+        "state": "no_run",
+        "count": 0,
+        "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
+      },
+      "release": {
+        "state": "unknown"
+      },
+      "manifest": "0.1.0"
+    }
+  ]
+}
