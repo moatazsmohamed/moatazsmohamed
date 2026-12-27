@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/build_blueprint.py'
+      - 'scripts/build_lower.py'
       - 'scripts/refresh_blueprint.py'
       - '.github/workflows/blueprint.yml'
 permissions:
@@ -26,7 +27,9 @@ jobs:
       - name: Fetch real GitHub data and build SVG panels
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/refresh_blueprint.py
+        run: |
+          python scripts/refresh_blueprint.py
+          python scripts/build_lower.py
       - name: Validate generated SVGs
         run: |
           python - <<'PY'
