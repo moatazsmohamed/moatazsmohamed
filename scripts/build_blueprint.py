@@ -369,7 +369,7 @@ def learning():
         b+=_mini(kind,x+204,54,17)
         for i,line in enumerate(wrap(desc,205,9.4)[:3]):
             b+=t(x+14,92+i*13,line,9.4,DIM)
-    b+=t(462,180,'View certificate portfolio',11,GOLD,700,'text-anchor="end"')
+    b+=t(456,180,'View certificate portfolio',11,GOLD,700,False,'text-anchor="end"')
     b+=path('M470 176h12 M482 176l-5-5 M482 176l-5 5',GOLD,width=1.1)
     svg('learning.svg',1000,200,b,'Learning and certification tracks')
 
@@ -411,7 +411,22 @@ def footer():
     b+=path('M916 46c5-7 15-7 19-1 7-4 15 0 15 6h-38c0-2 2-4 4-5z',GOLD,width=1,extra='opacity=".45"')
     svg('footer.svg',1000,176,b,'Built in Alexandria - links')
 
+
+def divider():
+    def _grid(x,y,w,h):
+        b=''
+        for i in range(x,x+w+1,16): b+=path(f'M{i} {y}v{h}','#303237',width=.6)
+        for i in range(y,y+h+1,16): b+=path(f'M{x} {i}h{w}','#303237',width=.6)
+        return b
+    b=path('M18 49H393 M607 49H982',GOLD,width=1)
+    b+=path('M18 43v12 M12 49h12 M982 43v12 M976 49h12',GOLD,width=1.2)
+    b+=_grid(416,1,168,64)+circle(500,42,32,'none','#706644')
+    b+=path('M404 59 433 56 449 60 466 54 483 59 500 54 517 59 535 54 554 60 573 56 596 59',GOLD,width=1.1)
+    b+=path('M458 56V43H486L490 27H494L496 13H504L506 27H510L514 43H542V56Z',GOLD,'#171B1E',1.25)+path('M493 13 500 5 507 13Z',GOLD)
+    b+=path('M507 15 588 4 M507 17 588 17 M507 19 588 31',GOLD,width=.7)
+    svg('section-divider.svg',1000,68,b,'Alexandria lighthouse divider')
+
 def main():
     d=json.loads((OUT/'data.json').read_text())
-    hero();status(d);cards();activity(d);links();case_studies();approach();open_source();learning();domains();footer()
+    hero();status(d);cards();activity(d)
 if __name__=='__main__': main()
