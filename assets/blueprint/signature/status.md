@@ -19,7 +19,7 @@ Snapshot: 2026-12-27. Metadata only; no private repository or account data.
 Stars and forks are totals across the seven selected public repositories (not all of Moataz’s repositories). They are not unique users.
 npm downloads are requests for arabic-intl in the reported date window; they are not unique installs or developers.
 
-- GitHub: Not yet verified.
-- npm: Not yet verified.
+- GitHub: repositories: 7, stars: 13, forks: 0, checked_at: 2026-12-27
+- npm: downloads: 942, start: 2026-11-27, end: 2026-12-26, checked_at: 2026-12-27
 
 Data refreshes through the existing scheduled profile workflow. An API failure retains the last observation and labels it stale.

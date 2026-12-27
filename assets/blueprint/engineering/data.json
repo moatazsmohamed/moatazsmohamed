@@ -7,7 +7,7 @@
       "slug": "haris",
       "label": "HARIS",
       "branch": "main",
-      "head": "5d7d3174d8b195bf388deb4f012eb2d630bf17af",
+      "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.1.0",
@@ -15,7 +15,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52143717491"
+        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52148882609"
       },
       "release": {
         "state": "none"
@@ -25,7 +25,7 @@
       "slug": "icpc-hub",
       "label": "ICPC Hub",
       "branch": "main",
-      "head": "1e317d69c9714338bf6e5ca317f353d66737b9eb",
+      "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.1.0",
@@ -33,7 +33,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/52144714616"
+        "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/52148823364"
       },
       "release": {
         "state": "published",
@@ -46,7 +46,7 @@
       "slug": "arabic-intl",
       "label": "arabic-intl",
       "branch": "main",
-      "head": "ba202c288b2a70e1188f600338c1f025d81f383d",
+      "head": "23439614b47d926a0c03518e0870ea965301778f",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.4.0",
@@ -54,7 +54,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52143428353"
+        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52148839295"
       },
       "release": {
         "state": "published",
@@ -71,15 +71,15 @@
       "slug": "nexo-game",
       "label": "NEXO",
       "branch": "main",
-      "head": "5110da57b4c34c833f6edf9f3c35608490f4e137",
-      "head_date": "2026-12-14",
+      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/49336944564"
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52148718208"
       },
       "release": {
         "state": "none"
@@ -89,15 +89,15 @@
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
       "branch": "main",
-      "head": "e0820c17c1389e697d63aa0106c3d007853772a5",
-      "head_date": "2026-12-14",
+      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
+      "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/49293365436"
+        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52148750793"
       },
       "release": {
         "state": "none"
