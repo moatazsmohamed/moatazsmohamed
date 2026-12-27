@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack and AI developer building Arabic-first products in Alexandria, Egypt. Next.js, TypeScript, Supabase." />
 
-  <a href="https://mo3taz.me"><img width="208" height="44" src="assets/blueprint/link-portfolio.svg" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img width="208" height="44" src="assets/blueprint/link-linkedin.svg" alt="LinkedIn" /></a> <a href="mailto:mtzm2225@gmail.com"><img width="208" height="44" src="assets/blueprint/link-email.svg" alt="Email" /></a> <a href="https://moatazsmohamed.github.io/certificates/"><img width="208" height="44" src="assets/blueprint/link-certificates.svg" alt="Certificates" /></a>
+  <a href="https://mo3taz.me"><img width="23.5%" src="assets/blueprint/link-portfolio.svg" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img width="23.5%" src="assets/blueprint/link-linkedin.svg" alt="LinkedIn" /></a> <a href="mailto:mtzm2225@gmail.com"><img width="23.5%" src="assets/blueprint/link-email.svg" alt="Email" /></a> <a href="https://moatazsmohamed.github.io/certificates/"><img width="23.5%" src="assets/blueprint/link-certificates.svg" alt="Certificates" /></a>
 
   <img src="assets/blueprint/status.svg" width="100%" alt="Developer terminal and GitHub account statistics, refreshed daily." />
 </div>
