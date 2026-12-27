@@ -78,13 +78,13 @@ Full-stack developer building Arabic-first web and mobile products with Next.js,
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-123047?style=flat-square&logo=typescript&logoColor=2FD4C6) ![Next.js](https://img.shields.io/badge/Next.js-123047?style=flat-square&logo=nextdotjs&logoColor=2FD4C6) ![React](https://img.shields.io/badge/React-123047?style=flat-square&logo=react&logoColor=2FD4C6) ![React Native](https://img.shields.io/badge/React%20Native-123047?style=flat-square&logo=expo&logoColor=2FD4C6) ![Supabase](https://img.shields.io/badge/Supabase-123047?style=flat-square&logo=supabase&logoColor=2FD4C6) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-123047?style=flat-square&logo=postgresql&logoColor=2FD4C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-123047?style=flat-square&logo=tailwindcss&logoColor=2FD4C6) ![Node.js](https://img.shields.io/badge/Node.js-123047?style=flat-square&logo=nodedotjs&logoColor=2FD4C6) ![tRPC](https://img.shields.io/badge/tRPC-123047?style=flat-square&logo=trpc&logoColor=2FD4C6) ![Hono](https://img.shields.io/badge/Hono-123047?style=flat-square&logo=hono&logoColor=2FD4C6) ![Vitest](https://img.shields.io/badge/Vitest-123047?style=flat-square&logo=vitest&logoColor=2FD4C6) ![Vercel](https://img.shields.io/badge/Vercel-123047?style=flat-square&logo=vercel&logoColor=2FD4C6) ![Git](https://img.shields.io/badge/Git-123047?style=flat-square&logo=git&logoColor=2FD4C6)
+![TypeScript](https://img.shields.io/badge/TypeScript-123047?style=flat-square&logo=typescript&logoColor=2FD4C6) ![Next.js](https://img.shields.io/badge/Next.js-123047?style=flat-square&logo=nextdotjs&logoColor=2FD4C6) ![React](https://img.shields.io/badge/React-123047?style=flat-square&logo=react&logoColor=2FD4C6) ![React Native](https://img.shields.io/badge/React%20Native-123047?style=flat-square&logo=expo&logoColor=2FD4C6) ![Supabase](https://img.shields.io/badge/Supabase-123047?style=flat-square&logo=supabase&logoColor=2FD4C6) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-123047?style=flat-square&logo=postgresql&logoColor=2FD4C6) ![Drizzle](https://img.shields.io/badge/Drizzle-123047?style=flat-square&logo=drizzle&logoColor=2FD4C6) ![Docker](https://img.shields.io/badge/Docker-123047?style=flat-square&logo=docker&logoColor=2FD4C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-123047?style=flat-square&logo=tailwindcss&logoColor=2FD4C6) ![Node.js](https://img.shields.io/badge/Node.js-123047?style=flat-square&logo=nodedotjs&logoColor=2FD4C6) ![tRPC](https://img.shields.io/badge/tRPC-123047?style=flat-square&logo=trpc&logoColor=2FD4C6) ![Hono](https://img.shields.io/badge/Hono-123047?style=flat-square&logo=hono&logoColor=2FD4C6) ![Vitest](https://img.shields.io/badge/Vitest-123047?style=flat-square&logo=vitest&logoColor=2FD4C6) ![Vercel](https://img.shields.io/badge/Vercel-123047?style=flat-square&logo=vercel&logoColor=2FD4C6) ![Git](https://img.shields.io/badge/Git-123047?style=flat-square&logo=git&logoColor=2FD4C6)
 
 </div>
 
-**Shipping with:** TypeScript · Next.js · React · React Native (Expo) · Supabase / PostgreSQL · Tailwind CSS · Node · tRPC · Hono · Vitest · Vercel · Git
+**Shipping with:** TypeScript · Next.js · React · React Native (Expo) · Supabase / PostgreSQL · Drizzle · Docker · Tailwind CSS · Node · tRPC · Hono · Express · Vitest · Vercel · Git
 
-**Learning / limited use:** Docker · Drizzle · Express · Python · AWS · Three.js
+**Learning / limited use:** Python · AWS · Three.js
 
 ---
 
@@ -100,7 +100,7 @@ Full-stack developer building Arabic-first web and mobile products with Next.js,
 
 </div>
 
-<sub>Both panels are rebuilt every morning by a workflow in this repo from my own GitHub data — no third-party service that can rate-limit or go dark. The snake updates itself the same way.</sub>
+<sub>Both panels are rebuilt every morning by a workflow in this repo from my own GitHub data — no third-party stats service that can rate-limit or go dark. The snake is redrawn the same way.</sub>
 
 ---
 
