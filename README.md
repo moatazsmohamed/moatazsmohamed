@@ -1,22 +1,34 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Moataz Mohamed, full-stack developer building Arabic-first web and mobile products" width="880" />
+<img src="assets/moataz.svg" alt="Moataz Mohamed, full-stack developer building Arabic-first web and mobile products" width="880" />
 
 [Portfolio](https://mo3taz.me) · [Email](mailto:mtzm2225@gmail.com) · [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399) · [Certificates](https://moatazsmohamed.github.io/certificates/)
 
 </div>
 
-## Featured
+I'm Moataz Mohamed, a full-stack developer in Alexandria, Egypt. I build software for Arabic speakers, from a programming contest platform to a 3D game where kids practice staying safe online.
 
-<div align="center">
+<div dir="rtl" align="right">
 
-<img src="assets/cards.svg" width="880" alt="Four projects: ICPC Hub (1,048 problems, 7,393 test cases, 3 hint levels), SANAD (62 tables, 203 tests, 107 universities), Haris (88 tests, 5 scan types, a 0-100 score) and arabic-intl (80 tests, 0 dependencies, ESM and CJS)" />
+أنا معتز محمد، مطوّر فول ستاك من الإسكندرية. ببني أدوات ومنصات بالعربي، من مكتبة بتسهّل على المطوّرين كتابة الأرقام بالحروف لحد لعبة بتعلّم الأطفال الأمان الرقمي بالعامية المصرية.
 
 </div>
 
 ## In one file
 
 <img src="assets/terminal.svg" alt="A terminal printing moataz.yaml: name, role, focus, stack, shipped projects, email, portfolio, GitHub" width="880" />
+
+## Live telemetry
+
+<img src="assets/telemetry.svg" alt="Contributions, current streak and longest streak, drawn from the GitHub API every morning" width="880" />
+
+## Featured projects
+
+<div align="center">
+
+<img src="assets/cards.svg" width="880" alt="Four projects: ICPC Hub (1,048 problems, 7,393 test cases, 3 hint levels), SANAD (62 tables, 203 tests, 107 universities), Haris (88 tests, 5 scan types, a 0-100 score) and arabic-intl (80 tests, 0 dependencies, ESM and CJS)" />
+
+</div>
 
 ## Every project
 
@@ -35,11 +47,11 @@
 
 <img src="assets/stack.svg" alt="Stack, daily: TypeScript, Next.js, React, Supabase, PostgreSQL, Tailwind. Also: Node.js, tRPC, Hono, Drizzle, Docker, Vitest, Expo, Git. Learning: Python, AWS, Three.js" width="880" />
 
-## By the numbers
+## Contribution activity
 
-<img src="assets/telemetry.svg" alt="Contributions, current streak and longest streak, drawn from the GitHub API every morning" width="880" />
+<img src="assets/snake.svg" alt="An animated golden snake moving across my GitHub contribution calendar" width="880" />
 
-<sub>Contributions, streaks and the language mix are drawn from my own GitHub data by a workflow in this repo. Nothing on this page comes from a third-party widget that can rate-limit or go dark.</sub>
+<sub>Every panel here is drawn by a workflow in this repository, from my own GitHub data. No third-party widget that can rate-limit or go dark.</sub>
 
 ## About
 
@@ -49,10 +61,4 @@ Full-stack developer in Alexandria, Egypt, building Arabic-first web and mobile 
 
 مطوّر فول ستاك من الإسكندرية، بيبني منتجات ويب وموبايل عربية أولًا: من تصميم قاعدة البيانات والصلاحيات، للواجهة من اليمين للشمال، للنشر. بستخدم الذكاء الاصطناعي في المكان اللي بيضيف فيه فعلًا، زي مساعد RAG اللي بيجاوب من ملفات المقررات مع استشهاد برقم الصفحة.
 
-</div>
-
----
-
-<div align="center">
-<sub>Every panel here is SVG drawn by <code>scripts/make_identity.py</code>: the wordmark is outlined from a typeface, the icons are Simple Icons (CC0), the portrait is mine. No badge rows, no third-party widgets.</sub>
 </div>
