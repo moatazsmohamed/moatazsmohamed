@@ -307,7 +307,175 @@ def contact():
         b+=f'<g><rect x="{x}" y="102" width="300" height="30" rx="8" fill="#14171B" stroke="#3F423F"/>'+t(x+12,121,label,9,DIM,400,True)+t(x+70,122,val,11,GOLD,600)+f'<animate attributeName="opacity" values=".8;1;.8" keyTimes="0;.5;1" dur="12s" begin="-{round(k*1.1,2)}s" repeatCount="indefinite"/></g>'
     svg('contact.svg',1000,150,b,'Contact and links')
 
+# ---------- lower sections ----------
+def _hdr(title,desc,y=26,size=19):
+    return (t(14,y,'//',size,GOLD,800)+t(40,y,title,size,IVORY,800)
+            +t(330,y+1,desc,11,DIM))
+
+def wrap(text,maxw,size,factor=.53):
+    out=[];cur=''
+    for word in text.split():
+        trial=(cur+' '+word).strip()
+        if len(trial)*size*factor>maxw and cur:
+            out.append(cur); cur=word
+        else: cur=trial
+    if cur: out.append(cur)
+    return out
+
+def _chip(x,y,label,w=None):
+    w=w or (len(label)*6.2+24)
+    return (rect(x,y,w,20,'#15191E','#4A4A42',10)+circle(x+10,y+10,2.2,GOLD)
+            +t(x+18,y+14,label,9.6,IVORY,600)), w
+
+def _mini(kind,x,y,s):
+    p={'compass':'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M16 8l-3 6-5 2 3-6z',
+       'layers':'M12 2 22 8 12 14 2 8z M2 14l10 6 10-6',
+       'code':'M9 6 3 12l6 6 M15 6l6 6-6 6',
+       'flask':'M9 2h6v6l5 11a2 2 0 0 1-2 3H6a2 2 0 0 1-2-3L9 8z M7 16h10',
+       'rocket':'M12 2c4 3 5 8 5 12l-5 4-5-4c0-4 1-9 5-12z M9 18l-3 4 M15 18l3 4',
+       'globe':'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M2 12h20 M12 2c3 4 3 16 0 20',
+       'db':'M4 6c0-2 4-3 8-3s8 1 8 3-4 3-8 3-8-1-8-3 M4 6v12c0 2 4 3 8 3s8-1 8-3V6 M4 12c0 2 4 3 8 3s8-1 8-3',
+       'chip':'M8 8h8v8H8z M4 9h4 M4 15h4 M16 9h4 M16 15h4 M9 4v4 M15 4v4 M9 16v4 M15 16v4',
+       'gear':'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8 M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2',
+       'link':'M9 15l6-6 M8 12l-3 3a4 4 0 0 0 6 6l3-3 M16 12l3-3a4 4 0 0 0-6-6l-3 3',
+       'mail':'M3 6h18v12H3z M3 7l9 6 9-6',
+       'in':'M4 4h16v16H4z M8 10v7 M8 7v.5 M12 17v-4a2 2 0 0 1 4 0v4',
+       'gh':'M9 19c-4 1-4-2-6-2 M15 21v-3a3 3 0 0 0-1-2c3 0 5-2 5-5a4 4 0 0 0-1-3 3 4 0 0 0 0-3s-2 0-3 1a9 9 0 0 0-6 0C8 3 6 3 6 3a3 4 0 0 0 0 3 4 4 0 0 0-1 3c0 3 2 5 5 5a3 3 0 0 0-1 2v3',
+       'bolt':'M13 2 4 14h6l-1 8 9-12h-6z'}[kind]
+    return f'<g transform="translate({x} {y}) scale({s/24})" fill="none" stroke="{GOLD}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="{p}"/></g>'
+
+def _mock(x,y,w,h,title):
+    b=rect(x,y,w,h,'#0B0D10','#4A4438',6)
+    b+=path(f'M{x} {y+18}H{x+w}',GOLD,width=.9,extra='opacity=".55"')
+    for k in range(3): b+=circle(x+9+k*8,y+9,2,GOLD,extra='opacity=".8"')
+    b+=rect(x+40,y+4.5,84,9,'#1A1E22','#5A5340',3)
+    b+=t(x+46,y+11.4,title,6.2,GOLD,700)
+    b+=rect(x+14,y+30,w-28,26,'#11151A','#3E423C',4)
+    b+=t(x+22,y+47,title+' / overview',7,IVORY,700)
+    for k in range(3):
+        b+=rect(x+14,y+64+k*11,w-28-(k*22),5,'#2A2F33','none',2)
+    b+=rect(x+14,y+h-30,64,16,'#2A2410','#6A5A28',4)+t(x+22,y+h-19,'open  ->',6.6,GOLD,700)
+    b+=rect(x+w-92,y+h-30,78,16,'#11151A','#3E423C',4)+t(x+w-84,y+h-19,'view live',6.6,DIM,600)
+    return b
+
+def case_studies():
+    b=_hdr('Selected case studies','A closer look at selected projects - problem, solution and impact.')
+    cases=[('HARIS','Arabic-first web security surface scanner.','A security tool that helps Arabic-speaking developers and organizations analyze a website security surface and identify potential risks.',['Web Security','TypeScript','Arabic-first'],'haris'),
+           ('ICPC HUB','Programming contest training and practice.','A focused platform for competitive programming with curated problems, contests and progress tracking, built for ICPC preparation.',['Competitive Programming','Full-Stack','ICPC'],'icpc-hub'),
+           ('SANAD','Academic platform for students and faculty.','A university-focused platform that streamlines academic workflows, including course resources, announcements and student services.',['Academic Platform','Students & Faculty','Full-Stack'],'sanad-showcase')]
+    for k,(name,sub,desc,chips,repo) in enumerate(cases):
+        y=44+k*168
+        b+=rect(8,y,984,156,'#0C0E11','#3B3E40',10)
+        b+=_mock(24,y+18,300,120,name)
+        b+=t(348,y+34,name,17,IVORY,800)
+        nx=348+len(name)*10.6+10
+        b+=path(f'M{nx} {y+22}h11v11 M{nx+11} {y+22}l-11 11',GOLD,width=1.2)
+        b+=t(348,y+58,sub,11.5,IVORY,700)
+        for i,line in enumerate(wrap(desc,600,10.5)[:2]):
+            b+=t(348,y+78+i*14,line,10.5,DIM)
+        x=348
+        for c in chips:
+            cc,w=_chip(x,y+118,c); b+=cc; x+=w+7
+    svg('case-studies.svg',1000,556,b,'Selected case studies')
+
+def approach():
+    b=_hdr('Engineering approach','A practical, end-to-end approach to building reliable and maintainable products.')
+    steps=[('Discover','Understand the problem, users and real needs.','compass'),
+           ('Design','Shape a clear solution and a pragmatic architecture.','layers'),
+           ('Build','Turn the design into clean, maintainable code.','code'),
+           ('Test','Validate quality, security and user experience.','flask'),
+           ('Ship','Deliver, monitor and iterate with feedback.','rocket')]
+    xs=[104,300,496,692,888]; y=104
+    b+=f'<path d="M{xs[0]} {y}H{xs[-1]}" stroke="{GOLD}" stroke-width="1.4" stroke-dasharray="{xs[-1]-xs[0]}" stroke-dashoffset="{xs[-1]-xs[0]}" opacity=".5"><animate attributeName="stroke-dashoffset" values="{xs[-1]-xs[0]};0;0" keyTimes="0;.35;1" dur="14s" repeatCount="indefinite"/></path>'
+    for k in range(len(xs)-1):
+        ax=(xs[k]+xs[k+1])//2
+        b+=path(f'M{ax-6} {y-4}L{ax} {y}L{ax-6} {y+4}',GOLD,width=1.3)
+    for k,(name,desc,kind) in enumerate(steps):
+        x=xs[k]
+        b+=f'<g><circle cx="{x}" cy="{y}" r="30" fill="#0B0D10" stroke="{GOLD}" stroke-width="1.6"/>'
+        b+=f'<circle cx="{x}" cy="{y}" r="30" fill="none" stroke="{GOLD}" stroke-width="1" opacity=".2">{_pulse(9,k,".1",".45")}</circle>'
+        b+=_mini(kind,x-12,y-12,24)
+        b+=rect(x-46,y+40,92,22,'#12161A','#4A4A42',6)+t(x,y+55,name,11,IVORY,700,'text-anchor="middle"')
+        for i,line in enumerate(wrap(desc,150,8.6)):
+            b+=t(x,y+76+i*11,line,8.6,DIM,400,False,'text-anchor="middle"')
+        b+='</g>'
+    svg('approach.svg',1000,196,b,'Engineering approach: discover, design, build, test, ship')
+
+def open_source():
+    b=_hdr('Open source','Tools and libraries I build and maintain for the developer community.')
+    b+=rect(8,44,984,104,'#0C0E11','#3B3E40',10)
+    b+=icon('cube',26,62,30)
+    b+=t(66,80,'arabic-intl',15,IVORY,800)
+    b+=path('M186 66h11v11 M197 66l-11 11',GOLD,width=1.1)
+    for i,line in enumerate(wrap('A lightweight TypeScript library for Arabic-friendly internationalization: numbers, currency and text-to-words.',240,10)):
+        b+=t(66,100+i*14,line,10,DIM)
+    b+=rect(330,58,644,76,'#07080A','#3A3D3F',8)
+    for k,(line,col) in enumerate([('import { formatNumber, toWords } from "arabic-intl";',GOLD),
+                             ('formatNumber(1234567.89, "ar"); // "١,٢٣٤,٥٦٧٫٨٩"',IVORY),
+                             ('toWords(1234, "ar"); // "ألف ومئتان وأربعة وثلاثون"',IVORY)]):
+        b+=t(344,78+k*20,line,9.6,col,400,True)
+    b+=rect(918,64,44,16,'#3A3320','#6A5A28',4)+t(940,75,'TS',8.5,GOLD,700,'text-anchor="middle"')
+    x=330
+    for c in ['Zero dependencies','ESM + CJS','TypeScript']:
+        cc,w=_chip(x,140,c); b+=cc; x+=w+7
+    svg('open-source.svg',1000,160,b,'Open source: arabic-intl library')
+
+def learning():
+    b=_hdr('Learning & certifications','Selected learning tracks from leading providers (learning tracks, not credentials).')
+    cards=[('coursera','Web Development, Software Engineering and related tracks.','compass'),
+           ('IBM','AI, Data and Cloud Foundations learning tracks.','chip'),
+           ('ORACLE','Database, SQL and Application Development learning tracks.','db'),
+           ('HP LIFE','Entrepreneurship, Digital Business and Career Skills learning tracks.','bolt')]
+    for k,(brand,desc,kind) in enumerate(cards):
+        x=8+k*246
+        b+=rect(x,44,238,100,'#0C0E11','#3B3E40',10)
+        b+=t(x+14,72,brand,15,IVORY,800)
+        b+=_mini(kind,x+204,54,17)
+        for i,line in enumerate(wrap(desc,205,9.4)[:3]):
+            b+=t(x+14,92+i*13,line,9.4,DIM)
+    b+=t(462,180,'View certificate portfolio',11,GOLD,700,'text-anchor="end"')
+    b+=path('M470 176h12 M482 176l-5-5 M482 176l-5 5',GOLD,width=1.1)
+    svg('learning.svg',1000,200,b,'Learning and certification tracks')
+
+def domains():
+    b=_hdr('What I work with','The main design domains and areas I focus on across my projects.')
+    cards=[('RTL / Accessibility','Arabic RTL-first interfaces and inclusive, accessible UX.','globe'),
+           ('APIs / Databases','API design and integration, with reliable data modeling.','db'),
+           ('AI / RAG','Practical AI integration, including RAG-based solutions.','chip'),
+           ('Testing / CI','Automated testing and CI for quality and confidence.','gear')]
+    for k,(title,desc,kind) in enumerate(cards):
+        x=8+k*246
+        b+=rect(x,44,238,92,'#0C0E11','#3B3E40',10)
+        b+=_mini(kind,x+14,58,17)+t(x+40,72,title,12,IVORY,700)
+        for i,line in enumerate(wrap(desc,205,9.4)[:2]):
+            b+=t(x+14,94+i*13,line,9.4,DIM)
+    svg('domains.svg',1000,148,b,'What I work with')
+
+def footer():
+    b=rect(0,0,1000,176,BG,LINE,14)
+    b+=rect(20,44,72,72,'none',GOLD,6,'stroke-opacity=".5"')
+    b+=t(56,96,'MM',32,GOLD,800,'text-anchor="middle"')
+    b+=t(112,72,'Built in Alexandria.',24,IVORY,800)
+    b+=t(112,96,'Engineering practical solutions from the Mediterranean coast.',11,DIM)
+    links=[('link','mo3taz.me'),('in','LinkedIn'),('gh','GitHub'),('mail','mtzm2225@gmail.com')]
+    x=112
+    for k,(kind,label) in enumerate(links):
+        w=len(label)*6.2+34
+        b+=f'<g>{_mini(kind,x,126,14)}'+t(x+22,138,label,10,IVORY,600)+f'<animate attributeName="opacity" values=".75;1;.75" keyTimes="0;.5;1" dur="11s" begin="-{round(k*0.8,2)}s" repeatCount="indefinite"/></g>'
+        x+=w+18
+        if k<3: b+=path(f'M{x-14} 128v10',GOLD,width=.8,extra='opacity=".35"')
+    b+=path('M700 140H980',GOLD,width=1,extra='opacity=".5"')
+    b+=path('M712 140V118H726V108H736V118H748V108H758V118H772V140Z',GOLD,width=1.2)
+    b+=path('M790 140V112H806V100H818V112H832V140Z',GOLD,width=1.2)
+    b+=path('M812 100V86H826V100',GOLD,width=1.2)+path('M806 86H832L819 74Z',GOLD,width=1.2)
+    b+=path('M846 140V124H860V140Z M872 140V118H886V140Z M898 140V126H912V140Z M924 140V120H940V140Z',GOLD,width=1.1)
+    b+=path('M862 132V96 M862 96V78L874 88Z',GOLD,width=1.1)+path('M840 132h44l-8 8h-28z',GOLD,width=1.1)
+    b+=path('M700 150c14-6 24 6 38 0s24 6 38 0 24 6 38 0 24 6 38 0 24 6 38 0 24 6 38 0 24 6 38 0',GOLD,width=1,extra='opacity=".6"')
+    b+=path('M760 62c6-8 18-8 22-1 8-5 18 0 18 7h-44c0-3 2-5 4-6z',GOLD,width=1,extra='opacity=".5"')
+    b+=path('M916 46c5-7 15-7 19-1 7-4 15 0 15 6h-38c0-2 2-4 4-5z',GOLD,width=1,extra='opacity=".45"')
+    svg('footer.svg',1000,176,b,'Built in Alexandria - links')
+
 def main():
     d=json.loads((OUT/'data.json').read_text())
-    hero();status(d);cards();activity(d);links();experience();certificates();achievements();contact()
+    hero();status(d);cards();activity(d);links();experience();certificates();achievements();contact();case_studies();approach();open_source();learning();domains();footer()
 if __name__=='__main__': main()
