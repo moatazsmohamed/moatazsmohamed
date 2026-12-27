@@ -7,7 +7,7 @@
       "slug": "haris",
       "label": "HARIS",
       "branch": "main",
-      "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
+      "head": "86478e05008b829d0f2dc74febf6677dc941628c",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.1.0",
@@ -15,7 +15,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52148882609"
+        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52150274576"
       },
       "release": {
         "state": "none"
@@ -46,7 +46,7 @@
       "slug": "arabic-intl",
       "label": "arabic-intl",
       "branch": "main",
-      "head": "23439614b47d926a0c03518e0870ea965301778f",
+      "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
       "head_date": "2026-12-27",
       "checked_at": "2026-12-27",
       "manifest": "0.4.0",
@@ -54,7 +54,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52148839295"
+        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52150247764"
       },
       "release": {
         "state": "published",

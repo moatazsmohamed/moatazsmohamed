@@ -19,7 +19,7 @@
     {
       "slug": "haris",
       "label": "HARIS",
-      "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
+      "head": "86478e05008b829d0f2dc74febf6677dc941628c",
       "date": "2026-12-27",
       "stale": false
     },
@@ -33,7 +33,7 @@
     {
       "slug": "arabic-intl",
       "label": "arabic-intl",
-      "head": "23439614b47d926a0c03518e0870ea965301778f",
+      "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
       "date": "2026-12-27",
       "stale": false
     },
@@ -61,8 +61,8 @@
     {
       "slug": "linkscope",
       "label": "LinkScope",
-      "head": "db1d501e8b54da0efdc7afec97a88a25cf24a0a1",
-      "date": "2026-12-19",
+      "head": "b879be9610f4c8bca7a5f38ebe625762e022b3ad",
+      "date": "2026-12-27",
       "stale": false
     }
   ]
