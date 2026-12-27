@@ -51,7 +51,7 @@ I'm Moataz Mohamed, a full-stack developer in Alexandria, Egypt. I build softwar
 
 <img src="assets/snake.svg" alt="An animated golden snake moving across my GitHub contribution calendar" width="880" />
 
-<sub>Every panel here is drawn by a workflow in this repository, from my own GitHub data. No third-party widget that can rate-limit or go dark.</sub>
+<sub>Every panel here is drawn by a workflow in this repository, every morning, from my own GitHub data. No third-party widget that can rate-limit or go dark.</sub>
 
 ## About
 
