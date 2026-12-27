@@ -138,13 +138,18 @@ def collect():
                 cursor -= dt.timedelta(days=1)
             cur_span = ((cursor + dt.timedelta(days=1)).isoformat(), last_date.isoformat())
 
+    # repos whose primary language is a markup/styling one (landing pages,
+    # static sites) are counted as a single "Markup" bucket and always sorted
+    # last, so the panel leads with the engineering stack instead of HTML
+    MARKUP = {"HTML", "CSS", "SCSS", "Less"}
     langs = {}
     for repo in data["repositories"]["nodes"]:
         lang = repo["primaryLanguage"]
         if lang:
-            langs[lang["name"]] = langs.get(lang["name"], 0) + 1
+            name = "Markup" if lang["name"] in MARKUP else lang["name"]
+            langs[name] = langs.get(name, 0) + 1
     total_langs = sum(langs.values()) or 1
-    lang_list = sorted(langs.items(), key=lambda kv: -kv[1])
+    lang_list = sorted(langs.items(), key=lambda kv: (kv[0] == "Markup", -kv[1]))
 
     return {
         "name": data["name"],
