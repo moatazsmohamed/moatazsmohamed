@@ -2,19 +2,19 @@
 <div align="center"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack &amp; AI developer. Alexandria, Egypt. Animated Pharos lighthouse." /></div>
 
 <p align="center">
-<a href="#featured-projects">Projects</a> · <a href="#selected-case-studies">Case studies</a> · <a href="#engineering-approach">Engineering</a> · <a href="#open-source">Open source</a> · <a href="#learning--certifications">Learning</a> · <a href="#contact">Contact</a>
+<a href="#user-content-featured-projects">Projects</a> · <a href="#user-content-selected-case-studies">Case studies</a> · <a href="#user-content-engineering-approach">Engineering</a> · <a href="#user-content-open-source">Open source</a> · <a href="#user-content-learning--certifications">Learning</a> · <a href="#user-content-contact">Contact</a>
 </p>
 
 <div align="center"><img src="assets/blueprint/interactive/terminal.svg" width="58%" alt="Developer terminal with animated cursor" /> <a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/interactive/telemetry.svg" width="41%" alt="Daily GitHub account telemetry snapshot" /></a></div>
 
 <p align="center">
-<a href="https://github.com/moatazsmohamed?tab=repositories">Public repositories</a> · <a href="https://github.com/moatazsmohamed?tab=followers">Followers</a> · <a href="https://github.com/moatazsmohamed#contributions-calendar">Contribution history</a>
+<a href="https://github.com/moatazsmohamed?tab=repositories">Public repositories</a> · <a href="https://github.com/moatazsmohamed?tab=followers">Followers</a> · <a href="https://github.com/moatazsmohamed#js-contribution-activity-description">Contribution history</a>
 </p>
 
 <details>
 <summary><strong>Developer profile</strong></summary>
 <p>I'm Moataz Mohamed, an IT student and full-stack developer in Alexandria, Egypt. I build Arabic-first web and mobile products with Next.js, TypeScript, React and Supabase, with a focus on accessible RTL interfaces, reliable data and practical AI.</p>
-<p><a href="https://mo3taz.me">Portfolio</a> · <a href="#featured-projects">Explore my projects</a> · <a href="#contact">Get in touch</a></p>
+<p><a href="https://mo3taz.me">Portfolio</a> · <a href="#user-content-featured-projects">Explore my projects</a> · <a href="#user-content-contact">Get in touch</a></p>
 </details>
 
 ## Featured projects
@@ -28,7 +28,7 @@
 
 ## Tech stack & contribution activity
 
-<table><tbody><tr><td width="39%" valign="top"><strong>Tech stack</strong><br><a href="https://nextjs.org/docs">Next.js</a> · <a href="https://react.dev/">React</a> · <a href="https://www.typescriptlang.org/docs/">TypeScript</a><br><a href="https://nodejs.org/">Node.js</a> · <a href="https://tailwindcss.com/docs">Tailwind CSS</a><br><a href="https://supabase.com/docs">Supabase</a> · <a href="https://www.postgresql.org/docs/">PostgreSQL</a><br><a href="https://www.kernel.org/">Linux</a> · <a href="https://git-scm.com/docs">Git / GitHub</a> · <a href="https://vercel.com/docs">Vercel</a></td><td width="61%" valign="top"><a href="https://github.com/moatazsmohamed#contributions-calendar"><img src="assets/blueprint/interactive/contributions.svg" width="100%" alt="Real GitHub contribution activity over the last 26 weeks with decorative animated snake" /></a></td></tr></tbody></table>
+<table><tbody><tr><td width="39%" valign="top"><strong>Tech stack</strong><br><a href="https://nextjs.org/docs">Next.js</a> · <a href="https://react.dev/">React</a> · <a href="https://www.typescriptlang.org/docs/">TypeScript</a><br><a href="https://nodejs.org/">Node.js</a> · <a href="https://tailwindcss.com/docs">Tailwind CSS</a><br><a href="https://supabase.com/docs">Supabase</a> · <a href="https://www.postgresql.org/docs/">PostgreSQL</a><br><a href="https://www.kernel.org/">Linux</a> · <a href="https://git-scm.com/docs">Git / GitHub</a> · <a href="https://vercel.com/docs">Vercel</a></td><td width="61%" valign="top"><a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><img src="assets/blueprint/interactive/contributions.svg" width="100%" alt="Real GitHub contribution activity over the last 26 weeks with decorative animated snake" /></a></td></tr></tbody></table>
 
 <details>
 <summary>About the contribution activity</summary>
