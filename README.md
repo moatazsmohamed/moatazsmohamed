@@ -1,61 +1,136 @@
-<!-- Alexandria Blueprint — interactive, native GitHub README. -->
-<div align="center"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack &amp; AI developer. Alexandria, Egypt. Animated Pharos lighthouse." /></div>
-
-<p align="center">
-<a href="#user-content-featured-projects">Projects</a> · <a href="#user-content-selected-case-studies">Case studies</a> · <a href="#user-content-engineering-approach">Engineering</a> · <a href="#user-content-open-source">Open source</a> · <a href="#user-content-learning--certifications">Learning</a> · <a href="#user-content-contact">Contact</a>
-</p>
-
-<div align="center"><img src="assets/blueprint/interactive/terminal.svg" width="58%" alt="Developer terminal with animated cursor" /> <a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/interactive/telemetry.svg" width="41%" alt="Daily GitHub account telemetry snapshot" /></a></div>
-
-<p align="center">
-<a href="https://github.com/moatazsmohamed?tab=repositories">Public repositories</a> · <a href="https://github.com/moatazsmohamed?tab=followers">Followers</a> · <a href="https://github.com/moatazsmohamed#js-contribution-activity-description">Contribution history</a>
-</p>
+<!-- Alexandria Blueprint — vector front face, independent links and accessible native details. -->
+<div align="center"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack &amp; AI developer, Alexandria, Egypt. Animated Pharos lighthouse." /></div>
+<div align="center"><a href="#user-content-featured-projects"><img src="assets/blueprint/profile/nav-projects.svg" width="16.2%" alt="Projects" /></a><a href="#user-content-selected-case-studies"><img src="assets/blueprint/profile/nav-cases.svg" width="16.2%" alt="Case studies" /></a><a href="#user-content-engineering-approach"><img src="assets/blueprint/profile/nav-approach.svg" width="16.2%" alt="Engineering" /></a><a href="#user-content-open-source"><img src="assets/blueprint/profile/nav-open-source.svg" width="16.2%" alt="Open source" /></a><a href="#user-content-learning-certifications"><img src="assets/blueprint/profile/nav-learning.svg" width="16.2%" alt="Learning" /></a><a href="#user-content-contact"><img src="assets/blueprint/profile/nav-contact.svg" width="16.2%" alt="Contact" /></a></div>
+<div align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/interactive/terminal.svg" width="58%" alt="Developer terminal, open portfolio" /></a> <a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><img src="assets/blueprint/interactive/telemetry.svg" width="41%" alt="Daily GitHub telemetry, open contribution history" /></a></div>
+<a name="featured-projects" id="featured-projects"></a>
+<div align="center"><img src="assets/blueprint/profile/heading-featured.svg" width="100%" alt="Featured projects" /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#madar"><img src="assets/blueprint/card-madar.svg" width="32.6%" alt="Madar — Team operations platform" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#saffron-house"><img src="assets/blueprint/card-saffron.svg" width="32.6%" alt="Saffron House — Restaurant, store and staff platform" /></a> <a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/card-sanad.svg" width="32.6%" alt="SANAD — Arabic academic platform" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#social-intelligence"><img src="assets/blueprint/card-social.svg" width="32.6%" alt="Social Intelligence — Social media analytics dashboard" /></a> <a href="https://github.com/moatazsmohamed/nexo-game"><img src="assets/blueprint/card-nexo.svg" width="32.6%" alt="NEXO — 3D game teaching digital safety" /></a> <a href="https://github.com/moatazsmohamed/arabic-intl"><img src="assets/blueprint/card-arabic-intl.svg" width="32.6%" alt="arabic-intl — Arabic formatting utilities" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><img src="assets/blueprint/activity.svg" width="100%" alt="Tech stack and real GitHub contribution activity with an animated snake. Open contribution history." /></a></div>
+<a name="selected-case-studies" id="selected-case-studies"></a>
+<div align="center"><img src="assets/blueprint/profile/heading-cases.svg" width="100%" alt="Selected case studies" /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/haris"><img src="assets/blueprint/profile/case-haris.svg" width="100%" alt="HARIS — Arabic-first web security surface scanner" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/icpc-hub"><img src="assets/blueprint/profile/case-icpc.svg" width="100%" alt="ICPC HUB — Programming contest training and practice" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/profile/case-sanad.svg" width="100%" alt="SANAD — Academic platform for students and faculty" /></a></div>
+<a name="engineering-approach" id="engineering-approach"></a>
+<div align="center"><img src="assets/blueprint/profile/heading-approach.svg" width="100%" alt="Engineering approach" /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-APPROACH.md#discover"><img src="assets/blueprint/profile/step-discover.svg" width="19.95%" alt="Discover — open engineering approach notes" /></a><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-APPROACH.md#design"><img src="assets/blueprint/profile/step-design.svg" width="19.95%" alt="Design — open engineering approach notes" /></a><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-APPROACH.md#build"><img src="assets/blueprint/profile/step-build.svg" width="19.95%" alt="Build — open engineering approach notes" /></a><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-APPROACH.md#test"><img src="assets/blueprint/profile/step-test.svg" width="19.95%" alt="Test — open engineering approach notes" /></a><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-APPROACH.md#ship"><img src="assets/blueprint/profile/step-ship.svg" width="19.95%" alt="Ship — open engineering approach notes" /></a></div>
+<a name="open-source" id="open-source"></a>
+<div align="center"><img src="assets/blueprint/profile/heading-open-source.svg" width="100%" alt="Open source" /></div>
+<div align="center"><a href="https://moatazsmohamed.github.io/arabic-intl/"><img src="assets/blueprint/profile/open-source.svg" width="100%" alt="arabic-intl — Arabic-first TypeScript library; open the interactive documentation" /></a></div>
+<a name="learning-certifications" id="learning-certifications"></a>
+<div align="center"><img src="assets/blueprint/profile/heading-learning.svg" width="100%" alt="Learning and certifications" /></div>
+<div align="center"><a href="https://www.coursera.org/"><img src="assets/blueprint/profile/learning-coursera.svg" width="24.3%" alt="Coursera learning tracks" /></a> <a href="https://skillsbuild.org/"><img src="assets/blueprint/profile/learning-ibm.svg" width="24.3%" alt="IBM learning tracks" /></a> <a href="https://education.oracle.com/"><img src="assets/blueprint/profile/learning-oracle.svg" width="24.3%" alt="Oracle learning tracks" /></a> <a href="https://www.life-global.org/"><img src="assets/blueprint/profile/learning-hp-life.svg" width="24.3%" alt="HP LIFE learning tracks" /></a></div>
+<div align="center"><a href="https://moatazsmohamed.github.io/certificates/"><img src="assets/blueprint/profile/certificate-portfolio.svg" width="33%" alt="View certificate portfolio" /></a></div>
+<div align="center"><img src="assets/blueprint/profile/heading-expertise.svg" width="100%" alt="What I work with" /></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/arabic-intl"><img src="assets/blueprint/profile/expertise-rtl.svg" width="24.3%" alt="RTL and accessibility" /></a> <a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/profile/expertise-apis.svg" width="24.3%" alt="APIs and databases" /></a> <a href="https://github.com/moatazsmohamed/portfolio"><img src="assets/blueprint/profile/expertise-ai.svg" width="24.3%" alt="AI and RAG" /></a> <a href="https://github.com/moatazsmohamed/arabic-intl/actions"><img src="assets/blueprint/profile/expertise-testing.svg" width="24.3%" alt="Testing and CI" /></a></div>
+<a name="contact" id="contact"></a>
+<div align="center"><img src="assets/blueprint/profile/footer-top.svg" width="100%" alt="Built in Alexandria — engineering practical solutions from the Mediterranean coast." /></div>
+<div align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/profile/contact-portfolio.svg" width="25.5%" alt="mo3taz.me" /></a><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/blueprint/profile/contact-linkedin.svg" width="19%" alt="LinkedIn" /></a><a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/profile/contact-github.svg" width="18%" alt="GitHub" /></a><a href="mailto:moataz@mo3taz.me"><img src="assets/blueprint/profile/contact-email.svg" width="36%" alt="Email: moataz@mo3taz.me" /></a></div>
 
 <details>
-<summary><strong>Developer profile</strong></summary>
-<p>I'm Moataz Mohamed, an IT student and full-stack developer in Alexandria, Egypt. I build Arabic-first web and mobile products with Next.js, TypeScript, React and Supabase, with a focus on accessible RTL interfaces, reliable data and practical AI.</p>
-<p><a href="https://mo3taz.me">Portfolio</a> · <a href="#user-content-featured-projects">Explore my projects</a> · <a href="#user-content-contact">Get in touch</a></p>
+<summary><strong>Explore interactive details — projects, technology links, copyable code and contact</strong></summary>
+
+### Developer profile
+
+I'm Moataz Mohamed, an IT student and full-stack developer in Alexandria, Egypt. I build Arabic-first web and mobile products with a focus on accessible RTL interfaces, reliable data and practical AI.
+
+[Public repositories](https://github.com/moatazsmohamed?tab=repositories) · [Followers](https://github.com/moatazsmohamed?tab=followers) · [Contribution history](https://github.com/moatazsmohamed#js-contribution-activity-description)
+
+### Projects
+
+<details>
+<summary><strong>Madar — Team operations platform</strong></summary>
+<p>Arabic-first team operations; public showcase, private source.</p>
+<p><code>Expo · Supabase · PostgreSQL</code> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#madar">Open project ↗</a></p>
 </details>
 
-## Featured projects
-
-<table><tbody>
-<tr><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-layers.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-madar.svg">Madar ↗</a></strong><br>Team operations platform<br><sub>Expo · Supabase · PostgreSQL</sub><details><summary>Project details</summary><p>Arabic-first team operations. The public showcase is linked here; the source repository is private.</p><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-madar.svg">Open project ↗</a></details></td><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-leaf.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-saffron.svg">Saffron House ↗</a></strong><br>Restaurant, store and staff platform<br><sub>React · Hono · tRPC</sub><details><summary>Project details</summary><p>A restaurant-focused operations product. View the public project showcase.</p><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-saffron.svg">Open project ↗</a></details></td><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-layers.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/sanad-showcase">SANAD ↗</a></strong><br>Arabic academic platform<br><sub>React · tRPC · PostgreSQL</sub><details><summary>Project details</summary><p>University-oriented workflows, course resources, announcements and student services.</p><a href="https://github.com/moatazsmohamed/sanad-showcase">Open project ↗</a></details></td></tr>
-<tr><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-network.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-social.svg">Social Intelligence ↗</a></strong><br>Social media analytics dashboard<br><sub>React · Supabase · Recharts</sub><details><summary>Project details</summary><p>Bilingual analytics product, focused on making social data easier to interpret. View the public showcase.</p><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-social.svg">Open project ↗</a></details></td><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-x.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/nexo-game">NEXO ↗</a></strong><br>3D game teaching digital safety<br><sub>Three.js · TypeScript</sub><details><summary>Project details</summary><p>An Arabic-first browser game for younger learners about digital safety.</p><a href="https://github.com/moatazsmohamed/nexo-game">Open project ↗</a></details></td><td width="33%" valign="top"><img src="assets/blueprint/interactive/icon-code.svg" width="30" height="30" alt="" /> <strong><a href="https://github.com/moatazsmohamed/arabic-intl">arabic-intl ↗</a></strong><br>Arabic formatting utilities<br><sub>TypeScript · npm · zero dependencies</sub><details><summary>Project details</summary><p>Arabic-first formatting, dates, numbers in words, Hijri, sorting and bidi, built on Intl.</p><a href="https://github.com/moatazsmohamed/arabic-intl">Open project ↗</a></details></td></tr>
-</tbody></table>
-
-<p align="center"><a href="https://github.com/moatazsmohamed?tab=repositories">View all public repositories ↗</a></p>
-
-## Tech stack & contribution activity
-
-<table><tbody><tr><td width="39%" valign="top"><strong>Tech stack</strong><br><a href="https://nextjs.org/docs">Next.js</a> · <a href="https://react.dev/">React</a> · <a href="https://www.typescriptlang.org/docs/">TypeScript</a><br><a href="https://nodejs.org/">Node.js</a> · <a href="https://tailwindcss.com/docs">Tailwind CSS</a><br><a href="https://supabase.com/docs">Supabase</a> · <a href="https://www.postgresql.org/docs/">PostgreSQL</a><br><a href="https://www.kernel.org/">Linux</a> · <a href="https://git-scm.com/docs">Git / GitHub</a> · <a href="https://vercel.com/docs">Vercel</a></td><td width="61%" valign="top"><a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><img src="assets/blueprint/interactive/contributions.svg" width="100%" alt="Real GitHub contribution activity over the last 26 weeks with decorative animated snake" /></a></td></tr></tbody></table>
-
 <details>
-<summary>About the contribution activity</summary>
-<p>The graph is built from actual GitHub API data and refreshed daily. The animated snake is decorative; it does not create contributions.</p>
-<p><a href="https://github.com/moatazsmohamed?tab=repositories">Explore repositories</a> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/actions/workflows/blueprint.yml">View refresh workflow</a></p>
+<summary><strong>Saffron House — Restaurant, store and staff platform</strong></summary>
+<p>Restaurant-focused operations product; public showcase.</p>
+<p><code>React · Hono · tRPC</code> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#saffron-house">Open project ↗</a></p>
 </details>
 
-## Selected case studies
-
-<table><tbody>
-<tr><td width="42%" valign="middle"><a href="https://github.com/moatazsmohamed/haris"><img src="assets/blueprint/interactive/case-haris.svg" width="100%" alt="HARIS illustrative product schematic" /></a></td><td valign="top"><strong><a href="https://github.com/moatazsmohamed/haris">HARIS ↗</a></strong><br><strong>Arabic-first website security surface scanner.</strong><br>A tool for Arabic-speaking website owners to understand security findings and the steps to resolve them.<br><sub>Web security · TypeScript · Arabic-first</sub><details><summary>Read case study</summary><p>External surface-level scanning, not penetration testing. Ownership verification and an Arabic report explain the measured evidence and fixes.</p><a href="https://github.com/moatazsmohamed/haris">Explore project ↗</a></details></td></tr>
-<tr><td width="42%" valign="middle"><a href="https://github.com/moatazsmohamed/icpc-hub"><img src="assets/blueprint/interactive/case-icpc.svg" width="100%" alt="ICPC HUB illustrative product schematic" /></a></td><td valign="top"><strong><a href="https://github.com/moatazsmohamed/icpc-hub">ICPC HUB ↗</a></strong><br><strong>Competitive programming training and practice.</strong><br>Curated problems, contests and progress tracking for ICPC preparation.<br><sub>Competitive programming · Full-stack · ICPC</sub><details><summary>Read case study</summary><p>The public repository describes problem practice, hints, judging, coach tools and contest simulation.</p><a href="https://github.com/moatazsmohamed/icpc-hub">Explore project ↗</a></details></td></tr>
-<tr><td width="42%" valign="middle"><a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/interactive/case-sanad.svg" width="100%" alt="SANAD illustrative product schematic" /></a></td><td valign="top"><strong><a href="https://github.com/moatazsmohamed/sanad-showcase">SANAD ↗</a></strong><br><strong>Academic platform for students and faculty.</strong><br>A university-focused platform for course resources, announcements and student services.<br><sub>Academic platform · Students &amp; faculty · Full-stack</sub><details><summary>Read case study</summary><p>Explore the public project showcase for screenshots, features and the documented academic workflows.</p><a href="https://github.com/moatazsmohamed/sanad-showcase">Explore project ↗</a></details></td></tr>
-</tbody></table>
-
-## Engineering approach
-
-<table><tbody><tr><td width="20%" valign="top" align="center"><img src="assets/blueprint/interactive/icon-compass.svg" width="32" height="32" alt="" /><br><strong>Discover</strong><br><sub>Understand the problem, users and real needs.</sub><details><summary>Explore</summary><p>Identify the audience, constraints, actual problem and success criteria.</p></details></td><td width="20%" valign="top" align="center"><img src="assets/blueprint/interactive/icon-layers.svg" width="32" height="32" alt="" /><br><strong>Design</strong><br><sub>Shape a clear solution and pragmatic architecture.</sub><details><summary>Explore</summary><p>Map flows, accessible UX, data models, permission boundaries and component structure.</p></details></td><td width="20%" valign="top" align="center"><img src="assets/blueprint/interactive/icon-code.svg" width="32" height="32" alt="" /><br><strong>Build</strong><br><sub>Turn the design into maintainable code.</sub><details><summary>Explore</summary><p>Implement focused features, reusable components and data/API integration.</p></details></td><td width="20%" valign="top" align="center"><img src="assets/blueprint/interactive/icon-flask.svg" width="32" height="32" alt="" /><br><strong>Test</strong><br><sub>Validate quality, security and user experience.</sub><details><summary>Explore</summary><p>Exercise critical flows, accessibility, errors, authentication and regression cases.</p></details></td><td width="20%" valign="top" align="center"><img src="assets/blueprint/interactive/icon-rocket.svg" width="32" height="32" alt="" /><br><strong>Ship</strong><br><sub>Deliver, monitor and iterate with feedback.</sub><details><summary>Explore</summary><p>Deploy, observe errors and performance, gather feedback and plan the next iteration.</p></details></td></tr></tbody></table>
-
-## Open source
-
-<img src="assets/blueprint/interactive/icon-cube.svg" width="26" height="26" alt="" /> **[arabic-intl](https://github.com/moatazsmohamed/arabic-intl)** — Arabic-first TypeScript formatting and internationalization utilities. Zero dependencies, fully typed, ESM + CommonJS.
-
-[Source code](https://github.com/moatazsmohamed/arabic-intl) · [npm package](https://www.npmjs.com/package/arabic-intl) · [Interactive documentation / playground](https://moatazsmohamed.github.io/arabic-intl/)
+<details>
+<summary><strong>SANAD — Arabic academic platform</strong></summary>
+<p>Course resources, announcements, academic workflows and student services.</p>
+<p><code>React · tRPC · PostgreSQL</code> · <a href="https://github.com/moatazsmohamed/sanad-showcase">Open project ↗</a></p>
+</details>
 
 <details>
-<summary><strong>Install and copy the TypeScript example</strong></summary>
+<summary><strong>Social Intelligence — Social media analytics dashboard</strong></summary>
+<p>Bilingual analytics dashboard; public showcase.</p>
+<p><code>React · Supabase · Recharts</code> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#social-intelligence">Open project ↗</a></p>
+</details>
+
+<details>
+<summary><strong>NEXO — 3D game teaching digital safety</strong></summary>
+<p>Arabic-first browser game about digital safety.</p>
+<p><code>Three.js · TypeScript</code> · <a href="https://github.com/moatazsmohamed/nexo-game">Open project ↗</a></p>
+</details>
+
+<details>
+<summary><strong>arabic-intl — Arabic formatting utilities</strong></summary>
+<p>Arabic-first formatting, dates, numbers in words, Hijri, sorting and bidi.</p>
+<p><code>TypeScript · npm · zero dependencies</code> · <a href="https://github.com/moatazsmohamed/arabic-intl">Open project ↗</a></p>
+</details>
+
+### Selected case studies
+
+<details>
+<summary><strong>HARIS — Arabic-first web security surface scanner</strong></summary>
+<p>External surface-level scan, ownership verification, Arabic explanations and evidence; not a penetration test.</p>
+<p><a href="https://github.com/moatazsmohamed/haris">Explore project ↗</a></p>
+</details>
+
+<details>
+<summary><strong>ICPC HUB — Programming contest training and practice</strong></summary>
+<p>Curated problems, hints, judging, contests and progress tracking.</p>
+<p><a href="https://github.com/moatazsmohamed/icpc-hub">Explore project ↗</a></p>
+</details>
+
+<details>
+<summary><strong>SANAD — Academic platform for students and faculty</strong></summary>
+<p>University workflows, course resources, announcements and student services.</p>
+<p><a href="https://github.com/moatazsmohamed/sanad-showcase">Explore project ↗</a></p>
+</details>
+
+### Tech stack
+
+[Next.js](https://nextjs.org/docs) · [React](https://react.dev/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Node.js](https://nodejs.org/) · [Tailwind CSS](https://tailwindcss.com/docs) · [Supabase](https://supabase.com/docs) · [PostgreSQL](https://www.postgresql.org/docs/) · [Linux](https://www.kernel.org/) · [Git / GitHub](https://git-scm.com/docs) · [Vercel](https://vercel.com/docs)
+
+The animated snake is decorative; contribution counts are actual data refreshed by GitHub Actions.
+
+### Engineering approach
+
+<details>
+<summary><strong>Discover</strong></summary>
+<p>Understand the problem, users, constraints and success criteria.</p>
+</details>
+
+<details>
+<summary><strong>Design</strong></summary>
+<p>Define the information architecture, user flows, permissions and data model.</p>
+</details>
+
+<details>
+<summary><strong>Build</strong></summary>
+<p>Implement reusable components, features, APIs and integrations.</p>
+</details>
+
+<details>
+<summary><strong>Test</strong></summary>
+<p>Verify critical flows, accessibility, security boundaries, errors and regression cases.</p>
+</details>
+
+<details>
+<summary><strong>Ship</strong></summary>
+<p>Deploy, monitor errors and performance, collect feedback and iterate.</p>
+</details>
+
+### arabic-intl
+
+[Source code](https://github.com/moatazsmohamed/arabic-intl) · [npm package](https://www.npmjs.com/package/arabic-intl) · [Interactive playground](https://moatazsmohamed.github.io/arabic-intl/)
 
 ```bash
 npm install arabic-intl
@@ -71,26 +146,20 @@ f.currency(1500);
 numberToArabicWords(1250);
 ```
 
+### Learning
+
+- [Coursera](https://www.coursera.org/) — Web development and software engineering
+- [IBM](https://skillsbuild.org/) — AI, data and cloud foundations
+- [Oracle](https://education.oracle.com/) — Databases, SQL and application development
+- [HP LIFE](https://www.life-global.org/) — Entrepreneurship, digital business and career skills
+
+[View certificate portfolio](https://moatazsmohamed.github.io/certificates/)
+
+### Contact
+
+- [mo3taz.me](https://mo3taz.me)
+- [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399)
+- [GitHub](https://github.com/moatazsmohamed)
+- [Email: moataz@mo3taz.me](mailto:moataz@mo3taz.me)
+
 </details>
-
-## Learning & certifications
-
-Selected learning tracks, not a claim of credentials. Each provider link opens its platform.
-
-<table><tbody><tr><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-cap.svg" width="24" height="24" alt="" /><br><strong><a href="https://www.coursera.org/">Coursera ↗</a></strong><br>Web development, software engineering and related tracks.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-cap.svg" width="24" height="24" alt="" /><br><strong><a href="https://skillsbuild.org/">IBM ↗</a></strong><br>AI, data and cloud foundations learning tracks.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-cap.svg" width="24" height="24" alt="" /><br><strong><a href="https://education.oracle.com/">Oracle ↗</a></strong><br>Database, SQL and application development learning tracks.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-cap.svg" width="24" height="24" alt="" /><br><strong><a href="https://www.life-global.org/">HP LIFE ↗</a></strong><br>Entrepreneurship, digital business and career skills learning tracks.</td></tr></tbody></table>
-
-<p align="center"><strong><a href="https://moatazsmohamed.github.io/certificates/">View my certificate portfolio ↗</a></strong></p>
-
-## What I work with
-
-<table><tbody><tr><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-globe.svg" width="27" height="27" alt="" /><br><strong><a href="https://github.com/moatazsmohamed/arabic-intl">RTL / Accessibility ↗</a></strong><br>Arabic RTL-first interfaces and inclusive UX.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-db.svg" width="27" height="27" alt="" /><br><strong><a href="https://github.com/moatazsmohamed/sanad-showcase">APIs / Databases ↗</a></strong><br>API design and reliable data modeling.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-chip.svg" width="27" height="27" alt="" /><br><strong><a href="https://github.com/moatazsmohamed/portfolio">AI / RAG ↗</a></strong><br>Practical AI integration, including RAG-based solutions.</td><td width="25%" valign="top"><img src="assets/blueprint/interactive/icon-gear.svg" width="27" height="27" alt="" /><br><strong><a href="https://github.com/moatazsmohamed/arabic-intl/actions">Testing / CI ↗</a></strong><br>Automated testing and CI for quality and confidence.</td></tr></tbody></table>
-
-## Contact
-
-<div align="center">
-<img src="assets/blueprint/interactive/skyline.svg" width="48%" alt="Illustrated Alexandria Mediterranean skyline" />
-</div>
-
-<p align="center"><strong>Built in Alexandria.</strong><br>Engineering practical solutions from the Mediterranean coast.</p>
-
-<p align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/interactive/icon-link.svg" width="20" height="20" alt="" /> mo3taz.me</a> &nbsp; | &nbsp; <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/blueprint/interactive/icon-in.svg" width="20" height="20" alt="" /> LinkedIn</a> &nbsp; | &nbsp; <a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/interactive/icon-gh.svg" width="20" height="20" alt="" /> GitHub</a> &nbsp; | &nbsp; <a href="mailto:moataz@mo3taz.me"><img src="assets/blueprint/interactive/icon-mail.svg" width="20" height="20" alt="" /> moataz@mo3taz.me</a></p>

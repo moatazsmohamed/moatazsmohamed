@@ -253,3 +253,5 @@ if __name__ == '__main__':
     main()
     from build_interactive import main as build_interactive
     build_interactive()
+    from build_profile_panels import main as build_profile_panels
+    build_profile_panels()
