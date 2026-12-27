@@ -34,16 +34,16 @@ SANS = "'Segoe UI',Ubuntu,-apple-system,Helvetica,Arial,sans-serif"
 
 THEMES = {
     "dark": {
-        "panel": "#0A0A0A", "stroke": "#242424", "grid": "#1A1A1A",
-        "text": "#D8D8D3", "title": "#FAFAF9", "dim": "#8A8A85",
-        "cyan": "#ffff23", "violet": "#ffff8a", "magenta": "#ada614", "green": "#ffff23",
-        "levels": ["#141414", "#33300a", "#6f6a0c", "#c4bc16", "#ffff23"],
+        "panel": "#0A0A0C", "stroke": "#26262B", "grid": "#17171B",
+        "text": "#E8E6E0", "title": "#F5F4F0", "dim": "#9A978F",
+        "cyan": "#FFD400", "violet": "#FFE066", "magenta": "#A88B00", "green": "#FFD400",
+        "levels": ["#141416", "#3A3103", "#6F5E05", "#C9A900", "#FFD400"],
     },
     "light": {
-        "panel": "#FAF9F6", "stroke": "#E2E0DA", "grid": "#EDEBE5",
-        "text": "#2B2B28", "title": "#0A0A0A", "dim": "#6B6B66",
-        "cyan": "#a89f00", "violet": "#989200", "magenta": "#6f6a00", "green": "#a89f00",
-        "levels": ["#EDEBE5", "#f1eda6", "#e3df58", "#c9c400", "#a89f00"],
+        "panel": "#F7F6F2", "stroke": "#DEDBD2", "grid": "#E7E4DB",
+        "text": "#1F1E1B", "title": "#0A0A0C", "dim": "#5F5E59",
+        "cyan": "#8A7300", "violet": "#7A6600", "magenta": "#6F5E05", "green": "#8A7300",
+        "levels": ["#E7E4DB", "#F3EBB0", "#E8DB6A", "#D9BE00", "#8A7300"],
     },
 }
 
@@ -51,8 +51,8 @@ THEMES = {
 
 # language spectrum: a red ramp plus neutral tones, so the chart stays inside
 # the brand instead of turning into a rainbow
-PALETTE_DARK = ["#ffff23", "#ffff8a", "#ada614", "#6E6E68", "#4A4A46", "#31312E"]
-PALETTE_LIGHT = ["#a89f00", "#d9d500", "#6f6a00", "#6B6B66", "#A8A8A0", "#2B2B28"]
+PALETTE_DARK = ["#FFD400", "#FFE066", "#A88B00", "#8A877F", "#6A6862", "#4A4A46"]
+PALETTE_LIGHT = ["#8A7300", "#C9A900", "#6F5E05", "#5F5E59", "#A5A29A", "#1F1E1B"]
 
 
 # ------------------------------------------------------------------ fetch ---
