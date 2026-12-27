@@ -251,3 +251,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+    from build_interactive import main as build_interactive
+    build_interactive()
