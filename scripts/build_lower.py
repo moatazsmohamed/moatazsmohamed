@@ -263,3 +263,6 @@ if __name__ == '__main__':
 
     from build_engineering import main as build_engineering
     build_engineering()
+
+    from build_signature import main as build_signature
+    build_signature()

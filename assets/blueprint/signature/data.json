@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-27",
+  "github": {},
+  "npm": {},
+  "heads": [
+    {
+      "slug": "haris",
+      "label": "HARIS",
+      "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "icpc-hub",
+      "label": "ICPC Hub",
+      "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "arabic-intl",
+      "label": "arabic-intl",
+      "head": "23439614b47d926a0c03518e0870ea965301778f",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "nexo-game",
+      "label": "NEXO",
+      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "fullstack-starter",
+      "label": "Fullstack Starter",
+      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "motrix-hub",
+      "label": "MOTRIX HUB",
+      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "linkscope",
+      "label": "LinkScope",
+      "head": "db1d501e8b54da0efdc7afec97a88a25cf24a0a1",
+      "date": "2026-12-19",
+      "stale": false
+    }
+  ]
+}

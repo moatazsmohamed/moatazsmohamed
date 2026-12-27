@@ -1,6 +1,6 @@
-<!-- Alexandria Blueprint v4 — engineering observatory, source-backed evidence, native links and disclosures. -->
+<!-- Alexandria Blueprint v5 — engineering observatory, signature lab, source-backed evidence, native links and disclosures. -->
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/BRAND.md"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — software developer in Alexandria. Animated Pharos lighthouse; explore personal identity." /></a></div>
-<div align="center"><a href="#user-content-featured-projects"><img src="assets/blueprint/v3/nav-work.svg" width="16.15%" alt="Signature work" /></a> <a href="#user-content-project-atlas"><img src="assets/blueprint/v3/nav-atlas.svg" width="16.15%" alt="Project atlas" /></a> <a href="#user-content-engineering-observatory"><img src="assets/blueprint/engineering/nav.svg" width="16.15%" alt="Engineering" /></a> <a href="#user-content-open-source"><img src="assets/blueprint/v3/nav-lab.svg" width="16.15%" alt="Open source" /></a> <a href="#user-content-learning-certifications"><img src="assets/blueprint/v3/nav-learning.svg" width="16.15%" alt="Learning" /></a> <a href="#user-content-contact"><img src="assets/blueprint/v3/nav-contact.svg" width="16.15%" alt="Contact" /></a></div>
+<div align="center"><a href="#user-content-featured-projects"><img src="assets/blueprint/v3/nav-work.svg" width="13.9%" alt="Signature work" /></a> <a href="#user-content-project-atlas"><img src="assets/blueprint/v3/nav-atlas.svg" width="13.9%" alt="Project atlas" /></a> <a href="#user-content-engineering-observatory"><img src="assets/blueprint/engineering/nav.svg" width="13.9%" alt="Engineering" /></a> <a href="#user-content-signature-lab"><img src="assets/blueprint/signature/nav.svg" width="13.9%" alt="Signature Lab" /></a> <a href="#user-content-open-source"><img src="assets/blueprint/v3/nav-lab.svg" width="13.9%" alt="Open source" /></a> <a href="#user-content-learning-certifications"><img src="assets/blueprint/v3/nav-learning.svg" width="13.9%" alt="Learning" /></a> <a href="#user-content-contact"><img src="assets/blueprint/v3/nav-contact.svg" width="13.9%" alt="Contact" /></a></div>
 <div align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/interactive/terminal.svg" width="58%" alt="Developer terminal — visit portfolio" /></a> <a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><img src="assets/blueprint/interactive/telemetry.svg" width="41%" alt="Daily GitHub telemetry" /></a></div>
 <a id="featured-projects" name="featured-projects"></a>
 <div align="center"><img src="assets/blueprint/v3/heading-signature.svg" width="100%" alt="Signature work" /></div>
@@ -45,6 +45,23 @@
 - [Engineering journal](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-JOURNAL.md) — source-backed decisions and tradeoffs.
 
 The snapshot is refreshed daily, not streamed in real time. The displayed achievement names are a manually verified snapshot from 27 December 2026; native GitHub pages always remain authoritative.
+
+</details>
+
+<a id="signature-lab" name="signature-lab"></a>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md"><img src="assets/blueprint/signature/heading.svg" width="100%" alt="Alexandria Signature Lab" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#project-network"><img src="assets/blueprint/signature/network.svg" width="49.3%" alt="Explore the project network" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/blueprint/signature/status.md#public-activity-radar"><img src="assets/blueprint/signature/radar.svg" width="49.3%" alt="Observe public default branch activity" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/blueprint/signature/status.md#impact"><img src="assets/blueprint/signature/impact.svg" width="49.3%" alt="Public repository stars, forks and npm downloads" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#project-evolution"><img src="assets/blueprint/signature/evolution.svg" width="49.3%" alt="Project evolution and release evidence" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#engineering-blueprints"><img src="assets/blueprint/signature/blueprints.svg" width="49.3%" alt="Engineering blueprint diagrams" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#technical-experiments"><img src="assets/blueprint/signature/experiments.svg" width="49.3%" alt="Runnable technical experiments" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#collaboration-center"><img src="assets/blueprint/signature/collaboration.svg" width="100%" alt="Collaboration center" /></a></div>
+
+<details>
+<summary><strong>Explore LinkScope, live signals, code experiments and repository review</strong></summary>
+
+- [LinkScope](https://github.com/moatazsmohamed/linkscope) — link intelligence, short links and analytics. [Architecture](https://github.com/moatazsmohamed/linkscope/blob/main/docs/architecture.md) · [API docs](https://github.com/moatazsmohamed/linkscope/blob/main/docs/api.md).
+- [Public telemetry](assets/blueprint/signature/status.md) — exact links, dated snapshots, stale and unknown values.
+- [Engineering blueprints](docs/SIGNATURE-LAB.md#engineering-blueprints) · [Runnable experiments](docs/SIGNATURE-LAB.md#technical-experiments) · [Contribution guides](docs/SIGNATURE-LAB.md#collaboration-center).
+- [Repository quality and documentation guide](docs/REPOSITORY-QUALITY.md) — what is documented, where to verify, and what is not claimed.
 
 </details>
 
@@ -98,7 +115,8 @@ Technical focus: TypeScript, React, Next.js, PostgreSQL, Supabase, Node.js, Tail
 </details>
 
 <a id="contact" name="contact"></a>
-<div align="center"><img src="assets/blueprint/engineering/skyline.svg" width="100%" alt="Built in Alexandria — animated lighthouse, sailboat and Mediterranean waves" /></div>
+<div align="center"><img src="assets/blueprint/signature/skyline.svg" width="100%" alt="Built in Alexandria — animated lighthouse, sailboat and Mediterranean waves" /></div>
 <div align="center"><a href="https://mo3taz.me"><img src="assets/blueprint/profile/contact-portfolio.svg" width="25.5%" alt="mo3taz.me" /></a><a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/blueprint/profile/contact-linkedin.svg" width="19%" alt="LinkedIn" /></a><a href="https://github.com/moatazsmohamed"><img src="assets/blueprint/profile/contact-github.svg" width="18%" alt="GitHub" /></a><a href="mailto:moataz@mo3taz.me"><img src="assets/blueprint/profile/contact-email.svg" width="36%" alt="Email: moataz@mo3taz.me" /></a></div>
+
 
 

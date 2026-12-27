@@ -63,5 +63,12 @@ def main():
         # Keep the previous engineering snapshot; contribution data still refreshes.
         print("Engineering refresh unavailable:", type(exc).__name__)
 
+    try:
+        from refresh_signature import main as refresh_signature
+        refresh_signature()
+    except Exception as exc:
+        print("Signature refresh unavailable:", type(exc).__name__)
+
 if __name__=='__main__': main()
+
 
