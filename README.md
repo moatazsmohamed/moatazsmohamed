@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=26&pause=1500&speed=45&color=2FD4C6&center=true&vCenter=true&width=780&height=60&lines=Moataz%20Mohamed%20%C2%B7%20Full-Stack%20Developer;Arabic-first%20web%20%26%20mobile%20products;Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Supabase;%D9%85%D8%B7%D9%88%D9%91%D8%B1%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A3%D9%88%D9%84%D9%8B%D8%A7" alt="Moataz Mohamed — Full-Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=26&pause=3500&speed=50&color=2FD4C6&center=true&vCenter=true&width=780&height=60&lines=Moataz%20Mohamed%20%C2%B7%20Full-Stack%20Developer;Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Supabase;%D9%85%D8%B7%D9%88%D9%91%D8%B1%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A3%D9%88%D9%84%D9%8B%D8%A7" alt="Moataz Mohamed — Full-Stack Developer" />
 
 **Software Developer · Full-Stack & AI** — Arabic-first web and mobile products
 
