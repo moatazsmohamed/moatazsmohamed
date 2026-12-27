@@ -159,8 +159,8 @@ def learning(y0):
         b += rect(x, y, cw, 100, '#0B0D10', LINE, 10)
         b += t(x+16, y+30, brand, 19, IVORY, 800)
         b += path(f'M{x+12} {y+88}H{x+cw-12}', GOLD, width=1.2)
-        for i, line in enumerate(wrap(desc, cw-32, 11.4)[:3]):
-            b += t(x+16, y+54+i*16, line, 11.4, DIM)
+        for i, line in enumerate(wrap(desc, cw-30, 11.2)[:2]):
+            b += t(x+16, y+56+i*16, line, 11.2, DIM)
     label = 'View certificate portfolio'
     lw = len(label)*6.8
     cx = W//2
