@@ -239,7 +239,75 @@ def activity(d):
     b+=snake_layer(d)
     svg('activity.svg',1000,175,b,'Tech stack and real GitHub contribution activity')
 
+
+def _pulse(dur=9,k=0,lo='.35',hi='1'):
+    return f'<animate attributeName="opacity" values="{lo};{hi};{lo}" keyTimes="0;.5;1" dur="{dur}s" begin="-{round(k*0.9,2)}s" repeatCount="indefinite"/>'
+
+def experience():
+    b=panel(0,0,1000,268)
+    b+=icon('cube',14,12,22)+t(42,27,'Experience & education',16,IVORY,700)
+    b+=t(981,27,'ALEXANDRIA  ·  2026',10,DIM,400,True,'text-anchor="end"')
+    rows=[
+     ('Software Team Lead','Wasla Tech','Jul 2026 - present','Leads the software team and the drone delivery concept'),
+     ('Freelance Full-Stack Developer','Self-employed','Dec 2024 - present','Arabic-first web and mobile products, end to end'),
+     ('Branch & Warehouse Manager','Samir El-Eskandarani','2024 - present','Branch operations and warehouse responsibility'),
+     ('B.Sc. Information Technology','Borg El Arab Technological University','Expected 2028','Second year - industry and energy faculty, IT track'),
+    ]
+    top,bot=62,252
+    b+=f'<path d="M58 {top}V{bot}" stroke="{GOLD}" stroke-width="1.6" stroke-dasharray="{bot-top}" stroke-dashoffset="{bot-top}" opacity=".85"><animate attributeName="stroke-dashoffset" values="{bot-top};0;0" keyTimes="0;.3;1" dur="16s" repeatCount="indefinite"/></path>'
+    for k,(role,org,when,note) in enumerate(rows):
+        y=top+16+k*48
+        b+=f'<g><circle cx="58" cy="{y-4}" r="5.5" fill="{BG}" stroke="{GOLD}" stroke-width="1.6"/><circle cx="58" cy="{y-4}" r="2.4" fill="{GOLD}" opacity=".8">{_pulse(8,k)}</circle><circle cx="58" cy="{y-4}" r="11" fill="none" stroke="{GOLD}" stroke-width="1" opacity=".18">{_pulse(8,k+1,".08",".38")}</circle></g>'
+        b+=t(84,y,role,14.5,IVORY,700)+t(84,y+17,org,11.5,GOLD,600)+t(84,y+32,note,10.5,DIM)
+        b+=t(981,y,when,10.5,DIM,400,True,'text-anchor="end"')
+    svg('experience.svg',1000,268,b,'Experience and education timeline')
+
+def certificates():
+    b=panel(0,0,1000,176)
+    b+=icon('shield',14,12,22)+t(42,27,'Certificates',16,IVORY,700)
+    b+=t(981,27,'VERIFIED RECORD',10,DIM,400,True,'text-anchor="end"')
+    b+=f'<circle cx="70" cy="98" r="34" fill="none" stroke="{GOLD}" stroke-width="1.4" opacity=".35"><animate attributeName="opacity" values=".2;.6;.2" keyTimes="0;.5;1" dur="9s" repeatCount="indefinite"/></circle>'
+    b+=f'<circle cx="70" cy="98" r="34" fill="none" stroke="{GOLD}" stroke-width="2.4" stroke-dasharray="60 154" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 70 98" to="360 70 98" dur="18s" repeatCount="indefinite"/></circle>'
+    b+=t(70,92,'14',30,GOLD,800,'text-anchor="middle"')+t(70,110,'verified',9.5,DIM,400,True,'text-anchor="middle"')
+    issuers=['Cisco','Fortinet','IBM SkillsBuild','Coursera','HP LIFE','Postman','HackerRank','Anthropic','Google Skills']
+    x,y=140,58
+    for k,name in enumerate(issuers):
+        w=len(name)*7.9+34
+        if x+w>860: x=140;y+=38
+        b+=f'<g><rect x="{x}" y="{y}" width="{w}" height="28" rx="14" fill="#171B20" stroke="#4A4A42"/><circle cx="{x+13}" cy="{y+14}" r="3" fill="{GOLD}"/>{t(x+23,y+19,name,11.5,IVORY,600)}<animate attributeName="opacity" values=".72;1;.72" keyTimes="0;.5;1" dur="11s" begin="-{round(k*0.7,2)}s" repeatCount="indefinite"/></g>'
+        x+=w+8
+    b+=t(140,146,"Each credential carries the issuer's own verification link.",10.5,DIM)
+    b+=path('M952 150h14v-14 M966 150l-14-14',GOLD,width=1.2)
+    b+=t(930,168,'moatazsmohamed.github.io/certificates',10,GOLD,400,True,'text-anchor="end"')
+    svg('certificates.svg',1000,176,b,'Verified certificates by issuer')
+
+def achievements():
+    b=panel(0,0,1000,176)
+    b+=icon('bolt',14,12,22)+t(42,27,'Highlights',16,IVORY,700)
+    b+=t(981,27,'GITHUB  ·  2026',10,DIM,400,True,'text-anchor="end"')
+    items=[
+     ('ICPC JudgeCraft Hackathon','2026 participant','bolt'),
+     ('GitHub Student Pack','verified Dec 2026','shield'),
+     ('141 repositories','27 public · mostly private','cube'),
+     ('Pull Shark x3','YOLO · Quickdraw','network'),
+    ]
+    for k,(title,sub,kind) in enumerate(items):
+        x=20+k*245
+        b+=f'<g><rect x="{x}" y="48" width="228" height="108" rx="10" fill="#10141A" stroke="#3F423F"/>{icon(kind,x+16,62,24)}'
+        b+=t(x+16,110,title,12.5,IVORY,700)+t(x+16,130,sub,10.5,GOLD if k<3 else DIM,400)
+        b+=f'<animate attributeName="opacity" values=".78;1;.78" keyTimes="0;.5;1" dur="10s" begin="-{round(k*1.3,2)}s" repeatCount="indefinite"/></g>'
+    svg('achievements.svg',1000,176,b,'Highlights: hackathon, student pack, repositories, badges')
+
+def contact():
+    b=panel(0,0,1000,150)
+    b+=f'<rect x="1" y="1" width="998" height="148" rx="12" fill="none" stroke="{GOLD}" stroke-opacity=".35"/>'
+    b+=t(40,58,"Let's build something",27,IVORY,800)
+    b+=t(40,86,'Arabic-first products, from database to interface.',13,DIM)
+    for k,(label,val,x) in enumerate([('EMAIL','mtzm2225@gmail.com',40),('PORTFOLIO','mo3taz.me',360),('LINKEDIN','in/moataz-mohamed-342b32399',640)]):
+        b+=f'<g><rect x="{x}" y="102" width="300" height="30" rx="8" fill="#14171B" stroke="#3F423F"/>'+t(x+12,121,label,9,DIM,400,True)+t(x+70,122,val,11,GOLD,600)+f'<animate attributeName="opacity" values=".8;1;.8" keyTimes="0;.5;1" dur="12s" begin="-{round(k*1.1,2)}s" repeatCount="indefinite"/></g>'
+    svg('contact.svg',1000,150,b,'Contact and links')
+
 def main():
     d=json.loads((OUT/'data.json').read_text())
-    hero();status(d);cards();activity(d);links()
+    hero();status(d);cards();activity(d);links();experience();certificates();achievements();contact()
 if __name__=='__main__': main()
