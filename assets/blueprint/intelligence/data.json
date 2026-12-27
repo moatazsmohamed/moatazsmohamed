@@ -631,7 +631,7 @@
         "ESLint"
       ],
       "languages": {
-        "JavaScript": 2106983,
+        "JavaScript": 2123476,
         "CSS": 199466,
         "PLpgSQL": 42428,
         "Python": 24163,
@@ -704,7 +704,7 @@
         "ESLint"
       ],
       "languages": {
-        "TypeScript": 572780,
+        "TypeScript": 581589,
         "PLpgSQL": 22495,
         "Python": 6966,
         "CSS": 4937,
@@ -762,104 +762,143 @@
     {
       "slug": "moatazsmohamed.github.io",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "HTML": 5154856,
+        "CSS": 255269,
+        "JavaScript": 182576,
+        "PLpgSQL": 17551
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "nexo-showcase",
       "dependencies": [],
       "languages": {},
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "social-media-dashboard",
-      "dependencies": [
-        "Express",
-        "MongoDB"
-      ],
-      "languages": {},
+      "dependencies": [],
+      "languages": {
+        "HTML": 14717,
+        "JavaScript": 7635,
+        "Dockerfile": 389
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "product-price-comparison",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "HTML": 5002,
+        "JavaScript": 4476,
+        "Dockerfile": 1104
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "tax-calculator",
-      "dependencies": [
-        "Jasmine"
-      ],
-      "languages": {},
+      "dependencies": [],
+      "languages": {
+        "HTML": 5599,
+        "JavaScript": 3266,
+        "CSS": 622,
+        "Dockerfile": 266
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "giftlink",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "JavaScript": 38440,
+        "CSS": 8204,
+        "HTML": 3488,
+        "Dockerfile": 406
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "e-plantShopping",
       "dependencies": [
         "React",
-        "Vite"
+        "Vite",
+        "ESLint"
       ],
-      "languages": {},
+      "languages": {
+        "JavaScript": 21924,
+        "CSS": 8586,
+        "HTML": 715
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "restaurant-site",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "HTML": 14215,
+        "JavaScript": 13985,
+        "CSS": 8759
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "travelRecommendation",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "HTML": 21669,
+        "JavaScript": 8354
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "github-final-project",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "Shell": 581
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "expressBookReview",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "JavaScript": 8371
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "guestbook",
-      "dependencies": [
-        "Express",
-        "Redis"
-      ],
-      "languages": {},
+      "dependencies": [],
+      "languages": {
+        "JavaScript": 7133,
+        "Dockerfile": 1154,
+        "HTML": 1063,
+        "CSS": 952
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     },
     {
       "slug": "mcino-Introduction-to-Git-and-GitHub",
       "dependencies": [],
-      "languages": {},
+      "languages": {
+        "Python": 676,
+        "Shell": 571
+      },
       "checked_at": "2026-12-27",
-      "stale": true
+      "stale": false
     }
   ],
   "health": [
@@ -978,11 +1017,11 @@
       },
       {
         "month": "2026-12",
-        "count": 4113,
+        "count": 4115,
         "observed_days": 27
       }
     ],
-    "total": 6352
+    "total": 6354
   },
   "engineering": {
     "as_of": "2026-12-27",
