@@ -1,0 +1,584 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-27",
+  "catalog": [
+    {
+      "slug": "haris",
+      "label": "HARIS",
+      "category": "security",
+      "en": "Arabic-first surface security review",
+      "ar": "مراجعة سطح أمان المواقع بالعربية",
+      "stack": "next.js",
+      "repository": "https://github.com/moatazsmohamed/haris",
+      "live": null,
+      "flow": [
+        "Ownership",
+        "Surface review",
+        "Evidence",
+        "Report"
+      ]
+    },
+    {
+      "slug": "icpc-hub",
+      "label": "ICPC Hub",
+      "category": "education",
+      "en": "Competitive programming practice and training",
+      "ar": "منصة التدريب على البرمجة التنافسية",
+      "stack": "react",
+      "repository": "https://github.com/moatazsmohamed/icpc-hub",
+      "live": "https://icpc-hub.vercel.app",
+      "flow": [
+        "Problem",
+        "Submission",
+        "Judge",
+        "Progress"
+      ]
+    },
+    {
+      "slug": "arabic-intl",
+      "label": "arabic-intl",
+      "category": "tooling",
+      "en": "Arabic-first typed localization library",
+      "ar": "مكتبة TypeScript للتنسيق العربي",
+      "stack": "typescript",
+      "repository": "https://github.com/moatazsmohamed/arabic-intl",
+      "live": "https://moatazsmohamed.github.io/arabic-intl/",
+      "flow": [
+        "Input",
+        "Locale",
+        "Formatter",
+        "Output"
+      ]
+    },
+    {
+      "slug": "nexo-game",
+      "label": "NEXO",
+      "category": "education",
+      "en": "Browser-based digital safety learning game",
+      "ar": "لعبة تعليم الأمان الرقمي في المتصفح",
+      "stack": "three.js",
+      "repository": "https://github.com/moatazsmohamed/nexo-game",
+      "live": null,
+      "flow": [
+        "Scene",
+        "Interaction",
+        "Feedback",
+        "Learning"
+      ]
+    },
+    {
+      "slug": "fullstack-starter",
+      "label": "Fullstack Starter",
+      "category": "tooling",
+      "en": "RTL-oriented full-stack starter",
+      "ar": "قالب فل ستاك يدعم الاتجاه العربي",
+      "stack": "next.js",
+      "repository": "https://github.com/moatazsmohamed/fullstack-starter",
+      "live": null,
+      "flow": [
+        "UI",
+        "Route",
+        "Domain",
+        "Database"
+      ]
+    },
+    {
+      "slug": "motrix-hub",
+      "label": "MOTRIX HUB",
+      "category": "operations",
+      "en": "Internal operations product; public code view",
+      "ar": "أداة تشغيل داخلية؛ عرض للكود العام",
+      "stack": "next.js",
+      "repository": "https://github.com/moatazsmohamed/motrix-hub",
+      "live": null,
+      "flow": [
+        "Inventory",
+        "Review",
+        "Approval",
+        "Operation"
+      ]
+    },
+    {
+      "slug": "linkscope",
+      "label": "LinkScope",
+      "category": "tooling",
+      "en": "Link management and intelligence",
+      "ar": "إدارة الروابط وتحليلها",
+      "stack": "next.js",
+      "repository": "https://github.com/moatazsmohamed/linkscope",
+      "live": "https://linkscope-beryl.vercel.app",
+      "flow": [
+        "Save",
+        "Shorten",
+        "Redirect",
+        "Measure"
+      ]
+    },
+    {
+      "slug": "sanad-showcase",
+      "label": "SANAD",
+      "category": "education",
+      "en": "Arabic academic platform showcase",
+      "ar": "معرض لمنصة جامعية عربية",
+      "stack": "showcase",
+      "repository": "https://github.com/moatazsmohamed/sanad-showcase",
+      "live": "https://sanad-academic.vercel.app",
+      "flow": [
+        "Student",
+        "Academic service",
+        "Faculty",
+        "Review"
+      ]
+    },
+    {
+      "slug": "warehouse-manager-showcase",
+      "label": "Warehouse Manager",
+      "category": "operations",
+      "en": "Inventory workflow showcase",
+      "ar": "معرض لنظام حركات المخزون",
+      "stack": "showcase",
+      "repository": "https://github.com/moatazsmohamed/warehouse-manager-showcase",
+      "live": null,
+      "flow": [
+        "Receipt",
+        "Movement",
+        "Balance",
+        "Review"
+      ]
+    },
+    {
+      "slug": "portfolio",
+      "label": "Portfolio",
+      "category": "identity",
+      "en": "Personal bilingual professional site",
+      "ar": "موقع الأعمال الشخصي بلغتين",
+      "stack": "vanilla",
+      "repository": "https://github.com/moatazsmohamed/portfolio",
+      "live": "https://portfolio-moataz.vercel.app",
+      "flow": [
+        "Explore",
+        "Project",
+        "Evidence",
+        "Contact"
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "slug": "haris",
+      "dependencies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "ESLint"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "icpc-hub",
+      "dependencies": [
+        "React",
+        "Vite",
+        "ESLint"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "arabic-intl",
+      "dependencies": [
+        "TypeScript"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "nexo-game",
+      "dependencies": [
+        "TypeScript",
+        "Vite",
+        "Three.js",
+        "Vitest"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "fullstack-starter",
+      "dependencies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "Tailwind CSS",
+        "Vitest",
+        "ESLint"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "motrix-hub",
+      "dependencies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "Zod",
+        "ESLint"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "linkscope",
+      "dependencies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "Tailwind CSS",
+        "Vitest",
+        "Zod",
+        "ESLint"
+      ],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "sanad-showcase",
+      "dependencies": [],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "warehouse-manager-showcase",
+      "dependencies": [],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    },
+    {
+      "slug": "portfolio",
+      "dependencies": [],
+      "languages": {},
+      "checked_at": "2026-12-27",
+      "stale": true
+    }
+  ],
+  "health": [
+    {
+      "label": "Portfolio",
+      "url": "https://portfolio-moataz.vercel.app",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "ICPC Hub",
+      "url": "https://icpc-hub.vercel.app",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "SANAD",
+      "url": "https://sanad-academic.vercel.app",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "LinkScope",
+      "url": "https://linkscope-beryl.vercel.app",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "arabic-intl docs",
+      "url": "https://moatazsmohamed.github.io/arabic-intl/",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "Certificates",
+      "url": "https://moatazsmohamed.github.io/certificates/",
+      "state": "unknown",
+      "checked_at": null
+    },
+    {
+      "label": "Personal domain",
+      "url": "https://mo3taz.me",
+      "state": "unknown",
+      "checked_at": null
+    }
+  ],
+  "activity": {
+    "as_of": "2026-12-27",
+    "months": [
+      {
+        "month": "2025-12",
+        "count": 0,
+        "observed_days": 4
+      },
+      {
+        "month": "2026-01",
+        "count": 0,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-02",
+        "count": 0,
+        "observed_days": 28
+      },
+      {
+        "month": "2026-03",
+        "count": 0,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-04",
+        "count": 0,
+        "observed_days": 30
+      },
+      {
+        "month": "2026-05",
+        "count": 0,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-06",
+        "count": 0,
+        "observed_days": 30
+      },
+      {
+        "month": "2026-07",
+        "count": 0,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-08",
+        "count": 0,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-09",
+        "count": 147,
+        "observed_days": 30
+      },
+      {
+        "month": "2026-10",
+        "count": 84,
+        "observed_days": 31
+      },
+      {
+        "month": "2026-11",
+        "count": 2008,
+        "observed_days": 30
+      },
+      {
+        "month": "2026-12",
+        "count": 4102,
+        "observed_days": 27
+      }
+    ],
+    "total": 6341
+  },
+  "engineering": {
+    "as_of": "2026-12-27",
+    "projects": [
+      {
+        "slug": "haris",
+        "label": "HARIS",
+        "branch": "main",
+        "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.1.0",
+        "stale": false,
+        "ci": {
+          "state": "passed",
+          "count": 1,
+          "url": "https://github.com/moatazsmohamed/haris/actions/runs/52148882609"
+        },
+        "release": {
+          "state": "none"
+        }
+      },
+      {
+        "slug": "icpc-hub",
+        "label": "ICPC Hub",
+        "branch": "main",
+        "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.1.0",
+        "stale": false,
+        "ci": {
+          "state": "passed",
+          "count": 1,
+          "url": "https://github.com/moatazsmohamed/icpc-hub/actions/runs/52148823364"
+        },
+        "release": {
+          "state": "published",
+          "tag": "v0.6.1",
+          "date": "2026-12-15",
+          "url": "https://github.com/moatazsmohamed/icpc-hub/releases/tag/v0.6.1"
+        }
+      },
+      {
+        "slug": "arabic-intl",
+        "label": "arabic-intl",
+        "branch": "main",
+        "head": "23439614b47d926a0c03518e0870ea965301778f",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.4.0",
+        "stale": false,
+        "ci": {
+          "state": "passed",
+          "count": 1,
+          "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52148839295"
+        },
+        "release": {
+          "state": "published",
+          "tag": "v0.3.0",
+          "date": "2026-12-17",
+          "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.3.0"
+        },
+        "npm": {
+          "state": "published",
+          "version": "0.3.0"
+        }
+      },
+      {
+        "slug": "nexo-game",
+        "label": "NEXO",
+        "branch": "main",
+        "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.1.0",
+        "stale": false,
+        "ci": {
+          "state": "passed",
+          "count": 1,
+          "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52148718208"
+        },
+        "release": {
+          "state": "none"
+        }
+      },
+      {
+        "slug": "fullstack-starter",
+        "label": "Fullstack Starter",
+        "branch": "main",
+        "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.1.0",
+        "stale": false,
+        "ci": {
+          "state": "passed",
+          "count": 1,
+          "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52148750793"
+        },
+        "release": {
+          "state": "none"
+        }
+      },
+      {
+        "slug": "motrix-hub",
+        "label": "MOTRIX HUB",
+        "branch": "master",
+        "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+        "head_date": "2026-12-27",
+        "checked_at": "2026-12-27",
+        "manifest": "0.1.0",
+        "stale": false,
+        "ci": {
+          "state": "no_run",
+          "count": 0,
+          "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
+        },
+        "release": {
+          "state": "none"
+        }
+      }
+    ]
+  },
+  "impact": {
+    "github": {
+      "repositories": 7,
+      "stars": 13,
+      "forks": 0,
+      "checked_at": "2026-12-27",
+      "stale": false
+    },
+    "npm": {
+      "downloads": 942,
+      "start": "2026-11-27",
+      "end": "2026-12-26",
+      "checked_at": "2026-12-27",
+      "stale": false
+    }
+  },
+  "heads": [
+    {
+      "slug": "haris",
+      "label": "HARIS",
+      "head": "14edbdca4f03a909fde1f0aaa14a6c443270b8d5",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "icpc-hub",
+      "label": "ICPC Hub",
+      "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "arabic-intl",
+      "label": "arabic-intl",
+      "head": "23439614b47d926a0c03518e0870ea965301778f",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "nexo-game",
+      "label": "NEXO",
+      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "fullstack-starter",
+      "label": "Fullstack Starter",
+      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "motrix-hub",
+      "label": "MOTRIX HUB",
+      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "date": "2026-12-27",
+      "stale": false
+    },
+    {
+      "slug": "linkscope",
+      "label": "LinkScope",
+      "head": "db1d501e8b54da0efdc7afec97a88a25cf24a0a1",
+      "date": "2026-12-19",
+      "stale": false
+    }
+  ]
+}

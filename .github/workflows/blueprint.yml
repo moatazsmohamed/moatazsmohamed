@@ -8,6 +8,10 @@ on:
     paths:
       - 'scripts/build_blueprint.py'
       - 'scripts/build_lower.py'
+      - 'scripts/build_intelligence.py'
+      - 'scripts/refresh_intelligence.py'
+      - 'scripts/test_intelligence.py'
+      - 'experiments/**'
       - 'scripts/refresh_blueprint.py'
       - '.github/workflows/blueprint.yml'
 permissions:
@@ -30,12 +34,16 @@ jobs:
         run: |
           python scripts/refresh_blueprint.py
           python scripts/build_lower.py
+      - name: Run local evidence tests
+        run: |
+          python scripts/test_intelligence.py
+          node --test experiments/*.test.mjs
       - name: Validate generated SVGs
         run: |
           python - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
-          for p in Path('assets/blueprint').glob('*.svg'):
+          for p in Path('assets/blueprint').rglob('*.svg'):
               ET.parse(p)
           PY
       - name: Commit changed blueprint assets

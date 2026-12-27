@@ -1,0 +1,50 @@
+{
+  "haris": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "ESLint"
+  ],
+  "icpc-hub": [
+    "React",
+    "Vite",
+    "ESLint"
+  ],
+  "arabic-intl": [
+    "TypeScript"
+  ],
+  "nexo-game": [
+    "TypeScript",
+    "Vite",
+    "Three.js",
+    "Vitest"
+  ],
+  "fullstack-starter": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Prisma",
+    "Tailwind CSS",
+    "Vitest",
+    "ESLint"
+  ],
+  "motrix-hub": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Supabase",
+    "Tailwind CSS",
+    "Zod",
+    "ESLint"
+  ],
+  "linkscope": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Prisma",
+    "Tailwind CSS",
+    "Vitest",
+    "Zod",
+    "ESLint"
+  ]
+}

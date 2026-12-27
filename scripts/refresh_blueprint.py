@@ -69,6 +69,12 @@ def main():
     except Exception as exc:
         print("Signature refresh unavailable:", type(exc).__name__)
 
+    try:
+        from refresh_intelligence import main as refresh_intelligence
+        refresh_intelligence()
+    except Exception as exc:
+        print("Intelligence refresh unavailable:", type(exc).__name__)
+
 if __name__=='__main__': main()
 
 

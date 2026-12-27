@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "haris",
+    "label": "HARIS",
+    "category": "security",
+    "en": "Arabic-first surface security review",
+    "ar": "مراجعة سطح أمان المواقع بالعربية",
+    "stack": "next.js",
+    "repository": "https://github.com/moatazsmohamed/haris",
+    "live": null,
+    "flow": [
+      "Ownership",
+      "Surface review",
+      "Evidence",
+      "Report"
+    ]
+  },
+  {
+    "slug": "icpc-hub",
+    "label": "ICPC Hub",
+    "category": "education",
+    "en": "Competitive programming practice and training",
+    "ar": "منصة التدريب على البرمجة التنافسية",
+    "stack": "react",
+    "repository": "https://github.com/moatazsmohamed/icpc-hub",
+    "live": "https://icpc-hub.vercel.app",
+    "flow": [
+      "Problem",
+      "Submission",
+      "Judge",
+      "Progress"
+    ]
+  },
+  {
+    "slug": "arabic-intl",
+    "label": "arabic-intl",
+    "category": "tooling",
+    "en": "Arabic-first typed localization library",
+    "ar": "مكتبة TypeScript للتنسيق العربي",
+    "stack": "typescript",
+    "repository": "https://github.com/moatazsmohamed/arabic-intl",
+    "live": "https://moatazsmohamed.github.io/arabic-intl/",
+    "flow": [
+      "Input",
+      "Locale",
+      "Formatter",
+      "Output"
+    ]
+  },
+  {
+    "slug": "nexo-game",
+    "label": "NEXO",
+    "category": "education",
+    "en": "Browser-based digital safety learning game",
+    "ar": "لعبة تعليم الأمان الرقمي في المتصفح",
+    "stack": "three.js",
+    "repository": "https://github.com/moatazsmohamed/nexo-game",
+    "live": null,
+    "flow": [
+      "Scene",
+      "Interaction",
+      "Feedback",
+      "Learning"
+    ]
+  },
+  {
+    "slug": "fullstack-starter",
+    "label": "Fullstack Starter",
+    "category": "tooling",
+    "en": "RTL-oriented full-stack starter",
+    "ar": "قالب فل ستاك يدعم الاتجاه العربي",
+    "stack": "next.js",
+    "repository": "https://github.com/moatazsmohamed/fullstack-starter",
+    "live": null,
+    "flow": [
+      "UI",
+      "Route",
+      "Domain",
+      "Database"
+    ]
+  },
+  {
+    "slug": "motrix-hub",
+    "label": "MOTRIX HUB",
+    "category": "operations",
+    "en": "Internal operations product; public code view",
+    "ar": "أداة تشغيل داخلية؛ عرض للكود العام",
+    "stack": "next.js",
+    "repository": "https://github.com/moatazsmohamed/motrix-hub",
+    "live": null,
+    "flow": [
+      "Inventory",
+      "Review",
+      "Approval",
+      "Operation"
+    ]
+  },
+  {
+    "slug": "linkscope",
+    "label": "LinkScope",
+    "category": "tooling",
+    "en": "Link management and intelligence",
+    "ar": "إدارة الروابط وتحليلها",
+    "stack": "next.js",
+    "repository": "https://github.com/moatazsmohamed/linkscope",
+    "live": "https://linkscope-beryl.vercel.app",
+    "flow": [
+      "Save",
+      "Shorten",
+      "Redirect",
+      "Measure"
+    ]
+  },
+  {
+    "slug": "sanad-showcase",
+    "label": "SANAD",
+    "category": "education",
+    "en": "Arabic academic platform showcase",
+    "ar": "معرض لمنصة جامعية عربية",
+    "stack": "showcase",
+    "repository": "https://github.com/moatazsmohamed/sanad-showcase",
+    "live": "https://sanad-academic.vercel.app",
+    "flow": [
+      "Student",
+      "Academic service",
+      "Faculty",
+      "Review"
+    ]
+  },
+  {
+    "slug": "warehouse-manager-showcase",
+    "label": "Warehouse Manager",
+    "category": "operations",
+    "en": "Inventory workflow showcase",
+    "ar": "معرض لنظام حركات المخزون",
+    "stack": "showcase",
+    "repository": "https://github.com/moatazsmohamed/warehouse-manager-showcase",
+    "live": null,
+    "flow": [
+      "Receipt",
+      "Movement",
+      "Balance",
+      "Review"
+    ]
+  },
+  {
+    "slug": "portfolio",
+    "label": "Portfolio",
+    "category": "identity",
+    "en": "Personal bilingual professional site",
+    "ar": "موقع الأعمال الشخصي بلغتين",
+    "stack": "vanilla",
+    "repository": "https://github.com/moatazsmohamed/portfolio",
+    "live": "https://portfolio-moataz.vercel.app",
+    "flow": [
+      "Explore",
+      "Project",
+      "Evidence",
+      "Contact"
+    ]
+  }
+]
