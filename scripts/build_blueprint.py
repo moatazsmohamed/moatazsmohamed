@@ -4,6 +4,7 @@ from pathlib import Path
 from html import escape
 from datetime import date,timedelta
 import json, math
+from blueprint_brand import monogram
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets'/'blueprint'
@@ -45,8 +46,7 @@ def hero():
     b+=rect(12,12,976,248,'url(#grid)', '#252B30',10)
     for k,seg in enumerate(['M14 43V14H43','M957 14H986V43','M957 258H986V229','M14 229V258H43']):
         b+=f'<g opacity=".5">{path(seg,GOLD,width=1.6)}<animate attributeName="opacity" values=".45;1;.45" keyTimes="0;.5;1" dur="8s" begin="-{k*2}s" repeatCount="indefinite"/></g>'
-    b+=path('M32 59L53 34 62 50 79 34 90 34 70 65 60 65 54 53 42 65 31 65Z',GOLD,GOLD,1)
-    b+=path('M69 59L89 34 99 50 116 34 127 34 107 65 97 65 91 53 79 65 68 65Z',GOLD,GOLD,1)
+    b+=monogram(35,21,.79,animated=True)
     b+=t(34,104,'Moataz',45,'url(#shimmer)',800)+t(34,153,'Mohamed',45,'url(#shimmer2)',800)
     b+=t(37,180,'Full-stack & AI developer',17,IVORY,600)+t(37,202,'Building Arabic-first products',15,DIM)+t(37,226,'Next.js  /  TypeScript  /  Supabase',13,GOLD,400,True)
     b+=rect(35,239,260,1,GOLD,extra='opacity=".45"')+t(37,252,'ALEXANDRIA, EGYPT',10,DIM,400,True)
@@ -430,3 +430,4 @@ def main():
     d=json.loads((OUT/'data.json').read_text())
     hero();status(d);cards();activity(d)
 if __name__=='__main__': main()
+

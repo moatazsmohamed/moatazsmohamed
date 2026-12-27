@@ -255,3 +255,7 @@ if __name__ == '__main__':
     build_interactive()
     from build_profile_panels import main as build_profile_panels
     build_profile_panels()
+
+
+    from build_profile_v3 import main as build_profile_v3
+    build_profile_v3()
