@@ -43,4 +43,26 @@ I build Arabic-first web and mobile products, from database design and permissio
 
 </div>
 
+## Experience & education
+
+<div align="center">
+  <img src="assets/blueprint/experience.svg" width="100%" alt="Experience and education timeline: software team lead at Wasla Tech, freelance full-stack developer, branch and warehouse manager, B.Sc. Information Technology at Borg El Arab Technological University expected 2028." />
+</div>
+
+## Certificates
+
+<div align="center">
+  <a href="https://moatazsmohamed.github.io/certificates/"><img src="assets/blueprint/certificates.svg" width="100%" alt="14 verified certificates from Cisco, Fortinet, IBM SkillsBuild, Coursera, HP LIFE, Postman, HackerRank, Anthropic and Google Skills." /></a>
+</div>
+
+## Highlights
+
+<div align="center">
+  <img src="assets/blueprint/achievements.svg" width="100%" alt="Highlights: ICPC JudgeCraft Hackathon 2026, GitHub Student Developer Pack, 141 repositories, Pull Shark x3 and other badges." />
+</div>
+
+<div align="center">
+  <a href="mailto:mtzm2225@gmail.com"><img src="assets/blueprint/contact.svg" width="100%" alt="Let's build something. Email mtzm2225@gmail.com, portfolio mo3taz.me, LinkedIn." /></a>
+</div>
+
 <div align="center"><sub>Built in Alexandria · Original SVG artwork · Updated with GitHub Actions</sub></div>
