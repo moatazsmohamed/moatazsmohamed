@@ -2,13 +2,11 @@
   "haris": [
     "Next.js",
     "React",
-    "TypeScript",
-    "ESLint"
+    "TypeScript"
   ],
   "icpc-hub": [
     "React",
-    "Vite",
-    "ESLint"
+    "Vite"
   ],
   "arabic-intl": [
     "TypeScript"
@@ -25,8 +23,8 @@
     "TypeScript",
     "Prisma",
     "Tailwind CSS",
-    "Vitest",
-    "ESLint"
+    "PostgreSQL",
+    "Vitest"
   ],
   "motrix-hub": [
     "Next.js",
@@ -34,8 +32,7 @@
     "TypeScript",
     "Supabase",
     "Tailwind CSS",
-    "Zod",
-    "ESLint"
+    "Zod"
   ],
   "linkscope": [
     "Next.js",
@@ -43,8 +40,35 @@
     "TypeScript",
     "Prisma",
     "Tailwind CSS",
-    "Vitest",
     "Zod",
-    "ESLint"
-  ]
+    "Vitest",
+    "Recharts"
+  ],
+  "e-plantShopping": [
+    "React",
+    "Vite"
+  ],
+  "giftlink": [],
+  "restaurant-site": [],
+  "expressBookReview": [],
+  "github-final-project": [],
+  "guestbook": [
+    "Express",
+    "Redis"
+  ],
+  "mcino-Introduction-to-Git-and-GitHub": [],
+  "product-price-comparison": [],
+  "social-media-dashboard": [
+    "Express",
+    "MongoDB"
+  ],
+  "tax-calculator": [
+    "Jasmine"
+  ],
+  "travelRecommendation": [],
+  "nexo-showcase": [],
+  "sanad-showcase": [],
+  "moatazsmohamed.github.io": [],
+  "portfolio": [],
+  "warehouse-manager-showcase": []
 }

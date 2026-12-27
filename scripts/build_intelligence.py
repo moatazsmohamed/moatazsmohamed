@@ -55,15 +55,20 @@ def main():
         render('dependencies',493,260,'Technology map','Selected repository manifest evidence',dependencies,light)
         render('evidence',493,260,'Evidence index','Repository, package registry and public URLs',evidence,light)
         render('nav',162,47,'Intelligence','',lambda *_:'',light) if False else None
-    # Original shareable SVG kit; these are assets, not repository social-setting changes.
+    # Each presentation uses the project's own observed or proposed identity colors.
     for p in cat:
-        b=rect(0,0,1280,640,'#10171C','#B4A063',14)
-        b+='<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#394245" stroke-width=".8" fill="none"/></pattern></defs>'+rect(20,20,1240,600,'url(#g)','#554D34',12)
-        b+=monogram(52,45,1.2,animated=False)+t(55,203,p['label'],64,'#F5F0DE',800)+t(58,266,p['en'],25,'#B5B8B4',500)+t(58,316,p['stack'].upper()+'  /  '+p['category'].upper(),20,GOLD,700,True)
-        b+=path('M58 368H1220',GOLD,width=2)
+        brand=p.get('brand',{});accent=brand.get('accent',GOLD);palette=brand.get('palette',[GOLD,'#11171C','#F5F0DE'])
+        if not __import__('re').fullmatch(r"#[A-Fa-f0-9]{6}",accent): accent=GOLD
+        b=rect(0,0,1280,640,'#10171C',accent,14)
+        b+=f'<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="{accent}" opacity=".16" stroke-width=".8" fill="none"/></pattern></defs>'+rect(20,20,1240,600,'url(#g)',accent,12)
+        b+=monogram(52,45,1.2,animated=False)+t(55,191,p['label'],54,'#F5F0DE',800)+t(58,253,p['en'][:96],23,'#B5B8B4',500)+t(58,303,p['stack'].upper()+'  /  '+p['category'].upper(),20,accent,700,True)
+        b+=path('M58 335H1220',accent,width=2)
+        for j,color in enumerate(palette[:5]):
+            if __import__('re').fullmatch(r"#[A-Fa-f0-9]{6}",color):
+                x=58+j*113;b+=rect(x,354,99,44,color,'#A6AAAD',6)+t(x+49,420,color,12,'#D4DBDD',500,True,'text-anchor="middle"')
         for j,stage in enumerate(p['flow']):
-            x=58+j*302;b+=rect(x,405,270,80,'#151E23','#4A5353',9)+t(x+135,453,stage,20,'#F5F0DE',700,False,'text-anchor="middle"')
-            if j<3:b+=path(f'M{x+275} 445h20m-7 -6 7 6-7 6',GOLD,width=1.5)
-        b+=t(58,566,'MOATAZ MOHAMED   /   ALEXANDRIA, EGYPT',17,GOLD,600,True)
+            x=58+j*302;b+=rect(x,447,270,70,'#151E23','#4A5353',9)+t(x+135,489,stage,19,'#F5F0DE',700,False,'text-anchor="middle"')
+            if j<3:b+=path(f'M{x+275} 482h20m-7 -6 7 6-7 6',accent,width=1.5)
+        b+=t(58,563,'MOATAZ MOHAMED   /   ALEXANDRIA, EGYPT',17,GOLD,600,True)+t(58,585,brand.get('basis','Shared identity direction')[:105],12,'#B5B8B4',500,True)
         svg('intelligence/media/'+p['slug']+'.svg',1280,640,b,p['label']+' — project media preview')
 if __name__=='__main__':main()

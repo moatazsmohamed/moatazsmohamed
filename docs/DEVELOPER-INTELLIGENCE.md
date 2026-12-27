@@ -8,7 +8,7 @@ A single public evidence layer, not another portfolio. The GitHub profile render
 
 | Signal | Source and meaning |
 | --- | --- |
-| Public project catalogue | Ten selected repository links and conceptual flows from existing public project documentation. Showcases do not contain private source. |
+| Public project catalogue | Twenty-three selected professional and coursework repository links and conceptual flows from existing public project documentation. Showcases do not contain private source. |
 | Contributions | Existing GitHub GraphQL contribution calendar, grouped monthly. Count is not hours worked, commits alone or productivity; partial months remain partial. |
 | Stack and language | Public package.json, limited to a curated list of known dependencies; language bytes from GitHub's public language endpoint. This is not evidence of shared infrastructure or exact LOC. |
 | Deployment observation | Only fixed public URLs; unauthenticated GET, no redirect following, no cookie/token, no body storage. 2xx indicates a direct response at that time, not uptime, application correctness or security. 3xx is redirect, 401/403/429 restricted, other 4xx client error, 5xx server error. Network errors remain unknown or retain a clearly stale prior response. |
@@ -45,7 +45,7 @@ The dashboard has a real native browser Intl number-formatting experiment and a 
 
 ## Brand and accessibility
 
-Black, gold and ivory Alexandria identity; the dashboard provides Arabic/English, RTL/LTR, dark/light variants, native form controls, keyboard-visible focus, a modal dialog, narrow-screen layouts and reduced-motion CSS. The GitHub cards include light/dark variants where the renderer supports picture sources. The media kit contains ten project-specific 1280 × 640 SVG designs. They are available for reuse by the owner; repository social-preview settings were not changed.
+Black, gold and ivory Alexandria identity; the dashboard provides Arabic/English, RTL/LTR, dark/light variants, native form controls, keyboard-visible focus, a modal dialog, narrow-screen layouts and reduced-motion CSS. The GitHub cards include light/dark variants where the renderer supports picture sources. The media kit contains twenty-three project-specific 1280 × 640 SVG designs. They are available for reuse by the owner; repository social-preview settings were not changed.
 
 [Media kit](../assets/blueprint/intelligence/media)
 
@@ -58,3 +58,6 @@ node --test experiments/*.test.mjs
 ```
 
 To render the whole profile, run `python scripts/build_blueprint.py` then `python scripts/build_lower.py`. The profile workflow validates all generated SVGs and tests the telemetry classification. Live services are observed, not penetration tested. Dependency updates are proposed by Dependabot; no updates are automatically merged by this work.
+
+
+[Public project atlas — 23 repository profiles](PUBLIC-PROJECT-ATLAS.md). Private and personal repositories are not included.

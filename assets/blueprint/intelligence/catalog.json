@@ -13,7 +13,17 @@
       "Surface review",
       "Evidence",
       "Report"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#183C35",
+        "#F5F0DE",
+        "#96D9C2"
+      ],
+      "accent": "#96D9C2",
+      "basis": "User-approved brand direction"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/haris.md"
   },
   {
     "slug": "icpc-hub",
@@ -29,7 +39,17 @@
       "Submission",
       "Judge",
       "Progress"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#132333",
+        "#F89C54",
+        "#63B6D7"
+      ],
+      "accent": "#F89C54",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/icpc-hub.md"
   },
   {
     "slug": "arabic-intl",
@@ -45,7 +65,17 @@
       "Locale",
       "Formatter",
       "Output"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#131F34",
+        "#8E9AFF",
+        "#C4DEF6"
+      ],
+      "accent": "#8E9AFF",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/arabic-intl.md"
   },
   {
     "slug": "nexo-game",
@@ -61,7 +91,17 @@
       "Interaction",
       "Feedback",
       "Learning"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#132333",
+        "#F8EB54",
+        "#63B6D7"
+      ],
+      "accent": "#F8EB54",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/nexo-game.md"
   },
   {
     "slug": "fullstack-starter",
@@ -77,7 +117,16 @@
       "Route",
       "Domain",
       "Database"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#F5F7F2",
+        "#1E2923"
+      ],
+      "accent": "#F5F7F2",
+      "basis": "Observed color values: src/app/globals.css"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/fullstack-starter.md"
   },
   {
     "slug": "motrix-hub",
@@ -93,7 +142,19 @@
       "Review",
       "Approval",
       "Operation"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#0B1020",
+        "#11172B",
+        "#161D35",
+        "#F1F5F9",
+        "#F0F9FF"
+      ],
+      "accent": "#F0F9FF",
+      "basis": "Observed color values: src/app/globals.css"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/motrix-hub.md"
   },
   {
     "slug": "linkscope",
@@ -109,7 +170,19 @@
       "Shorten",
       "Redirect",
       "Measure"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#F6F8FB",
+        "#FFFFFF",
+        "#EEF2F7",
+        "#0D1520",
+        "#0F766E"
+      ],
+      "accent": "#EEF2F7",
+      "basis": "Observed color values: src/app/globals.css"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/linkscope.md"
   },
   {
     "slug": "sanad-showcase",
@@ -125,7 +198,17 @@
       "Academic service",
       "Faculty",
       "Review"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#132333",
+        "#F8B454",
+        "#63B6D7"
+      ],
+      "accent": "#F8B454",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/sanad-showcase.md"
   },
   {
     "slug": "warehouse-manager-showcase",
@@ -141,7 +224,17 @@
       "Movement",
       "Balance",
       "Review"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#142330",
+        "#52ACB8",
+        "#F0C568"
+      ],
+      "accent": "#F0C568",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/warehouse-manager-showcase.md"
   },
   {
     "slug": "portfolio",
@@ -157,6 +250,355 @@
       "Project",
       "Evidence",
       "Contact"
-    ]
+    ],
+    "brand": {
+      "palette": [
+        "#11171C",
+        "#F4984E",
+        "#F5F0DE"
+      ],
+      "accent": "#F4984E",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/portfolio.md"
+  },
+  {
+    "slug": "moatazsmohamed.github.io",
+    "label": "Personal Site & Publications",
+    "category": "identity",
+    "en": "Personal web publishing and project navigation",
+    "ar": "النشر الشخصي وروابط المشاريع",
+    "stack": "vanilla",
+    "repository": "https://github.com/moatazsmohamed/moatazsmohamed.github.io",
+    "live": null,
+    "flow": [
+      "Explore",
+      "Read",
+      "Navigate",
+      "Contact"
+    ],
+    "brand": {
+      "palette": [
+        "#11171C",
+        "#F4BE4E",
+        "#F5F0DE"
+      ],
+      "accent": "#F4BE4E",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/moatazsmohamed.github.io.md"
+  },
+  {
+    "slug": "nexo-showcase",
+    "label": "NEXO Showcase",
+    "category": "showcase",
+    "en": "Public project showcase for NEXO",
+    "ar": "معرض عام لمشروع نكسو",
+    "stack": "showcase",
+    "repository": "https://github.com/moatazsmohamed/nexo-showcase",
+    "live": null,
+    "flow": [
+      "Explore",
+      "Screenshots",
+      "Learning",
+      "Source"
+    ],
+    "brand": {
+      "palette": [
+        "#132333",
+        "#F8A854",
+        "#63B6D7"
+      ],
+      "accent": "#F8A854",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/nexo-showcase.md"
+  },
+  {
+    "slug": "social-media-dashboard",
+    "label": "Social Media Dashboard",
+    "category": "coursework",
+    "en": "Educational Express and MongoDB dashboard exercise",
+    "ar": "تدريب على لوحة بيانات Express وMongoDB",
+    "stack": "express",
+    "repository": "https://github.com/moatazsmohamed/social-media-dashboard",
+    "live": null,
+    "flow": [
+      "Register",
+      "Post",
+      "List",
+      "Review"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DA8C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DA8C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/social-media-dashboard.md"
+  },
+  {
+    "slug": "product-price-comparison",
+    "label": "Product Price Comparison",
+    "category": "coursework",
+    "en": "Microservices price-comparison coursework",
+    "ar": "تدريب على الخدمات المصغرة لمقارنة الأسعار",
+    "stack": "node.js",
+    "repository": "https://github.com/moatazsmohamed/product-price-comparison",
+    "live": null,
+    "flow": [
+      "Products",
+      "Dealers",
+      "Compare",
+      "Display"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DB8C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DB8C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/product-price-comparison.md"
+  },
+  {
+    "slug": "tax-calculator",
+    "label": "Tax Calculator",
+    "category": "coursework",
+    "en": "Coursework with Jasmine verification",
+    "ar": "تمرين حساب الضرائب واختبارات Jasmine",
+    "stack": "javascript",
+    "repository": "https://github.com/moatazsmohamed/tax-calculator",
+    "live": null,
+    "flow": [
+      "Input",
+      "Calculate",
+      "Result",
+      "Test"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DB8C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DB8C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/tax-calculator.md"
+  },
+  {
+    "slug": "giftlink",
+    "label": "GiftLink",
+    "category": "coursework",
+    "en": "Full-stack gift-sharing capstone",
+    "ar": "مشروع تدريبي متكامل لمشاركة الهدايا",
+    "stack": "node.js",
+    "repository": "https://github.com/moatazsmohamed/giftlink",
+    "live": null,
+    "flow": [
+      "Browse",
+      "Filter",
+      "Share",
+      "Review"
+    ],
+    "brand": {
+      "palette": [
+        "#231A25",
+        "#F49086",
+        "#EAE0D1"
+      ],
+      "accent": "#F49086",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/giftlink.md"
+  },
+  {
+    "slug": "e-plantShopping",
+    "label": "Paradise Nursery",
+    "category": "coursework",
+    "en": "React plant-shopping coursework",
+    "ar": "تدريب متجر نباتات باستخدام React",
+    "stack": "react",
+    "repository": "https://github.com/moatazsmohamed/e-plantShopping",
+    "live": "https://moatazsmohamed.github.io/e-plantShopping/",
+    "flow": [
+      "Browse",
+      "Select",
+      "Cart",
+      "Total"
+    ],
+    "brand": {
+      "palette": [
+        "#1F2D24",
+        "#F6F8F4",
+        "#4CAF50",
+        "#45A049"
+      ],
+      "accent": "#4CAF50",
+      "basis": "Observed color values: src/App.css"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/e-plantShopping.md"
+  },
+  {
+    "slug": "restaurant-site",
+    "label": "Restaurant Site",
+    "category": "coursework",
+    "en": "Responsive restaurant interface coursework",
+    "ar": "تدريب على واجهة مطعم متجاوبة",
+    "stack": "javascript",
+    "repository": "https://github.com/moatazsmohamed/restaurant-site",
+    "live": null,
+    "flow": [
+      "Menu",
+      "Navigation",
+      "Content",
+      "Review"
+    ],
+    "brand": {
+      "palette": [
+        "#231A25",
+        "#F4C386",
+        "#EAE0D1"
+      ],
+      "accent": "#F4C386",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/restaurant-site.md"
+  },
+  {
+    "slug": "travelRecommendation",
+    "label": "Travel Recommendation",
+    "category": "coursework",
+    "en": "Static travel discovery exercise",
+    "ar": "تمرين ثابت لاستكشاف وجهات السفر",
+    "stack": "javascript",
+    "repository": "https://github.com/moatazsmohamed/travelRecommendation",
+    "live": null,
+    "flow": [
+      "Search",
+      "Filter",
+      "Result",
+      "Explore"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DB2C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DB2C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/travelRecommendation.md"
+  },
+  {
+    "slug": "github-final-project",
+    "label": "GitHub Final Project",
+    "category": "coursework",
+    "en": "GitHub community and course materials",
+    "ar": "مواد تدريب GitHub والمشاركة المجتمعية",
+    "stack": "coursework",
+    "repository": "https://github.com/moatazsmohamed/github-final-project",
+    "live": null,
+    "flow": [
+      "Read",
+      "Review",
+      "Practice",
+      "Commit"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DBEC7",
+        "#E4DABC"
+      ],
+      "accent": "#8DBEC7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/github-final-project.md"
+  },
+  {
+    "slug": "expressBookReview",
+    "label": "Express Book Review",
+    "category": "coursework",
+    "en": "Book-catalog and review API exercise",
+    "ar": "تدريب API لكتالوج الكتب والمراجعات",
+    "stack": "express",
+    "repository": "https://github.com/moatazsmohamed/expressBookReview",
+    "live": null,
+    "flow": [
+      "Search",
+      "Sign in",
+      "Review",
+      "Update"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DB9C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DB9C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/expressBookReview.md"
+  },
+  {
+    "slug": "guestbook",
+    "label": "Guestbook",
+    "category": "coursework",
+    "en": "Express and Redis guestbook exercise",
+    "ar": "تدريب دفتر الزوار باستخدام Express وRedis",
+    "stack": "express",
+    "repository": "https://github.com/moatazsmohamed/guestbook",
+    "live": null,
+    "flow": [
+      "Write",
+      "Store",
+      "List",
+      "Review"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DB6C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DB6C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/guestbook.md"
+  },
+  {
+    "slug": "mcino-Introduction-to-Git-and-GitHub",
+    "label": "Git & GitHub Introduction",
+    "category": "coursework",
+    "en": "Git and GitHub practice repository",
+    "ar": "مستودع تدريبي على Git وGitHub",
+    "stack": "coursework",
+    "repository": "https://github.com/moatazsmohamed/mcino-Introduction-to-Git-and-GitHub",
+    "live": null,
+    "flow": [
+      "Clone",
+      "Edit",
+      "Commit",
+      "Review"
+    ],
+    "brand": {
+      "palette": [
+        "#202D36",
+        "#8DC2C7",
+        "#E4DABC"
+      ],
+      "accent": "#8DC2C7",
+      "basis": "Proposed identity — no verified palette in inspected files"
+    },
+    "profile": "https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/project-profiles/mcino-Introduction-to-Git-and-GitHub.md"
   }
 ]
