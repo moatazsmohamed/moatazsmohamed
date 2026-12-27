@@ -6,10 +6,10 @@ W = 1000
 PAD = 14
 
 def head(y, title, sub=''):
-    b = path(f'M{PAD} {y-3} {PAD+10} {y-22} M{PAD+11} {y-3} {PAD+21} {y-22}', GOLD, width=3)
-    b += t(PAD+33, y-3, title, 23, IVORY, 800)
+    b = path(f'M{PAD} {y-2} {PAD+11} {y-24} M{PAD+12} {y-2} {PAD+23} {y-24}', GOLD, width=3.4)
+    b += t(PAD+35, y-3, title, 25, IVORY, 800)
     if sub:
-        b += t(PAD+33+len(title)*15.7+18, y-2, sub, 12, DIM)
+        b += t(PAD+35+len(title)*17.0+18, y-2, sub, 13, DIM)
     return b
 
 def rule(y):
@@ -40,8 +40,8 @@ def wrap(text, maxw, size, factor=.53):
     return out
 
 def chip(x, y, label):
-    w = len(label)*6.4+30
-    return rect(x, y, w, 24, '#14191D', '#64604D', 12)+t(x+15, y+16, label, 10.5, IVORY, 600), w
+    w = len(label)*7.0+32
+    return rect(x, y, w, 26, '#14191D', '#64604D', 13)+t(x+16, y+17.5, label, 11.5, IVORY, 600), w
 
 def mini(kind, x, y, s):
     p = {'compass': 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M16 8l-3 6-5 2 3-6z',
@@ -77,7 +77,7 @@ def mock(x, y, w, h, title):
 
 # ---------------- sections ----------------
 def cases(y0):
-    b = head(y0+30, 'Selected case studies', 'A closer look at selected projects - problem, solution and impact.')
+    b = head(y0+26, 'Selected case studies', 'A closer look at selected projects - problem, solution and impact.')
     rows = [('HARIS', 'Arabic-first web security surface scanner.',
              'A security tool that helps Arabic-speaking developers and organizations analyze a website security surface and identify potential risks.',
              ['Web Security', 'TypeScript', 'Arabic-first']),
@@ -88,67 +88,67 @@ def cases(y0):
              'A university-focused platform that streamlines academic workflows, including course resources, announcements and student services.',
              ['Academic Platform', 'Students & Faculty', 'Full-Stack'])]
     for k, (name, sub, desc, chips) in enumerate(rows):
-        y = y0+46+k*168
-        b += rect(8, y, W-16, 156, '#0B0D10', LINE, 10)
-        b += grid(24, y+18, 300, 120)
-        b += mock(24, y+18, 300, 120, name)
-        b += path(f'M385 {y+13}V{y+143}', LINE, width=1)
-        b += t(406, y+34, name, 23, IVORY, 800)
-        nx = 406+len(name)*15.9+10
-        b += path(f'M{nx} {y+18}h11v11 M{nx+11} {y+18}l-11 11', GOLD, width=1.2)
-        b += t(406, y+58, sub, 15, IVORY, 600)
-        for i, line in enumerate(wrap(desc, 560, 12.4)[:2]):
-            b += t(406, y+82+i*17, line, 12.4, DIM)
+        y = y0+42+k*158
+        b += rect(8, y, W-16, 148, '#0B0D10', LINE, 10)
+        b += grid(24, y+16, 300, 116)
+        b += mock(24, y+16, 300, 116, name)
+        b += path(f'M385 {y+12}V{y+136}', LINE, width=1)
+        b += t(406, y+32, name, 25, IVORY, 800)
+        nx = 406+len(name)*17.3+10
+        b += path(f'M{nx} {y+16}h11v11 M{nx+11} {y+16}l-11 11', GOLD, width=1.2)
+        b += t(406, y+56, sub, 16.5, IVORY, 600)
+        for i, line in enumerate(wrap(desc, 560, 13.6)[:2]):
+            b += t(406, y+80+i*18, line, 13.6, DIM)
         x = 406
         for c in chips:
-            cc, w = chip(x, y+114, c); b += cc; x += w+9
-    return b, 46+3*168-12
+            cc, w = chip(x, y+108, c); b += cc; x += w+9
+    return b, 42+3*158-10
 
 def approach(y0):
-    b = head(y0+30, 'Engineering approach', 'A practical, end-to-end approach to building reliable and maintainable products.')
+    b = head(y0+26, 'Engineering approach', 'A practical, end-to-end approach to building reliable and maintainable products.')
     steps = [('Discover', 'Understand the problem,', 'users and real needs.', 'compass'),
              ('Design', 'Shape a clear solution and', 'a pragmatic architecture.', 'layers'),
              ('Build', 'Turn the design into', 'clean, maintainable code.', 'code'),
              ('Test', 'Validate quality, security', 'and user experience.', 'flask'),
              ('Ship', 'Deliver, monitor and', 'iterate with feedback.', 'rocket')]
-    xs = [104, 302, 500, 698, 896]; y = y0+118
+    xs = [104, 302, 500, 698, 896]; y = y0+106
     b += f'<path d="M{xs[0]} {y}H{xs[-1]}" stroke="{GOLD}" stroke-width="1.4" stroke-dasharray="{xs[-1]-xs[0]}" stroke-dashoffset="{xs[-1]-xs[0]}" opacity=".45"><animate attributeName="stroke-dashoffset" values="{xs[-1]-xs[0]};0;0" keyTimes="0;.35;1" dur="14s" repeatCount="indefinite"/></path>'
     for k in range(len(xs)-1):
         ax = (xs[k]+xs[k+1])//2
         b += path(f'M{ax-6} {y-4}L{ax} {y}L{ax-6} {y+4}', GOLD, width=1.3)
     for k, (name, l1, l2, kind) in enumerate(steps):
         x = xs[k]
-        b += f'<circle cx="{x}" cy="{y}" r="30" fill="#0B0D10" stroke="{GOLD}" stroke-width="1.6"/>'
-        b += mini(kind, x-12, y-12, 24)
-        b += rect(x-52, y+42, 104, 24, '#12161A', '#4A4A42', 5)+t(x, y+58, name, 12.5, IVORY, 700, False, 'text-anchor="middle"')
-        b += t(x, y+82, l1, 11, DIM, 400, False, 'text-anchor="middle"')
-        b += t(x, y+95, l2, 11, DIM, 400, False, 'text-anchor="middle"')
-    return b, 118+95+14
+        b += f'<circle cx="{x}" cy="{y}" r="33" fill="#0B0D10" stroke="{GOLD}" stroke-width="1.7"/>'
+        b += mini(kind, x-13.5, y-13.5, 27)
+        b += rect(x-56, y+44, 112, 26, '#12161A', '#4A4A42', 5)+t(x, y+61, name, 13.6, IVORY, 700, False, 'text-anchor="middle"')
+        b += t(x, y+86, l1, 12, DIM, 400, False, 'text-anchor="middle"')
+        b += t(x, y+100, l2, 12, DIM, 400, False, 'text-anchor="middle"')
+    return b, 106+100+12
 
 def opensource(y0):
-    b = head(y0+30, 'Open source', 'Tools and libraries I build and maintain for the developer community.')
-    y = y0+48
-    b += rect(8, y, W-16, 122, '#0B0D10', LINE, 10)
+    b = head(y0+26, 'Open source', 'Tools and libraries I build and maintain for the developer community.')
+    y = y0+44
+    b += rect(8, y, W-16, 116, '#0B0D10', LINE, 10)
     b += icon('cube', 26, y+22, 32)
-    b += t(68, y+40, 'arabic-intl', 17, IVORY, 800)
+    b += t(68, y+40, 'arabic-intl', 19, IVORY, 800)
     b += path(f'M{68+len("arabic-intl")*10.2+6} {y+26}h10v10 M{68+len("arabic-intl")*10.2+16} {y+26}l-10 10', GOLD, width=1.1)
     for i, line in enumerate(wrap('A lightweight TypeScript library for Arabic-friendly internationalization: numbers, currency and text-to-words.', 250, 10.6)):
-        b += t(68, y+62+i*15, line, 10.6, DIM)
-    b += rect(336, y+12, W-352, 84, '#07080A', '#3A3D3F', 8)
+        b += t(68, y+62+i*16, line, 11.5, DIM)
+    b += rect(336, y+12, W-352, 80, '#07080A', '#3A3D3F', 8)
     code = [('import { formatNumber, toWords } from "arabic-intl";', GOLD),
             ('formatNumber(1234567.89, "ar"); // "١,٢٣٤,٥٦٧٫٨٩"', IVORY),
             ('toWords(1234, "ar"); // "ألف ومئتان وأربعة وثلاثون"', IVORY)]
     for k, (line, col) in enumerate(code):
-        b += t(350, y+36+k*21, line, 10, col, 400, True)
+        b += t(350, y+34+k*20, line, 11, col, 400, True)
     b += rect(W-86, y+18, 44, 17, '#3A3320', '#6A5A28', 4)+t(W-64, y+30, 'TS', 8.5, GOLD, 700, False, 'text-anchor="middle"')
     x = 336
     for c in ['Zero dependencies', 'ESM + CJS', 'TypeScript']:
-        cc, w = chip(x, y+96, c); b += cc; x += w+8
-    return b, 48+122+14
+        cc, w = chip(x, y+94, c); b += cc; x += w+8
+    return b, 44+116+12
 
 def learning(y0):
-    b = head(y0+30, 'Learning & certifications', 'Selected learning tracks from leading providers (learning tracks, not credentials).')
-    y = y0+48
+    b = head(y0+26, 'Learning & certifications', 'Selected learning tracks from leading providers (learning tracks, not credentials).')
+    y = y0+44
     cards = [('coursera', 'Web Development, Software Engineering and related tracks.'),
              ('IBM', 'AI, Data and Cloud Foundations learning tracks.'),
              ('ORACLE', 'Database, SQL and Application Development learning tracks.'),
@@ -156,22 +156,22 @@ def learning(y0):
     cw = (W-16-3*12)//4
     for k, (brand, desc) in enumerate(cards):
         x = 8+k*(cw+12)
-        b += rect(x, y, cw, 104, '#0B0D10', LINE, 10)
-        b += t(x+16, y+30, brand, 17, IVORY, 800)
-        b += path(f'M{x+12} {y+92}H{x+cw-12}', GOLD, width=1.2)
-        for i, line in enumerate(wrap(desc, cw-32, 10.4)[:3]):
-            b += t(x+16, y+54+i*15, line, 10.4, DIM)
+        b += rect(x, y, cw, 100, '#0B0D10', LINE, 10)
+        b += t(x+16, y+30, brand, 19, IVORY, 800)
+        b += path(f'M{x+12} {y+88}H{x+cw-12}', GOLD, width=1.2)
+        for i, line in enumerate(wrap(desc, cw-32, 11.4)[:3]):
+            b += t(x+16, y+54+i*16, line, 11.4, DIM)
     label = 'View certificate portfolio'
-    lw = len(label)*6.1
+    lw = len(label)*6.8
     cx = W//2
-    b += mini('link', cx-lw/2-22, y+124, 14)
-    b += t(cx-lw/2, y+136, label, 11, GOLD, 700)
-    b += path(f'M{cx+lw/2+8} {y+132}h12 M{cx+lw/2+20} {y+132}l-5-5 M{cx+lw/2+20} {y+132}l-5 5', GOLD, width=1.1)
-    return b, 48+104+40
+    b += mini('link', cx-lw/2-24, y+116, 15)
+    b += t(cx-lw/2, y+129, label, 12, GOLD, 700)
+    b += path(f'M{cx+lw/2+9} {y+125}h13 M{cx+lw/2+22} {y+125}l-5-5 M{cx+lw/2+22} {y+125}l-5 5', GOLD, width=1.2)
+    return b, 44+100+40
 
 def expertise(y0):
-    b = head(y0+30, 'What I work with', 'The main design domains and areas I focus on across my projects.')
-    y = y0+48
+    b = head(y0+26, 'What I work with', 'The main design domains and areas I focus on across my projects.')
+    y = y0+44
     items = [('RTL / Accessibility', 'Arabic RTL-first interfaces', 'and inclusive, accessible UX.', 'globe'),
              ('APIs / Databases', 'API design and integration,', 'with reliable data modeling.', 'db'),
              ('AI / RAG', 'Practical AI integration,', 'including RAG-based solutions.', 'chip'),
@@ -179,45 +179,45 @@ def expertise(y0):
     cw = (W-16-3*12)//4
     for k, (name, l1, l2, kind) in enumerate(items):
         x = 8+k*(cw+12)
-        b += rect(x, y, cw, 96, '#0B0D10', LINE, 10)
-        b += mini(kind, x+16, y+16, 18)+t(x+44, y+30, name, 12.5, IVORY, 700)
-        b += t(x+16, y+56, l1, 10.4, DIM)+t(x+16, y+72, l2, 10.4, DIM)
-    return b, 48+96+14
+        b += rect(x, y, cw, 92, '#0B0D10', LINE, 10)
+        b += mini(kind, x+16, y+16, 20)+t(x+46, y+31, name, 13.6, IVORY, 700)
+        b += t(x+16, y+56, l1, 11.4, DIM)+t(x+16, y+73, l2, 11.4, DIM)
+    return b, 44+92+12
 
 def footer(y0):
-    y = y0; h = 172
+    y = y0; h = 192
     b = path(f'M{PAD} {y}H{W-PAD}', GOLD, width=.9, extra='opacity=".28"')
     b += path(f'M{PAD-5} {y}H{PAD+5} M{PAD} {y-5}V{y+5} M{W-PAD-5} {y}H{W-PAD+5} M{W-PAD} {y-5}V{y+5}', GOLD, width=1.1, extra='opacity=".55"')
-    b += rect(24, y+46, 78, 78, 'none', GOLD, 7, 'stroke-opacity=".55"')
-    b += t(63, y+97, 'MM', 34, GOLD, 800, False, 'text-anchor="middle"')
-    b += t(128, y+80, 'Built in Alexandria.', 27, IVORY, 800)
-    b += t(130, y+106, 'Engineering practical solutions from the Mediterranean coast.', 12.5, DIM)
+    b += rect(24, y+40, 84, 84, 'none', GOLD, 8, 'stroke-opacity=".55"')
+    b += t(66, y+96, 'MM', 38, GOLD, 800, False, 'text-anchor="middle"')
+    b += t(132, y+78, 'Built in Alexandria.', 30, IVORY, 800)
+    b += t(134, y+106, 'Engineering practical solutions from the Mediterranean coast.', 13.5, DIM)
     links = [('link', 'mo3taz.me'), ('in', 'LinkedIn'), ('gh', 'GitHub'), ('mail', 'Email: moataz@mo3taz.me')]
-    x = 128
+    x = 132
     for k, (kind, label) in enumerate(links):
-        w = len(label)*6.6+34
-        b += mini(kind, x, y+140, 15)+t(x+23, y+152, label, 11, IVORY, 600)
+        w = len(label)*7.0+36
+        b += mini(kind, x, y+162, 16)+t(x+24, y+175, label, 12, IVORY, 600)
         x += w+18
         if k < 3:
-            b += path(f'M{x-14} {y+138}v16', GOLD, width=.8, extra='opacity=".4"')
-    base = y+146
-    b += path(f'M596 {base}H{W-24}', GOLD, width=1.1, extra='opacity=".7"')
-    b += path(f'M646 {base}V{y+116}H660V{y+106}H674V{y+116}H688V{y+106}H702V{y+116}H716V{y+106}H730V{y+116}H744V{y+106}H758V{y+116}H772V{y+106}H786V{base}Z', GOLD, width=1.3)
-    b += path(f'M698 {y+116}V{y+88}H734V{y+116}', GOLD, width=1.3)
-    b += path(f'M704 {y+88}V{y+70} M704 {y+70}H722L714 {y+78}H704', GOLD, width=1.2)
+            b += path(f'M{x-14} {y+160}v17', GOLD, width=.8, extra='opacity=".4"')
+    base = y+140
+    b += path(f'M560 {base}H{W-24}', GOLD, width=1.1, extra='opacity=".7"')
+    b += path(f'M614 {base}V{y+104}H630V{y+92}H646V{y+104}H662V{y+92}H678V{y+104}H694V{y+92}H710V{y+104}H726V{y+92}H742V{y+104}H758V{y+92}H774V{y+104}H790V{base}Z', GOLD, width=1.4)
+    b += path(f'M670 {y+104}V{y+72}H712V{y+104}', GOLD, width=1.4)
+    b += path(f'M676 {y+72}V{y+52} M676 {y+52}H696L687 {y+61}H676', GOLD, width=1.3)
     for k in range(3):
-        b += path(f'M656 {y+124+k*7}H676', GOLD, width=.6, extra='opacity=".5"')
-        b += path(f'M752 {y+124+k*7}H778', GOLD, width=.6, extra='opacity=".5"')
-    b += path(f'M742 {base}V{y+108}H758V{base}', GOLD, width=1.2)
-    b += path(f'M816 {y+142}h52l-9 9h-34z', GOLD, width=1.2)
-    b += path(f'M842 {y+142}V{y+92}', GOLD, width=1.2)
-    b += path(f'M845 {y+96}L866 {y+134}H845Z', GOLD, width=1.1)
-    b += path(f'M839 {y+96}L820 {y+134}H839Z', GOLD, width=1.1)
-    b += path(f'M596 {y+156}c12-5 20 5 32 0s20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0', GOLD, width=1, extra='opacity=".6"')
-    b += path(f'M612 {y+166}c12-5 20 5 32 0s20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0 20 5 32 0', GOLD, width=.8, extra='opacity=".35"')
-    b += path(f'M712 {y+58}c7-9 20-9 24-1 9-5 20 0 20 8h-48c0-3 2-6 4-7z', GOLD, width=1, extra='opacity=".5"')
-    b += path(f'M866 {y+44}c6-8 17-8 21-1 8-4 17 0 17 7h-42c0-3 2-5 4-6z', GOLD, width=1, extra='opacity=".45"')
-    b += path(f'M936 {y+30}a12 12 0 1 0 0 22 10 10 0 1 1 0-22z', GOLD, width=1.1, extra='opacity=".6"')
+        b += path(f'M622 {y+114+k*8}H648', GOLD, width=.6, extra='opacity=".5"')
+        b += path(f'M746 {y+114+k*8}H776', GOLD, width=.6, extra='opacity=".5"')
+    b += path(f'M730 {base}V{y+96}H748V{base}', GOLD, width=1.3)
+    b += path(f'M806 {y+136}h60l-10 10h-40z', GOLD, width=1.3)
+    b += path(f'M836 {y+136}V{y+78}', GOLD, width=1.3)
+    b += path(f'M840 {y+82}L864 {y+126}H840Z', GOLD, width=1.2)
+    b += path(f'M832 {y+82}L811 {y+126}H832Z', GOLD, width=1.2)
+    b += path(f'M560 {y+150}c13-5 22 5 35 0s22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0', GOLD, width=1, extra='opacity=".6"')
+    b += path(f'M578 {y+159}c13-5 22 5 35 0s22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0 22 5 35 0', GOLD, width=.8, extra='opacity=".35"')
+    b += path(f'M700 {y+40}c8-10 23-10 27-1 10-6 23 0 23 9h-54c0-4 2-7 4-8z', GOLD, width=1, extra='opacity=".5"')
+    b += path(f'M876 {y+26}c7-9 19-9 24-1 9-5 19 0 19 8h-47c0-3 2-6 4-7z', GOLD, width=1, extra='opacity=".45"')
+    b += path(f'M944 {y+10}a13 13 0 1 0 0 24 11 11 0 1 1 0-24z', GOLD, width=1.2, extra='opacity=".6"')
     return b, h
 
 def divider(y0):
@@ -235,7 +235,7 @@ def main():
     y = 0
     h, hh = divider(y); parts.append(h); y += hh
     for fn in (cases, approach, opensource, learning, expertise):
-        parts.append(rule(y+10)); y += 26
+        parts.append(rule(y+7)); y += 18
         h, hh = fn(y); parts.append(h); y += hh
     h, hh = footer(y+4); parts.append(h); y += 4+hh
     body = rect(0, 0, W, y, BG, 'none', 0)+''.join(parts)
