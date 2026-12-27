@@ -6,8 +6,6 @@ name: Contribution snake
 # It runs on main only. Nothing here runs while this file sits on a branch.
 
 on:
-  push:
-    branches: [profile/motion]   # temporary: one run from the preview branch
   schedule:
     - cron: "23 4 * * *"      # every day, 04:23 UTC
   workflow_dispatch:
