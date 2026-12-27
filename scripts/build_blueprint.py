@@ -41,19 +41,24 @@ def icon(kind,x,y,s=36):
 
 def hero():
     b=rect(0,0,1000,272,BG,LINE,14)
-    b+='<defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#343A3C" stroke-width=".65"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#F5C842" stop-opacity=".22"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#F5C842" stop-opacity=".05"/><stop offset="1" stop-color="#F5C842" stop-opacity=".30"/></linearGradient></defs>'
+    b+='<defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#343A3C" stroke-width=".65"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#F5C842" stop-opacity=".22"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#F5C842" stop-opacity=".05"/><stop offset="1" stop-color="#F5C842" stop-opacity=".30"/></linearGradient><linearGradient id="beamL" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="-210" y2="0"><stop stop-color="#FFD400" stop-opacity=".30"/><stop offset=".55" stop-color="#FFD400" stop-opacity=".08"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></linearGradient><linearGradient id="beamR" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="210" y2="0"><stop stop-color="#FFD400" stop-opacity=".30"/><stop offset=".55" stop-color="#FFD400" stop-opacity=".08"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></linearGradient><radialGradient id="lampglow"><stop stop-color="#FFD400" stop-opacity=".55"/><stop offset="1" stop-color="#FFD400" stop-opacity="0"/></radialGradient><linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F5F0DE"/><stop offset=".45" stop-color="#FFF6C8"/><stop offset=".5" stop-color="#FFD400"/><stop offset=".56" stop-color="#FFF6C8"/><stop offset="1" stop-color="#F5F0DE"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient><linearGradient id="shimmer2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD400"/><stop offset=".5" stop-color="#FFF3B0"/><stop offset="1" stop-color="#FFD400"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;-1 0;1 0;1 0" keyTimes="0;.55;.9;1" dur="10s" repeatCount="indefinite"/></linearGradient></defs>'
     b+=rect(12,12,976,248,'url(#grid)', '#252B30',10)
-    b+=path('M14 43V14H43 M957 14H986V43 M14 229V258H43 M957 258H986V229',GOLD,width=1.6)
+    for k,seg in enumerate(['M14 43V14H43','M957 14H986V43','M957 258H986V229','M14 229V258H43']):
+        b+=f'<g opacity=".5">{path(seg,GOLD,width=1.6)}<animate attributeName="opacity" values=".45;1;.45" keyTimes="0;.5;1" dur="8s" begin="-{k*2}s" repeatCount="indefinite"/></g>'
     b+=path('M32 59L53 34 62 50 79 34 90 34 70 65 60 65 54 53 42 65 31 65Z',GOLD,GOLD,1)
     b+=path('M69 59L89 34 99 50 116 34 127 34 107 65 97 65 91 53 79 65 68 65Z',GOLD,GOLD,1)
-    b+=t(34,104,'Moataz',45,IVORY,800)+t(34,153,'Mohamed',45,GOLD,800)
+    b+=t(34,104,'Moataz',45,'url(#shimmer)',800)+t(34,153,'Mohamed',45,'url(#shimmer2)',800)
     b+=t(37,180,'Full-stack & AI developer',17,IVORY,600)+t(37,202,'Building Arabic-first products',15,DIM)+t(37,226,'Next.js  /  TypeScript  /  Supabase',13,GOLD,400,True)
     b+=rect(35,239,260,1,GOLD,extra='opacity=".45"')+t(37,252,'ALEXANDRIA, EGYPT',10,DIM,400,True)
     # Architectural elevation: original lighthouse drawing and construction lines.
+    for k,(dx,dy) in enumerate([(120,58),(160,120),(205,72),(250,150),(300,95),(345,60),(392,130),(120,170),(180,205),(240,120),(300,190),(355,215),(415,80),(430,150)]):
+        b+=f'<circle cx="{dx}" cy="{dy}" r="1.6" fill="{GOLD}" opacity=".08"><animate attributeName="opacity" values=".05;.30;.05" keyTimes="0;.5;1" dur="9s" begin="-{k*0.65}s" repeatCount="indefinite"/></circle>'
     b+=circle(676,99,117,'url(#halo)')+circle(676,143,105,'none','#88723C',extra='stroke-dasharray="3 5"')+circle(676,143,112,'none','#52534A')
     b+=path('M365 221H820 M676 18V253 M420 173H835 M448 97H815', '#65665B',width=.8,extra='stroke-dasharray="4 5"')
+    b+='<g><animateTransform attributeName="transform" type="translate" values="0 0;-7 0;0 0" keyTimes="0;.5;1" dur="15s" repeatCount="indefinite"/>'
     b+=path('M434 232 452 221 475 224 499 211 527 213 540 226 560 218 584 226 609 210 630 217 652 208 682 218 706 212 727 228 750 215 772 223 800 216 829 235 846 239H417Z','#C2C0AF','#15191B',1)
-    b+=path('M449 235 468 226 485 234 504 217 518 231 544 226 564 235 587 226 607 233 624 218 649 232 668 222 687 235 706 220 728 237 750 224 774 234 799 223 827 236',DIM,width=.9)
+    b+='</g>'
+    b+='<g opacity=".9"><animateTransform attributeName="transform" type="translate" values="0 0;6 0;0 0" keyTimes="0;.5;1" dur="19s" repeatCount="indefinite"/>'+path('M449 235 468 226 485 234 504 217 518 231 544 226 564 235 587 226 607 233 624 218 649 232 668 222 687 235 706 220 728 237 750 224 774 234 799 223 827 236',DIM,width=.9)+'</g>'
     # Fort and stepped shaft
     b+=path('M492 213V180H508V169H520V180H534V169H546V180H559V169H573V180H588V213Z','#D4D0B9','#202425',1.4)
     b+=path('M738 213V178H750V169H762V178H775V169H787V178H800V213Z','#D4D0B9','#202425',1.4)
@@ -64,11 +69,12 @@ def hero():
     b+=path('M631 161L641 104H711L721 161Z',IVORY,'#26292A',1.8)
     b+=path('M645 104L652 59H700L707 104Z',IVORY,'#26292A',1.8)
     b+=rect(648,54,56,6,'#B2AC90',IVORY,1)
+    b+='<circle cx="676" cy="43" r="34" fill="url(#lampglow)" opacity=".35"><animate attributeName="opacity" values=".22;.55;.22" keyTimes="0;.5;1" dur="6s" repeatCount="indefinite"/></circle>'
     b+=rect(657,32,38,22,'#E4D9A9',IVORY,1)
     b+=path('M654 32 676 16 698 32Z',GOLD,'#292829',1.2)
     b+=rect(672,9,8,8,GOLD,'none',2)
     for x in [661,670,680,690]: b+=rect(x,35,3,15,'#544C32')
-    b+=path('M652 43 571 30 652 54Z','none','url(#beam)')+path('M701 43 783 29 701 54Z','none','url(#beam)')
+    b+='<g transform="translate(676 43)"><g opacity=".9"><animateTransform attributeName="transform" type="scale" values="1 1;.18 1;1 1" keyTimes="0;.5;1" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values=".95;.25;.95" keyTimes="0;.5;1" dur="12s" repeatCount="indefinite"/><path d="M0 0 L-210 -25 L-210 25 Z" fill="url(#beamL)"/></g><g opacity=".9"><animateTransform attributeName="transform" type="scale" values="1 1;.18 1;1 1" keyTimes="0;.5;1" dur="12s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".95;.25;.95" keyTimes="0;.5;1" dur="12s" begin="-6s" repeatCount="indefinite"/><path d="M0 0 L210 -25 L210 25 Z" fill="url(#beamR)"/></g></g>'
     b+=path('M649 62H702 M647 76H704 M644 90H708 M640 115H714 M637 132H716 M634 148H719','#85816A',width=.85)
     for y in [70,84,119,139]:
         for x in [663,684]: b+=rect(x,y,7,9,'#3F4140',DIM,1)
@@ -78,6 +84,9 @@ def hero():
     # Insets and annotations
     b+=t(833,37,'PHAROS',12,GOLD,700,True)+t(833,53,'Alexandria',11,IVORY,400,True)
     b+=rect(846,65,116,82,'#10151A','#72653E',4)+circle(904,106,30,'none',DIM)+circle(904,106,21,'none','#69685C')+circle(904,106,11,'none',GOLD)+path('M856 106H952 M904 72V140',DIM,width=.8)
+    for k,r in enumerate([30,21,11]):
+        b+=f'<circle cx="904" cy="106" r="{r}" fill="none" stroke="{GOLD}" stroke-width="1.1" opacity="0"><animate attributeName="opacity" values="0;.5;0" keyTimes="0;.35;1" dur="8s" begin="-{k*2.6}s" repeatCount="indefinite"/></circle>'
+    b+='<g><path d="M904 106H931" stroke="'+GOLD+'" stroke-width="1.4" opacity=".8"/><circle cx="904" cy="106" r="3" fill="'+GOLD+'"/><animateTransform attributeName="transform" type="rotate" from="0 904 106" to="360 904 106" dur="8s" repeatCount="indefinite"/></g>'
     b+=rect(846,155,116,82,'#10151A','#72653E',4)+path('M859 226H949 M867 226V212H888V194H897L901 174H907L911 194H920V212H941V226Z M898 174H910L904 164Z M861 216H948 M904 160V232',IVORY,width=.7)+t(854,249,'ELEVATION / STUDY',9,DIM,400,True)
     svg('hero.svg',1000,272,b,'Moataz Mohamed — original Alexandria lighthouse blueprint')
 
@@ -115,6 +124,89 @@ def cards():
         b+=path('M301 13H314V26 M314 13 301 26',DIM,width=1.1)
         svg('card-'+slug+'.svg',326,98,b,name+' — '+desc)
 
+
+LINKS=[
+ ('portfolio','Portfolio','https://mo3taz.me','screen'),
+ ('linkedin','LinkedIn','https://www.linkedin.com/in/moataz-mohamed-342b32399','in'),
+ ('email','Email','mailto:mtzm2225@gmail.com','mail'),
+ ('certificates','Certificates','https://moatazsmohamed.github.io/certificates/','seal'),
+]
+def link_icon(kind,x,y,s=18):
+    g=f'<g transform="translate({x} {y}) scale({s/24})" stroke="{GOLD}" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+    if kind=='screen':
+        g+='<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/>'
+    elif kind=='in':
+        g+='<rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7M7 7v.6M12 17v-4a2.5 2.5 0 0 1 5 0v4"/>'
+    elif kind=='mail':
+        g+='<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
+    else:
+        g+='<circle cx="12" cy="10" r="6"/><path d="M9 15l-2 7 5-3 5 3-2-7"/>'
+    return g+'</g>'
+
+def links():
+    for slug,label,url,kind in LINKS:
+        w,h=208,44
+        b=f'<defs><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{GOLD}" stop-opacity=".14"/><stop offset=".5" stop-color="{GOLD}" stop-opacity="0"/></linearGradient></defs>'
+        b+=rect(.5,.5,w-1,h-1,BG,GOLD,10,extra='stroke-opacity=".45"')
+        b+=f'<rect class="anim" x=".5" y=".5" width="{w-1}" height="{h-1}" rx="10" fill="url(#sh)"><animate attributeName="opacity" values=".3;1;.3" dur="6s" repeatCount="indefinite" begin="-{LINKS.index((slug,label,url,kind))*1.1}s"/></rect>'
+        b+=link_icon(kind,16,13)
+        b+=t(46,27,label,13.5,IVORY,600)
+        b+=path('M188 17h7v7 M195 17l-7 7',DIM,width=1)
+        svg('link-'+slug+'.svg',w,h,b,label+' link')
+
+
+def pulse_keys(g):
+    a=max(0.0,g-0.004); b=max(a+0.001,g)
+    c=min(1.0,b+0.30); e=min(1.0,c+0.20)
+    kt=[0.0,a,b,c,e,1.0]; out=[]
+    for k in kt:
+        if not out or k>out[-1]: out.append(k)
+    if out[-1]<1.0: out.append(1.0)
+    vals=['0','0','.42','.42','0','0']
+    return ';'.join(f'{k:.4f}' for k in out),';'.join(vals[:len(out)])
+
+def snake_layer(d,x0=455,y0=53,cw=20,ch=13,cs=11,dur=24):
+    """Gold snake crawling the real contribution cells. SMIL only, closed circuit."""
+    data={date.fromisoformat(q['date']):q['count'] for q in d['days']}
+    end=date.fromisoformat(d['as_of']); sunday=end-timedelta(days=(end.weekday()+1)%7)
+    start=sunday-timedelta(weeks=25)
+    cells=[]
+    for i in range(26):
+        col=[]
+        for j in range(7):
+            n=data.get(start+timedelta(weeks=i,days=j))
+            if n: col.append((i,j))
+        if i%2: col.reverse()
+        cells+=col
+    if len(cells)<4: return ''
+    cx=lambda i: x0+i*cw+cs/2
+    cy=lambda j: y0+j*ch+cs/2
+    pts=[(cx(i),cy(j)) for i,j in cells]
+    # return leg along the bottom row closes the circuit
+    pts.append((pts[-1][0],cy(6))); pts.append((pts[0][0],cy(6)))
+    dist=[0.0]
+    for k in range(1,len(pts)):
+        dist.append(dist[-1]+math.dist(pts[k-1],pts[k]))
+    total=dist[-1]+math.dist(pts[-1],pts[0])
+    dpath='M'+' L'.join(f'{round(a,1)} {round(b,1)}' for a,b in pts)+' Z'
+    body=9*13                      # 9 body segments, 13px pitch
+    if total<=body+40: return ''
+    dash=' '.join(['7 6']*9)+f' 0 {round(total-body,1)}'
+    anim=f'<animate attributeName="stroke-dashoffset" values="0;-{round(total,1)}" dur="{dur}s" repeatCount="indefinite"/>'
+    b=''
+    # trail: cells the snake has passed glow for a while
+    for k,(i,j) in enumerate(cells):
+        g=(dist[k]-body)%total/total
+        kt,vals=pulse_keys(g)
+        b+=f'<rect x="{x0+i*cw}" y="{y0+j*ch}" width="{cs}" height="{cs}" rx="2" fill="#FFE97A" opacity="0"><animate attributeName="opacity" values="{vals}" keyTimes="{kt}" dur="{dur}s" repeatCount="indefinite"/></rect>'
+    b+=f'<g opacity=".9">'
+    b+=f'<path d="{dpath}" fill="none" stroke="#08090B" stroke-opacity=".55" stroke-width="11" stroke-dasharray="{dash}" stroke-linecap="round" stroke-linejoin="round">{anim}</path>'
+    b+=f'<path d="{dpath}" fill="none" stroke="{GOLD}" stroke-opacity=".22" stroke-width="12" stroke-dasharray="{dash}" stroke-linecap="round" stroke-linejoin="round">{anim}</path>'
+    b+=f'<path d="{dpath}" fill="none" stroke="#FFFDF5" stroke-width="7" stroke-dasharray="{dash}" stroke-linecap="round" stroke-linejoin="round">{anim}</path>'
+    b+='</g>'
+    head=f'<g><circle cx="0" cy="0" r="11" fill="{GOLD}" opacity=".18"/><rect x="-6" y="-5" width="12" height="10" rx="3.5" fill="#FFFDF5" stroke="{GOLD}" stroke-width="1.2"/><circle cx="2.4" cy="-2" r="1.5" fill="{BG}"/><circle cx="2.4" cy="2" r="1.5" fill="{BG}"/><animateMotion dur="{dur}s" begin="-{round(body/total*dur,2)}s" repeatCount="indefinite" rotate="auto" path="{dpath}"/></g>'
+    return b+head
+
 def activity(d):
     b=panel(0,0,396,175)+panel(406,0,594,175)
     b+=icon('layers',15,13,22)+t(43,28,'Tech stack',16,IVORY,700)
@@ -144,9 +236,10 @@ def activity(d):
     b+=t(425,162,'Less',10,DIM)
     for i,col in enumerate(palette): b+=rect(455+i*15,151,11,11,col,'none',2)
     b+=t(535,162,'More',10,DIM)+t(981,162,'Updated '+d['as_of'],10,DIM,400,True,'text-anchor="end"')
+    b+=snake_layer(d)
     svg('activity.svg',1000,175,b,'Tech stack and real GitHub contribution activity')
 
 def main():
     d=json.loads((OUT/'data.json').read_text())
-    hero();status(d);cards();activity(d)
+    hero();status(d);cards();activity(d);links()
 if __name__=='__main__': main()
