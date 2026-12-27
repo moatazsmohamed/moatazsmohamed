@@ -1,64 +1,46 @@
 <div align="center">
+  <img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — Full-stack and AI developer building Arabic-first products in Alexandria, Egypt. Next.js, TypeScript, Supabase." />
 
-<img src="assets/moataz.svg" alt="Moataz Mohamed, full-stack developer building Arabic-first web and mobile products" width="880" />
+  [Portfolio](https://mo3taz.me) · [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399) · [Email](mailto:mtzm2225@gmail.com) · [Certificates](https://moatazsmohamed.github.io/certificates/)
 
-[Portfolio](https://mo3taz.me) · [Email](mailto:mtzm2225@gmail.com) · [LinkedIn](https://www.linkedin.com/in/moataz-mohamed-342b32399) · [Certificates](https://moatazsmohamed.github.io/certificates/)
-
+  <img src="assets/blueprint/status.svg" width="100%" alt="Developer terminal and GitHub account statistics, refreshed daily." />
 </div>
-
-I'm Moataz Mohamed, a full-stack developer in Alexandria, Egypt. I build software for Arabic speakers, from a programming contest platform to a 3D game where kids practice staying safe online.
-
-<div dir="rtl" align="right">
-
-أنا معتز محمد، مطوّر فول ستاك من الإسكندرية. ببني أدوات ومنصات بالعربي، من مكتبة بتسهّل على المطوّرين كتابة الأرقام بالحروف لحد لعبة بتعلّم الأطفال الأمان الرقمي بالعامية المصرية.
-
-</div>
-
-## In one file
-
-<img src="assets/terminal.svg" alt="A terminal printing moataz.yaml: name, role, focus, stack, shipped projects, email, portfolio, GitHub" width="880" />
-
-## Live telemetry
-
-<img src="assets/telemetry.svg" alt="Contributions, current streak and longest streak, drawn from the GitHub API every morning" width="880" />
 
 ## Featured projects
 
 <div align="center">
-
-<img src="assets/cards.svg" width="880" alt="Four projects: ICPC Hub (1,048 problems, 7,393 test cases, 3 hint levels), SANAD (62 tables, 203 tests, 107 universities), Haris (88 tests, 5 scan types, a 0-100 score) and arabic-intl (80 tests, 0 dependencies, ESM and CJS)" />
-
+  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-madar.svg"><img width="32%" src="assets/blueprint/card-madar.svg" alt="Madar — team operations project showcase" /></a>
+  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-saffron.svg"><img width="32%" src="assets/blueprint/card-saffron.svg" alt="Saffron House — restaurant platform project showcase" /></a>
+  <a href="https://github.com/moatazsmohamed/sanad-showcase"><img width="32%" src="assets/blueprint/card-sanad.svg" alt="SANAD — Arabic academic platform showcase" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/projects/card-social.svg"><img width="32%" src="assets/blueprint/card-social.svg" alt="Social Intelligence — analytics dashboard showcase" /></a>
+  <a href="https://github.com/moatazsmohamed/nexo-game"><img width="32%" src="assets/blueprint/card-nexo.svg" alt="NEXO — 3D digital safety game" /></a>
+  <a href="https://github.com/moatazsmohamed/arabic-intl"><img width="32%" src="assets/blueprint/card-arabic-intl.svg" alt="arabic-intl — Arabic formatting library" /></a>
 </div>
 
-## Every project
+<div align="center">
+  <img src="assets/blueprint/activity.svg" width="100%" alt="Technical stack and contribution calendar drawn from GitHub data, last 26 weeks." />
+</div>
 
-| Project | What it is | Link | Status |
-| --- | --- | --- | --- |
-| **ICPC Hub** | Arabic-first ICPC training and contest platform: 1,048 problems, 7,393 test cases, isolated Docker judge, coach dashboard | [icpc-hub.vercel.app](https://icpc-hub.vercel.app) | Live |
-| **SANAD** | Academic platform for Egyptian universities: 62 tables, 16 permissions across 7 roles, 203 tests, 107 universities | [sanad-academic.vercel.app](https://sanad-academic.vercel.app) | Live · private |
-| **Haris** | Arabic web-security scanner that turns a surface scan into a 0-100 report with fix steps, after domain-ownership proof | [haris-bay.vercel.app](https://haris-bay.vercel.app) | Live |
-| **arabic-intl** | Arabic formatting library on npm: numbers, dates, numbers in words, Hijri, plurals, bidi. Zero dependencies | [npmjs.com/package/arabic-intl](https://www.npmjs.com/package/arabic-intl) | v0.4.0 |
-| **NEXO** | 3D browser game that teaches children digital safety, Arabic-first, Three.js and TypeScript | [nexo.moataz.is-a.dev](https://nexo.moataz.is-a.dev) | Live |
-| **LinkScope** | Link intelligence platform: link management, metadata, health checks and analytics | [linkscope-beryl.vercel.app](https://linkscope-beryl.vercel.app) | Live |
-| **mo3taz.me** | The portfolio this profile borrows its look from: light and dark, 27 projects, 7 case studies | [mo3taz.me](https://mo3taz.me) | Live |
-| **Certificates** | Every certificate I hold, one page, searchable | [moatazsmohamed.github.io/certificates](https://moatazsmohamed.github.io/certificates/) | Live |
+<sub>Account data is a daily GitHub API snapshot, not a live presence or typing indicator. Contribution colors represent actual contribution counts.</sub>
 
-## Stack
+## More projects
 
-<img src="assets/stack.svg" alt="Stack, daily: TypeScript, Next.js, React, Supabase, PostgreSQL, Tailwind. Also: Node.js, tRPC, Hono, Drizzle, Docker, Vitest, Expo, Git. Learning: Python, AWS, Three.js" width="880" />
+<div align="center">
+  <a href="https://github.com/moatazsmohamed/icpc-hub"><img width="32%" src="assets/blueprint/card-icpc.svg" alt="ICPC Hub — programming contest training" /></a>
+  <a href="https://github.com/moatazsmohamed/haris"><img width="32%" src="assets/blueprint/card-haris.svg" alt="Haris — Arabic website security scanner" /></a>
+  <a href="https://github.com/moatazsmohamed/linkscope"><img width="32%" src="assets/blueprint/card-linkscope.svg" alt="LinkScope — link intelligence" /></a>
+</div>
 
-## Contribution activity
+## About me
 
-<img src="assets/snake.svg" alt="An animated golden snake moving across my GitHub contribution calendar" width="880" />
-
-<sub>Every panel here is drawn by a workflow in this repository, every morning, from my own GitHub data. No third-party widget that can rate-limit or go dark.</sub>
-
-## About
-
-Full-stack developer in Alexandria, Egypt, building Arabic-first web and mobile products: the schema and the permissions, the RTL interface, the deploy. I use AI where it earns its place: a RAG assistant that answers from course PDFs with page citations, and the problem-bank pipeline behind ICPC Hub.
+I build Arabic-first web and mobile products, from database design and permissions to responsive RTL interfaces and deployment.
 
 <div dir="rtl" align="right">
 
-مطوّر فول ستاك من الإسكندرية، بيبني منتجات ويب وموبايل عربية أولًا: من تصميم قاعدة البيانات والصلاحيات، للواجهة من اليمين للشمال، للنشر. بستخدم الذكاء الاصطناعي في المكان اللي بيضيف فيه فعلًا، زي مساعد RAG اللي بيجاوب من ملفات المقررات مع استشهاد برقم الصفحة.
+معتز محمد، مطوّر برمجيات من الإسكندرية. أبني منتجات ويب وموبايل عربية أولًا، وأهتم بتجربة المستخدم والأداء وتصميم الأنظمة.
 
 </div>
+
+<div align="center"><sub>Built in Alexandria · Original SVG artwork · Updated with GitHub Actions</sub></div>
