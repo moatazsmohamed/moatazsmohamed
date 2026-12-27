@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Render the GitHub profile blueprint using only Python's standard library."""
+from pathlib import Path
+from html import escape
+from datetime import date,timedelta
+import json, math
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'assets'/'blueprint'
+OUT.mkdir(parents=True,exist_ok=True)
+GOLD='#FFD400'; IVORY='#F5F0DE'; DIM='#B5B2A6'; BG='#0A0A0C'; PANEL='#0F1114'; LINE='#3B3E40'
+MONO="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
+SANS="DejaVu Sans, Arial, Helvetica, sans-serif"
+def t(x,y,txt,size=16,fill=IVORY,weight=400,mono=False,extra=''):
+    return f'<text x="{x}" y="{y}" font-family="{MONO if mono else SANS}" font-size="{size}" font-weight="{weight}" fill="{fill}" {extra}>{escape(str(txt))}</text>'
+def rect(x,y,w,h,fill='none',stroke='none',rx=0,extra=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" {extra}/>'
+def path(d,stroke=GOLD,fill='none',width=1.4,extra=''):
+    return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{width}" stroke-linejoin="round" stroke-linecap="round" {extra}/>'
+def circle(x,y,r,fill='none',stroke='none',extra=''):
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}" stroke="{stroke}" {extra}/>'
+def panel(x,y,w,h):
+    return rect(x+.5,y+.5,w-1,h-1,PANEL,LINE,12)
+def svg(name,w,h,body,title):
+    (OUT/name).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title,quote=True)}"><title>{escape(title)}</title>{body}</svg>\n')
+def icon(kind,x,y,s=36):
+    p={
+     'layers':'M4 10 20 2 36 10 20 18Z M4 18 20 26 36 18 M4 26 20 34 36 26',
+     'leaf':'M20 34V18 M20 25C3 25 1 9 5 5 16 5 20 14 20 25 M20 25C37 25 39 9 35 5 24 5 20 14 20 25 M20 18C11 8 20 1 20 1 29 8 20 18 20 18',
+     'network':'M8 30 19 8 33 28 M8 30 33 28 M19 8 19 24',
+     'x':'M3 4H12L36 34H27Z M36 4H27L3 34H12Z',
+     'code':'M13 9 3 19 13 29 M27 9 37 19 27 29 M23 5 17 33',
+     'shield':'M20 2 35 8V20C35 29 20 37 20 37S5 29 5 20V8Z M12 19 18 25 29 13',
+     'bolt':'M22 2 7 22H18L16 37 34 15H23Z',
+     'cube':'M20 2 36 11V28L20 37 4 28V11Z M4 11 20 20 36 11 M20 20V37'
+    }[kind]
+    result=path(p,GOLD,width=2.1)
+    if kind=='network':
+        result+=''.join(circle(a,b,4,PANEL,GOLD) for a,b in [(8,30),(19,8),(33,28),(19,24)])
+    return f'<g transform="translate({x} {y}) scale({s/40})">{result}</g>'
+
+def hero():
+    b=rect(0,0,1000,272,BG,LINE,14)
+    b+='<defs><pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M19 0H0V19" fill="none" stroke="#343A3C" stroke-width=".65"/></pattern><radialGradient id="halo"><stop offset="0" stop-color="#F5C842" stop-opacity=".22"/><stop offset="1" stop-color="#F5C842" stop-opacity="0"/></radialGradient><linearGradient id="beam"><stop stop-color="#F5C842" stop-opacity=".05"/><stop offset="1" stop-color="#F5C842" stop-opacity=".30"/></linearGradient></defs>'
+    b+=rect(12,12,976,248,'url(#grid)', '#252B30',10)
+    b+=path('M14 43V14H43 M957 14H986V43 M14 229V258H43 M957 258H986V229',GOLD,width=1.6)
+    b+=path('M32 59L53 34 62 50 79 34 90 34 70 65 60 65 54 53 42 65 31 65Z',GOLD,GOLD,1)
+    b+=path('M69 59L89 34 99 50 116 34 127 34 107 65 97 65 91 53 79 65 68 65Z',GOLD,GOLD,1)
+    b+=t(34,104,'Moataz',45,IVORY,800)+t(34,153,'Mohamed',45,GOLD,800)
+    b+=t(37,180,'Full-stack & AI developer',17,IVORY,600)+t(37,202,'Building Arabic-first products',15,DIM)+t(37,226,'Next.js  /  TypeScript  /  Supabase',13,GOLD,400,True)
+    b+=rect(35,239,260,1,GOLD,extra='opacity=".45"')+t(37,252,'ALEXANDRIA, EGYPT',10,DIM,400,True)
+    # Architectural elevation: original lighthouse drawing and construction lines.
+    b+=circle(676,99,117,'url(#halo)')+circle(676,143,105,'none','#88723C',extra='stroke-dasharray="3 5"')+circle(676,143,112,'none','#52534A')
+    b+=path('M365 221H820 M676 18V253 M420 173H835 M448 97H815', '#65665B',width=.8,extra='stroke-dasharray="4 5"')
+    b+=path('M434 232 452 221 475 224 499 211 527 213 540 226 560 218 584 226 609 210 630 217 652 208 682 218 706 212 727 228 750 215 772 223 800 216 829 235 846 239H417Z','#C2C0AF','#15191B',1)
+    b+=path('M449 235 468 226 485 234 504 217 518 231 544 226 564 235 587 226 607 233 624 218 649 232 668 222 687 235 706 220 728 237 750 224 774 234 799 223 827 236',DIM,width=.9)
+    # Fort and stepped shaft
+    b+=path('M492 213V180H508V169H520V180H534V169H546V180H559V169H573V180H588V213Z','#D4D0B9','#202425',1.4)
+    b+=path('M738 213V178H750V169H762V178H775V169H787V178H800V213Z','#D4D0B9','#202425',1.4)
+    b+=path('M573 214V160H594V151H607V160H620V151H633V160H733V151H746V160H758V214Z',IVORY,'#25282A',1.5)
+    for x in range(503,795,15):
+        b+=path(f'M{x} 185v25','#847F6B',width=.6)
+    for yy in [192,201,210]: b+=path(f'M493 {yy}H800','#817C69',width=.55)
+    b+=path('M631 161L641 104H711L721 161Z',IVORY,'#26292A',1.8)
+    b+=path('M645 104L652 59H700L707 104Z',IVORY,'#26292A',1.8)
+    b+=rect(648,54,56,6,'#B2AC90',IVORY,1)
+    b+=rect(657,32,38,22,'#E4D9A9',IVORY,1)
+    b+=path('M654 32 676 16 698 32Z',GOLD,'#292829',1.2)
+    b+=rect(672,9,8,8,GOLD,'none',2)
+    for x in [661,670,680,690]: b+=rect(x,35,3,15,'#544C32')
+    b+=path('M652 43 571 30 652 54Z','none','url(#beam)')+path('M701 43 783 29 701 54Z','none','url(#beam)')
+    b+=path('M649 62H702 M647 76H704 M644 90H708 M640 115H714 M637 132H716 M634 148H719','#85816A',width=.85)
+    for y in [70,84,119,139]:
+        for x in [663,684]: b+=rect(x,y,7,9,'#3F4140',DIM,1)
+    b+=path('M661 161V210H691V161Q676 143 661 161Z','#8C856A','#363936',1.3)
+    for x in [601,618,727,744]: b+=rect(x,181,6,13,'#525651',DIM,1)
+    b+=path('M631 160H721 M644 104H707 M657 54H695',GOLD,width=1.1)
+    # Insets and annotations
+    b+=t(833,37,'PHAROS',12,GOLD,700,True)+t(833,53,'Alexandria',11,IVORY,400,True)
+    b+=rect(846,65,116,82,'#10151A','#72653E',4)+circle(904,106,30,'none',DIM)+circle(904,106,21,'none','#69685C')+circle(904,106,11,'none',GOLD)+path('M856 106H952 M904 72V140',DIM,width=.8)
+    b+=rect(846,155,116,82,'#10151A','#72653E',4)+path('M859 226H949 M867 226V212H888V194H897L901 174H907L911 194H920V212H941V226Z M898 174H910L904 164Z M861 216H948 M904 160V232',IVORY,width=.7)+t(854,249,'ELEVATION / STUDY',9,DIM,400,True)
+    svg('hero.svg',1000,272,b,'Moataz Mohamed — original Alexandria lighthouse blueprint')
+
+def status(d):
+    b=panel(0,0,580,166)+panel(590,0,410,166)
+    for a,c in enumerate(['#E66A5E',GOLD,'#62BC7A']): b+=circle(18+a*15,17,4,c)
+    b+=t(77,21,'moataz@dev:~',13,DIM,400,True)+path('M1 32H579',LINE,width=1)
+    for i,(cmd,val) in enumerate([('whoami','Moataz Mohamed'),('focus','Arabic-first web & mobile products'),('stack','Next.js · TypeScript · React · Supabase')]):
+        y=49+33*i
+        b+=t(16,y,'> '+cmd,12,GOLD,700,True)+t(27,y+15,val,13,IVORY,400,True)
+    b+=t(26,143,'> building...',12,GOLD,400,True)+rect(129,132,7,12,GOLD,extra='opacity=".9"')
+    b+=icon('bolt',605,9,20)+t(631,23,'GitHub telemetry',15,IVORY,700)+path('M591 32H999',LINE,width=1)
+    metrics=[('Public repositories',d['public_repos']),('Followers',d['followers']),('Yearly contributions',f"{d['total']:,}")]
+    for i,(label,v) in enumerate(metrics):
+        y=54+i*28
+        b+=circle(608,y-4,3,GOLD)+t(619,y,label,13,DIM)+t(982,y,str(v),16,GOLD,700,True,'text-anchor="end"')
+    b+=t(605,142,'GitHub API snapshot  ·  '+d['as_of'],10,DIM,400,True)
+    svg('status.svg',1000,166,b,'Developer terminal and GitHub telemetry')
+
+PROJECTS=[
+ ('madar','Madar','Team operations platform','Expo · Supabase · PostgreSQL','layers'),
+ ('saffron','Saffron House','Restaurant, store & staff platform','React · Hono · tRPC','leaf'),
+ ('sanad','SANAD','Arabic academic platform','React · tRPC · PostgreSQL','layers'),
+ ('social','Social Intelligence','Social media analytics dashboard','React · Supabase · Recharts','network'),
+ ('nexo','NEXO','3D game teaching digital safety','Three.js · TypeScript','x'),
+ ('arabic-intl','arabic-intl','Arabic formatting utilities','TypeScript · npm · zero deps','code'),
+ ('icpc','ICPC Hub','Arabic-first contest training','React · Express · Supabase','cube'),
+ ('haris','Haris','Arabic web-security surface scanner','Next.js · TypeScript','shield'),
+ ('linkscope','LinkScope','Link management & analytics','TypeScript','network'),
+]
+def cards():
+    for slug,name,desc,stack,k in PROJECTS:
+        b=panel(0,0,326,98)+icon(k,13,16,38)
+        b+=t(61,27,name,17,IVORY,700)+t(61,48,desc,12,DIM)+t(61,72,stack,10.4,GOLD,400,True)
+        b+=path('M301 13H314V26 M314 13 301 26',DIM,width=1.1)
+        svg('card-'+slug+'.svg',326,98,b,name+' — '+desc)
+
+def activity(d):
+    b=panel(0,0,396,175)+panel(406,0,594,175)
+    b+=icon('layers',15,13,22)+t(43,28,'Tech stack',16,IVORY,700)
+    chips=['Next.js','React','TypeScript','Node.js','Tailwind CSS','Supabase','PostgreSQL','Linux','Git / GitHub','Vercel']
+    x,y=15,43
+    for c in chips:
+        w=len(c)*7.5+28
+        if x+w>382: x=15;y+=35
+        b+=rect(x,y,w,27,'#171B20','#50504B',6)+circle(x+10,y+13,2.8,GOLD)+t(x+18,y+18,c,11.5,IVORY,600)
+        x+=w+7
+    b+=icon('network',420,12,22)+t(447,28,'Contribution activity',16,IVORY,700)
+    b+=t(981,28,'LAST 26 WEEKS',10,DIM,400,True,'text-anchor="end"')
+    data={date.fromisoformat(q['date']):q['count'] for q in d['days']}
+    end=date.fromisoformat(d['as_of']); sunday=end-timedelta(days=(end.weekday()+1)%7)
+    start=sunday-timedelta(weeks=25); values=sorted(c for dt,c in data.items() if dt>=start and c>0)
+    cuts=[values[int((len(values)-1)*p)] for p in (.25,.5,.75)] if values else [1,2,3]
+    palette=['#252B31','#5C4D20','#987828','#D2A637',GOLD]
+    for i in range(26):
+        dt=start+timedelta(weeks=i)
+        if i==0 or dt.day<=7: b+=t(455+i*20,47,dt.strftime('%b'),9,DIM,400,True)
+        for j in range(7):
+            day=dt+timedelta(days=j); n=data.get(day)
+            if n is None: continue
+            color=palette[0 if n==0 else 1+sum(n>c for c in cuts)]
+            b+=f'<rect x="{455+i*20}" y="{53+j*13}" width="11" height="11" rx="2" fill="{color}"><title>{day}: {n} contributions</title></rect>'
+    for j,label in [(1,'Mon'),(3,'Wed'),(5,'Fri')]: b+=t(425,62+j*13,label,9,DIM,400,True)
+    b+=t(425,162,'Less',10,DIM)
+    for i,col in enumerate(palette): b+=rect(455+i*15,151,11,11,col,'none',2)
+    b+=t(535,162,'More',10,DIM)+t(981,162,'Updated '+d['as_of'],10,DIM,400,True,'text-anchor="end"')
+    svg('activity.svg',1000,175,b,'Tech stack and real GitHub contribution activity')
+
+def main():
+    d=json.loads((OUT/'data.json').read_text())
+    hero();status(d);cards();activity(d)
+if __name__=='__main__': main()
