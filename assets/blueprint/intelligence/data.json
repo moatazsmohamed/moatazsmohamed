@@ -1017,11 +1017,11 @@
       },
       {
         "month": "2026-12",
-        "count": 4424,
+        "count": 4425,
         "observed_days": 28
       }
     ],
-    "total": 6661
+    "total": 6662
   },
   "engineering": {
     "as_of": "2026-12-28",
