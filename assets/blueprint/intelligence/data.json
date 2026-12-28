@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "catalog": [
     {
       "slug": "haris",
@@ -615,12 +615,12 @@
         "ESLint"
       ],
       "languages": {
-        "TypeScript": 390055,
+        "TypeScript": 426581,
         "CSS": 37799,
-        "PLpgSQL": 10809,
-        "JavaScript": 8237
+        "JavaScript": 10825,
+        "PLpgSQL": 10809
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -640,7 +640,7 @@
         "HTML": 2815,
         "Java": 662
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -649,11 +649,11 @@
         "TypeScript"
       ],
       "languages": {
-        "TypeScript": 119393,
-        "JavaScript": 18759,
+        "TypeScript": 119178,
+        "JavaScript": 25189,
         "CSS": 456
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -670,7 +670,7 @@
         "CSS": 83196,
         "HTML": 5170
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -689,7 +689,7 @@
         "JavaScript": 16615,
         "CSS": 8418
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -704,13 +704,13 @@
         "ESLint"
       ],
       "languages": {
-        "TypeScript": 581589,
+        "TypeScript": 607471,
         "PLpgSQL": 22495,
         "Python": 6966,
-        "CSS": 4937,
-        "JavaScript": 465
+        "JavaScript": 5562,
+        "CSS": 4937
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -730,7 +730,7 @@
         "JavaScript": 3997,
         "CSS": 3518
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -738,14 +738,14 @@
       "dependencies": [],
       "languages": {},
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "warehouse-manager-showcase",
       "dependencies": [],
       "languages": {},
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "portfolio",
@@ -757,7 +757,7 @@
         "PLpgSQL": 17521
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "moatazsmohamed.github.io",
@@ -769,14 +769,14 @@
         "PLpgSQL": 17551
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "nexo-showcase",
       "dependencies": [],
       "languages": {},
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "social-media-dashboard",
@@ -786,7 +786,7 @@
         "JavaScript": 7635,
         "Dockerfile": 389
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -798,7 +798,7 @@
         "Dockerfile": 1104
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "tax-calculator",
@@ -809,7 +809,7 @@
         "CSS": 622,
         "Dockerfile": 266
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -822,7 +822,7 @@
         "Dockerfile": 406
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "e-plantShopping",
@@ -836,7 +836,7 @@
         "CSS": 8586,
         "HTML": 715
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -848,7 +848,7 @@
         "CSS": 8759
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "travelRecommendation",
@@ -858,7 +858,7 @@
         "JavaScript": 8354
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "github-final-project",
@@ -867,7 +867,7 @@
         "Shell": 581
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "expressBookReview",
@@ -876,7 +876,7 @@
         "JavaScript": 8371
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     },
     {
       "slug": "guestbook",
@@ -887,7 +887,7 @@
         "HTML": 1063,
         "CSS": 952
       },
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     {
@@ -898,7 +898,7 @@
         "Shell": 571
       },
       "checked_at": "2026-12-27",
-      "stale": false
+      "stale": true
     }
   ],
   "health": [
@@ -907,53 +907,53 @@
       "url": "https://portfolio-moataz.vercel.app",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "ICPC Hub",
       "url": "https://icpc-hub.vercel.app",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "SANAD",
       "url": "https://sanad-academic.vercel.app",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "LinkScope",
       "url": "https://linkscope-beryl.vercel.app",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "arabic-intl docs",
       "url": "https://moatazsmohamed.github.io/arabic-intl/",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "Certificates",
       "url": "https://moatazsmohamed.github.io/certificates/",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     },
     {
       "label": "Personal domain",
       "url": "https://mo3taz.me",
       "state": "responded",
       "code": 200,
-      "checked_at": "2026-12-27"
+      "checked_at": "2026-12-28"
     }
   ],
   "activity": {
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "months": [
       {
         "month": "2025-12",
@@ -1012,36 +1012,36 @@
       },
       {
         "month": "2026-11",
-        "count": 2008,
+        "count": 2006,
         "observed_days": 30
       },
       {
         "month": "2026-12",
-        "count": 4115,
-        "observed_days": 27
+        "count": 4409,
+        "observed_days": 28
       }
     ],
-    "total": 6354
+    "total": 6646
   },
   "engineering": {
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "projects": [
       {
         "slug": "haris",
         "label": "HARIS",
         "branch": "main",
-        "head": "86478e05008b829d0f2dc74febf6677dc941628c",
+        "head": "66f39efa37e02e33cea795853677f942d1f5056e",
         "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "checked_at": "2026-12-28",
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
           "state": "passed",
           "count": 1,
-          "url": "https://github.com/moatazsmohamed/haris/actions/runs/52150274576"
+          "url": "https://github.com/moatazsmohamed/haris/actions/runs/52161181573"
         },
         "release": {
-          "state": "none"
+          "state": "unknown"
         }
       },
       {
@@ -1050,7 +1050,7 @@
         "branch": "main",
         "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
         "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "checked_at": "2026-12-28",
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
@@ -1069,70 +1069,70 @@
         "slug": "arabic-intl",
         "label": "arabic-intl",
         "branch": "main",
-        "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
+        "head": "afc8ac2e0f7f8880846111e7a971eb14a11b4467",
         "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "checked_at": "2026-12-28",
         "manifest": "0.4.0",
         "stale": false,
         "ci": {
           "state": "passed",
           "count": 1,
-          "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52150247764"
+          "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52160332788"
         },
         "release": {
           "state": "published",
-          "tag": "v0.3.0",
-          "date": "2026-12-17",
-          "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.3.0"
+          "tag": "v0.4.0",
+          "date": "2026-12-27",
+          "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.4.0"
         },
         "npm": {
           "state": "published",
-          "version": "0.3.0"
+          "version": "0.4.0"
         }
       },
       {
         "slug": "nexo-game",
         "label": "NEXO",
         "branch": "main",
-        "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+        "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
         "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "checked_at": "2026-12-28",
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
           "state": "passed",
           "count": 1,
-          "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52148718208"
+          "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52154819753"
         },
         "release": {
-          "state": "none"
+          "state": "unknown"
         }
       },
       {
         "slug": "fullstack-starter",
         "label": "Fullstack Starter",
         "branch": "main",
-        "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
-        "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+        "head_date": "2026-12-28",
+        "checked_at": "2026-12-28",
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
           "state": "passed",
           "count": 1,
-          "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52148750793"
+          "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52292634981"
         },
         "release": {
-          "state": "none"
+          "state": "unknown"
         }
       },
       {
         "slug": "motrix-hub",
         "label": "MOTRIX HUB",
         "branch": "master",
-        "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+        "head": "e6436886c2d81a0e3620a055877a2a17b95fb905",
         "head_date": "2026-12-27",
-        "checked_at": "2026-12-27",
+        "checked_at": "2026-12-28",
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
@@ -1141,7 +1141,7 @@
           "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
         },
         "release": {
-          "state": "none"
+          "state": "unknown"
         }
       }
     ]
@@ -1151,14 +1151,14 @@
       "repositories": 7,
       "stars": 13,
       "forks": 0,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     },
     "npm": {
-      "downloads": 942,
-      "start": "2026-11-27",
-      "end": "2026-12-26",
-      "checked_at": "2026-12-27",
+      "downloads": 1240,
+      "start": "2026-11-28",
+      "end": "2026-12-27",
+      "checked_at": "2026-12-28",
       "stale": false
     }
   },
@@ -1166,7 +1166,7 @@
     {
       "slug": "haris",
       "label": "HARIS",
-      "head": "86478e05008b829d0f2dc74febf6677dc941628c",
+      "head": "66f39efa37e02e33cea795853677f942d1f5056e",
       "date": "2026-12-27",
       "stale": false
     },
@@ -1180,35 +1180,35 @@
     {
       "slug": "arabic-intl",
       "label": "arabic-intl",
-      "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
+      "head": "afc8ac2e0f7f8880846111e7a971eb14a11b4467",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "nexo-game",
       "label": "NEXO",
-      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
-      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
-      "date": "2026-12-27",
+      "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+      "date": "2026-12-28",
       "stale": false
     },
     {
       "slug": "motrix-hub",
       "label": "MOTRIX HUB",
-      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "head": "e6436886c2d81a0e3620a055877a2a17b95fb905",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "linkscope",
       "label": "LinkScope",
-      "head": "b879be9610f4c8bca7a5f38ebe625762e022b3ad",
+      "head": "e9524452b01aa2232d8189ac9dbe9a69051abaf1",
       "date": "2026-12-27",
       "stale": false
     }

@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "source": "Public GitHub REST: default-branch commit, push Actions runs, latest stable GitHub release, package manifest",
   "projects": [
     {
       "slug": "haris",
       "label": "HARIS",
       "branch": "main",
-      "head": "86478e05008b829d0f2dc74febf6677dc941628c",
+      "head": "66f39efa37e02e33cea795853677f942d1f5056e",
       "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52150274576"
+        "url": "https://github.com/moatazsmohamed/haris/actions/runs/52161181573"
       },
       "release": {
-        "state": "none"
+        "state": "unknown"
       }
     },
     {
@@ -27,7 +27,7 @@
       "branch": "main",
       "head": "c92e878d8b0d3365ee71168cc3033a4db8ec92b5",
       "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
@@ -46,70 +46,70 @@
       "slug": "arabic-intl",
       "label": "arabic-intl",
       "branch": "main",
-      "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
+      "head": "afc8ac2e0f7f8880846111e7a971eb14a11b4467",
       "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "manifest": "0.4.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52150247764"
+        "url": "https://github.com/moatazsmohamed/arabic-intl/actions/runs/52160332788"
       },
       "release": {
         "state": "published",
-        "tag": "v0.3.0",
-        "date": "2026-12-17",
-        "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.3.0"
+        "tag": "v0.4.0",
+        "date": "2026-12-27",
+        "url": "https://github.com/moatazsmohamed/arabic-intl/releases/tag/v0.4.0"
       },
       "npm": {
         "state": "published",
-        "version": "0.3.0"
+        "version": "0.4.0"
       }
     },
     {
       "slug": "nexo-game",
       "label": "NEXO",
       "branch": "main",
-      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
       "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52148718208"
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52154819753"
       },
       "release": {
-        "state": "none"
+        "state": "unknown"
       }
     },
     {
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
       "branch": "main",
-      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
-      "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+      "head_date": "2026-12-28",
+      "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52148750793"
+        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52292634981"
       },
       "release": {
-        "state": "none"
+        "state": "unknown"
       }
     },
     {
       "slug": "motrix-hub",
       "label": "MOTRIX HUB",
       "branch": "master",
-      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "head": "e6436886c2d81a0e3620a055877a2a17b95fb905",
       "head_date": "2026-12-27",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
@@ -118,7 +118,7 @@
         "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
       },
       "release": {
-        "state": "none"
+        "state": "unknown"
       }
     }
   ]

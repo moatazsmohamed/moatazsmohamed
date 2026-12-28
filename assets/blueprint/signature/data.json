@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "github": {
     "repositories": 7,
     "stars": 13,
     "forks": 0,
-    "checked_at": "2026-12-27",
+    "checked_at": "2026-12-28",
     "stale": false
   },
   "npm": {
-    "downloads": 942,
-    "start": "2026-11-27",
-    "end": "2026-12-26",
-    "checked_at": "2026-12-27",
+    "downloads": 1240,
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "checked_at": "2026-12-28",
     "stale": false
   },
   "heads": [
     {
       "slug": "haris",
       "label": "HARIS",
-      "head": "86478e05008b829d0f2dc74febf6677dc941628c",
+      "head": "66f39efa37e02e33cea795853677f942d1f5056e",
       "date": "2026-12-27",
       "stale": false
     },
@@ -33,35 +33,35 @@
     {
       "slug": "arabic-intl",
       "label": "arabic-intl",
-      "head": "13219852fa830f29ee42259a9f49d0c2b3fddd04",
+      "head": "afc8ac2e0f7f8880846111e7a971eb14a11b4467",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "nexo-game",
       "label": "NEXO",
-      "head": "4752c8329579898a1c4b3514248ade23cb9de42f",
+      "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
-      "head": "5d0eb005428ac7dece43b65fe7c9bb6e7592205c",
-      "date": "2026-12-27",
+      "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+      "date": "2026-12-28",
       "stale": false
     },
     {
       "slug": "motrix-hub",
       "label": "MOTRIX HUB",
-      "head": "56e3584ab95e7876f606b7b93ea3e6c0c74bf4aa",
+      "head": "e6436886c2d81a0e3620a055877a2a17b95fb905",
       "date": "2026-12-27",
       "stale": false
     },
     {
       "slug": "linkscope",
       "label": "LinkScope",
-      "head": "b879be9610f4c8bca7a5f38ebe625762e022b3ad",
+      "head": "e9524452b01aa2232d8189ac9dbe9a69051abaf1",
       "date": "2026-12-27",
       "stale": false
     }
