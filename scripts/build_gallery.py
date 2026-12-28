@@ -26,28 +26,34 @@ BUTTONS={
  'live-clock':'Open live Cairo clock'
 }
 
-def grid(w,h):
-    return '<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#F4C94E" stroke-opacity=".10" stroke-width=".65" fill="none"/></pattern></defs>'+rect(1,1,w-2,h-2,'url(#g)','none',10)
+# A small quiet link, not a full-width dashboard button.
 def button(slug,label):
-    w,h=240,48
-    b=rect(.5,.5,w-1,h-1,PANEL,'#635838',7)+rect(1,1,3,h-2,GOLD,'none',2)
-    b+=t(14,30,label,15,GOLD,700)+path('M215 17H225V27 M225 17 215 27',GOLD,width=1.4)
+    w,h=max(112,round(40+len(label)*8.2)),32
+    b=rect(.5,.5,w-1,h-1,"#111518","#393631",8)
+    b+=t(10,21,label,13.5,GOLD,600)+path(f"M{w-22} 11h10v10m0 -10 -10 10",GOLD,width=1.2)
     svg('gallery/cta-'+slug+'.svg',w,h,b,label)
+
 def project(slug,name,category,lines,stack,kind,featured):
-    w,h=(490,188) if featured else (326,130)
-    b=rect(.5,.5,w-1,h-1,PANEL,LINE,11)+grid(w,h)+rect(1,1,3,h-2,GOLD,'none',2)
-    b+=t(17,23,category,10,GOLD,700,True)
-    b+=t(17,54 if featured else 46,name,26 if featured else 19,IVORY,800)
-    b+=icon(kind,w-(92 if featured else 57),40 if featured else 36,66 if featured else 40)
-    b+=path(f'M{w-28} 15h12v12m0 -12 -12 12',GOLD,width=1.2)
-    for i,line in enumerate(lines):b+=t(17,(80+i*19) if featured else 74,line,13 if featured else 11.5,DIM)
-    b+=path(f'M17 {h-51}H{w-16}',LINE,width=1)
-    b+=t(17,h-32,stack,11 if featured else 10,GOLD,550,True)
-    b+=t(17,h-13,'EXPLORE ↗',10,IVORY,600,True)
-    svg('gallery/project-'+slug+'.svg',w,h,b,name+' — '+ ' '.join(lines))
+    w,h=(490,131) if featured else (490,85)
+    b=rect(.5,.5,w-1,h-1,"#111518","#393631",10)
+    b+=icon(kind,16,17,34 if featured else 30)
+    b+=t(64,22 if featured else 23,category,11,GOLD,600,True)
+    b+=t(64,50 if featured else 49,name,25 if featured else 22,IVORY,750)
+    b+=path(f'M{w-28} 16h12v12m0 -12 -12 12',GOLD,width=1.2)
+    if featured:
+        for i,line in enumerate(lines):
+            b+=t(64,73+i*16,line,13.5,DIM)
+        b+=t(64,115,stack,11.5,GOLD,500)
+    else:
+        b+=t(64,71,lines[0],13.5,DIM)
+    svg('gallery/project-'+slug+'.svg',w,h,b,name+' — '+' '.join(lines))
+
 def heading():
-    b=rect(.5,.5,999,57,PANEL,LINE,8)+path('M17 15L7 41 M29 15L19 41',GOLD,width=2.4)+t(43,37,'Product collection',24,IVORY,800)+t(980,35,'SELECTED WORK',12,GOLD,600,True,'text-anchor="end"')
-    svg('gallery/heading.svg',1000,58,b,'Product collection — selected projects')
+    b=path('M0 35H1000','#393631',width=1)+rect(0,34,32,2,GOLD)
+    b+=t(0,26,'Selected work',27,IVORY,750)+t(1000,26,'ALEXANDRIA / PRODUCTS',12,GOLD,500,True,'text-anchor="end"')
+    # Dark panel keeps the heading legible in both GitHub themes.
+    svg('gallery/heading.svg',1000,48,rect(0,0,1000,48,"#111518","none",5)+b,'Selected work')
+
 def main():
     heading()
     for slug,label in BUTTONS.items():button(slug,label)
