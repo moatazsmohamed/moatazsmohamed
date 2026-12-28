@@ -1,41 +1,25 @@
-<!-- Alexandria Blueprint v11 — product-first discovery, responsive signature, engineering evidence. -->
+<!-- Alexandria Blueprint v12 — unified gold navigation, selected products, engineering evidence. -->
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/BRAND.md"><picture><source media="(max-width: 600px)" srcset="assets/blueprint/elite/hero-mobile.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/blueprint/ultimate/hero-still.svg"><img src="assets/blueprint/hero.svg" width="100%" alt="Moataz Mohamed — software developer in Alexandria. Animated Pharos lighthouse; explore personal identity." /></picture></a></div>
 <p align="center"><strong>Moataz Mohamed</strong> · Full-stack developer in Alexandria, Egypt · Arabic-first software &amp; practical AI.</p>
-<p align="center"><a href="docs/START-HERE.md"><strong>Start here ↗</strong></a> · <a href="https://mo3taz.me">Portfolio</a> · <a href="https://moatazsmohamed.github.io/developer-lab/">Interactive project explorer</a> · <a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/">Alexandria Live</a> · <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399">LinkedIn</a></p>
+<div align="center"><a href="docs/START-HERE.md"><img src="assets/blueprint/gallery/cta-start.svg" width="32.5%" alt="Start here" /></a> <a href="https://mo3taz.me"><img src="assets/blueprint/gallery/cta-portfolio.svg" width="32.5%" alt="Portfolio" /></a> <a href="https://moatazsmohamed.github.io/developer-lab/"><img src="assets/blueprint/gallery/cta-explorer.svg" width="32.5%" alt="Project explorer" /></a></div>
+<div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><img src="assets/blueprint/gallery/cta-live.svg" width="32.5%" alt="Alexandria Live" /></a> <a href="https://www.linkedin.com/in/moataz-mohamed-342b32399"><img src="assets/blueprint/gallery/cta-linkedin.svg" width="32.5%" alt="LinkedIn" /></a></div>
 <div align="center"><a href="#user-content-featured-projects"><img src="assets/blueprint/v3/nav-work.svg" width="13.9%" alt="Signature work" /></a> <a href="#user-content-project-atlas"><img src="assets/blueprint/v3/nav-atlas.svg" width="13.9%" alt="Project atlas" /></a> <a href="#user-content-engineering-observatory"><img src="assets/blueprint/engineering/nav.svg" width="13.9%" alt="Engineering" /></a> <a href="#user-content-signature-lab"><img src="assets/blueprint/signature/nav.svg" width="13.9%" alt="Signature Lab" /></a> <a href="#user-content-open-source"><img src="assets/blueprint/v3/nav-lab.svg" width="13.9%" alt="Open source" /></a> <a href="#user-content-learning-certifications"><img src="assets/blueprint/v3/nav-learning.svg" width="13.9%" alt="Learning" /></a> <a href="#user-content-contact"><img src="assets/blueprint/v3/nav-contact.svg" width="13.9%" alt="Contact" /></a></div>
 <div align="center"><a href="https://mo3taz.me"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/blueprint/ultimate/terminal-still.svg"><img src="assets/blueprint/interactive/terminal.svg" width="58%" alt="Developer terminal — visit portfolio" /></picture></a> <a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/blueprint/ultimate/telemetry-still.svg"><img src="assets/blueprint/interactive/telemetry.svg" width="41%" alt="Daily GitHub telemetry" /></picture></a></div>
 <a id="featured-projects" name="featured-projects"></a>
-<div align="center"><img src="assets/blueprint/v3/heading-signature.svg" width="100%" alt="Signature work" /></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#motrix-hub"><img src="assets/blueprint/v3/flag-motrix.svg" width="49.3%" alt="MOTRIX HUB — read project case study" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#haris"><img src="assets/blueprint/v3/flag-haris.svg" width="49.3%" alt="HARIS — read project case study" /></a></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#icpc-hub"><img src="assets/blueprint/v3/flag-icpc.svg" width="49.3%" alt="ICPC Hub — read project case study" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#sanad"><img src="assets/blueprint/v3/flag-sanad.svg" width="49.3%" alt="SANAD — read project case study" /></a></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md"><img src="assets/blueprint/v3/cta-casebook.svg" width="32.5%" alt="Read the engineering casebook" /></a> <a href="https://github.com/moatazsmohamed?tab=repositories"><img src="assets/blueprint/v3/cta-repos.svg" width="32.5%" alt="Browse public repositories" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/BRAND.md"><img src="assets/blueprint/v3/cta-brand.svg" width="32.5%" alt="Explore personal identity" /></a></div>
-
-<details>
-<summary><strong>Explore signature projects — quick tours, real product screenshots and source code</strong></summary>
-
-- **MOTRIX HUB** — [Engineering case study](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#motrix-hub) · [Repository](https://github.com/moatazsmohamed/motrix-hub) (internal, single-operator application)
-- **HARIS** — [Case study](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#haris) · [Source code](https://github.com/moatazsmohamed/haris) · [Real report screenshot](https://github.com/moatazsmohamed/haris/blob/main/docs/screenshots/report.png)
-- **ICPC Hub** — [Case study](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#icpc-hub) · [Live demo](https://icpc-hub.vercel.app) · [Architecture](https://github.com/moatazsmohamed/icpc-hub/blob/main/docs/architecture.md)
-- **SANAD** — [Case study](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#sanad) · [Public showcase](https://github.com/moatazsmohamed/sanad-showcase) · [Live website](https://sanad-academic.vercel.app)
-
-</details>
-
-## Explore two more products
-
-<div align="center"><a href="https://github.com/moatazsmohamed/nexo-game"><img src="assets/blueprint/elite/project-nexo.svg" width="49%" alt="NEXO — bilingual digital safety browser game" /></a> <a href="https://github.com/moatazsmohamed/ALEXPLORE"><img src="assets/blueprint/elite/project-alex.svg" width="49%" alt="ALEXPLORE — Alexandria travel guide and trip planner" /></a></div>
-
-<p align="center"><strong>NEXO:</strong> <a href="https://nexo.moataz.is-a.dev">Play the game</a> · <a href="https://github.com/moatazsmohamed/nexo-game">Source</a> &nbsp;|&nbsp; <strong>ALEXPLORE:</strong> <a href="https://github.com/moatazsmohamed/ALEXPLORE">View source and project notes</a></p>
-
+<div align="center"><img src="assets/blueprint/gallery/heading.svg" width="100%" alt="Product collection — selected work" /></div>
+<div align="center"><a href="https://batu-hub.vercel.app/"><img src="assets/blueprint/gallery/project-batu.svg" width="49.3%" alt="BATU Talent Hub — public website" /></a> <a href="https://github.com/moatazsmohamed/haris"><img src="assets/blueprint/gallery/project-haris.svg" width="49.3%" alt="HARIS — web security scanner" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/gallery/project-sanad.svg" width="49.3%" alt="SANAD — academic platform" /></a> <a href="https://github.com/moatazsmohamed/icpc-hub"><img src="assets/blueprint/gallery/project-icpc.svg" width="49.3%" alt="ICPC Hub — programming practice" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/nexo-game"><img src="assets/blueprint/gallery/project-nexo.svg" width="49.3%" alt="NEXO — digital safety game" /></a> <a href="https://github.com/moatazsmohamed/motrix-hub"><img src="assets/blueprint/gallery/project-motrix.svg" width="49.3%" alt="MOTRIX HUB — project operations" /></a></div>
 <a id="project-atlas" name="project-atlas"></a>
-<div align="center"><img src="assets/blueprint/v3/heading-atlas.svg" width="100%" alt="Project atlas" /></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#madar"><img src="assets/blueprint/v3/project-madar.svg" width="32.6%" alt="Madar — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#saffron-house"><img src="assets/blueprint/v3/project-saffron.svg" width="32.6%" alt="Saffron House — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#social-intelligence"><img src="assets/blueprint/v3/project-social.svg" width="32.6%" alt="Social Intelligence — explore project" /></a></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#nexo"><img src="assets/blueprint/v3/project-nexo.svg" width="32.6%" alt="NEXO — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#warehouse-manager"><img src="assets/blueprint/v3/project-warehouse.svg" width="32.6%" alt="Warehouse Manager — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#arabic-intl"><img src="assets/blueprint/v3/project-arabic-intl.svg" width="32.6%" alt="arabic-intl — explore project" /></a></div>
-<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#fullstack-starter"><img src="assets/blueprint/v3/project-starter.svg" width="32.6%" alt="Fullstack Starter — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#portfolio"><img src="assets/blueprint/v3/project-portfolio.svg" width="32.6%" alt="Portfolio — explore project" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md#giftlink"><img src="assets/blueprint/v3/project-giftlink.svg" width="32.6%" alt="GiftLink — IBM capstone — explore project" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#madar"><img src="assets/blueprint/gallery/project-madar.svg" width="49.3%" alt="Madar" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#social-intelligence"><img src="assets/blueprint/gallery/project-social.svg" width="49.3%" alt="Social Intelligence" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#saffron-house"><img src="assets/blueprint/gallery/project-saffron.svg" width="49.3%" alt="Saffron House" /></a> <a href="https://github.com/moatazsmohamed/warehouse-manager-showcase"><img src="assets/blueprint/gallery/project-warehouse.svg" width="49.3%" alt="Warehouse Manager" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/linkscope"><img src="assets/blueprint/gallery/project-linkscope.svg" width="49.3%" alt="LinkScope" /></a> <a href="https://github.com/moatazsmohamed/ALEXPLORE"><img src="assets/blueprint/gallery/project-alex.svg" width="49.3%" alt="ALEXPLORE" /></a></div>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md"><img src="assets/blueprint/gallery/cta-casebook.svg" width="32.5%" alt="Engineering casebook" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-GALLERY.md"><img src="assets/blueprint/gallery/cta-all-projects.svg" width="32.5%" alt="Project index" /></a> <a href="https://github.com/moatazsmohamed?tab=repositories"><img src="assets/blueprint/gallery/cta-repositories.svg" width="32.5%" alt="Public repositories" /></a></div>
 <a id="developer-intelligence" name="developer-intelligence"></a>
 <div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/intelligence/heading-light.svg"><img src="assets/blueprint/intelligence/heading.svg" width="100%" alt="Open Developer Intelligence — interactive public project dashboard"></picture></a></div>
 <div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/#health"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/intelligence/availability-light.svg"><img src="assets/blueprint/intelligence/availability.svg" width="49.3%" alt="Public HTTP deployment observations"></picture></a> <a href="https://moatazsmohamed.github.io/developer-lab/#activity"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/intelligence/analytics-light.svg"><img src="assets/blueprint/intelligence/analytics.svg" width="49.3%" alt="Monthly native GitHub contribution counts"></picture></a></div>
 <div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/#architecture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/intelligence/dependencies-light.svg"><img src="assets/blueprint/intelligence/dependencies.svg" width="49.3%" alt="Selected repository dependency map"></picture></a> <a href="https://moatazsmohamed.github.io/developer-lab/#evidence"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/intelligence/evidence-light.svg"><img src="assets/blueprint/intelligence/evidence.svg" width="49.3%" alt="Public project and package evidence"></picture></a></div>
-<p align="center"><a href="https://moatazsmohamed.github.io/developer-lab/"><strong>Open interactive dashboard ↗</strong></a> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/DEVELOPER-INTELLIGENCE.md">Data sources &amp; limitations</a> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/REPOSITORY-QUALITY.md">Repository review</a> · <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PUBLIC-PROJECT-ATLAS.md">23 project profiles</a></p>
+<div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/"><img src="assets/blueprint/gallery/cta-intelligence.svg" width="24.3%" alt="Interactive dashboard" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/DEVELOPER-INTELLIGENCE.md"><img src="assets/blueprint/gallery/cta-sources.svg" width="24.3%" alt="Data sources" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/REPOSITORY-QUALITY.md"><img src="assets/blueprint/gallery/cta-quality.svg" width="24.3%" alt="Repository review" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PUBLIC-PROJECT-ATLAS.md"><img src="assets/blueprint/gallery/cta-profiles.svg" width="24.3%" alt="Public project profiles" /></a></div>
 
 <a id="activity" name="activity"></a>
 <div align="center"><a href="https://github.com/moatazsmohamed#js-contribution-activity-description"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/blueprint/ultimate/activity-still.svg"><img src="assets/blueprint/activity.svg" width="100%" alt="Actual GitHub contribution history with animated snake and tech stack" /></picture></a></div>
@@ -49,18 +33,8 @@
 <div align="center"><img src="assets/blueprint/engineering/journal-heading.svg" width="100%" alt="Engineering journal" /></div>
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-JOURNAL.md#trust-boundaries"><img src="assets/blueprint/engineering/journal-trust.svg" width="32.6%" alt="Trust boundaries in HARIS and ICPC Hub" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-JOURNAL.md#data-contracts"><img src="assets/blueprint/engineering/journal-data.svg" width="32.6%" alt="Data contracts in SANAD and Warehouse Manager" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-JOURNAL.md#reliable-delivery"><img src="assets/blueprint/engineering/journal-shipping.svg" width="32.6%" alt="Reliable delivery in arabic-intl and MOTRIX HUB" /></a></div>
 
-<details>
-<summary><strong>Explore the engineering evidence — real commits, CI runs, releases and achievements</strong></summary>
-
-- [Developer DNA and architecture diagrams](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-OBSERVATORY.md#developer-dna)
-- [Dated commit milestones](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-OBSERVATORY.md#engineering-timeline)
-- [Daily workflow results and release history](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/assets/blueprint/engineering/status.md) — pass, failure, pending, unknown or no run.
-- [GitHub native achievements](https://github.com/moatazsmohamed?tab=achievements) · [Contribution history](https://github.com/moatazsmohamed#js-contribution-activity-description)
-- [Engineering journal](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-JOURNAL.md) — source-backed decisions and tradeoffs.
-
-The snapshot is refreshed daily, not streamed in real time. The displayed achievement names are a manually verified snapshot from 27 December 2026; native GitHub pages always remain authoritative.
-
-</details>
+<p align="center">Daily engineering snapshot; native GitHub achievement records remain authoritative.</p>
+<div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROFILE-NOTES.md"><img src="assets/blueprint/gallery/cta-notes.svg" width="45%" alt="Profile notes and evidence" /></a></div>
 
 <a id="signature-lab" name="signature-lab"></a>
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md"><img src="assets/blueprint/signature/heading.svg" width="100%" alt="Alexandria Signature Lab" /></a></div>
@@ -69,15 +43,7 @@ The snapshot is refreshed daily, not streamed in real time. The displayed achiev
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#engineering-blueprints"><img src="assets/blueprint/signature/blueprints.svg" width="49.3%" alt="Engineering blueprint diagrams" /></a> <a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#technical-experiments"><img src="assets/blueprint/signature/experiments.svg" width="49.3%" alt="Runnable technical experiments" /></a></div>
 <div align="center"><a href="https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/SIGNATURE-LAB.md#collaboration-center"><img src="assets/blueprint/signature/collaboration.svg" width="100%" alt="Collaboration center" /></a></div>
 
-<details>
-<summary><strong>Explore LinkScope, live signals, code experiments and repository review</strong></summary>
-
-- [LinkScope](https://github.com/moatazsmohamed/linkscope) — link intelligence, short links and analytics. [Architecture](https://github.com/moatazsmohamed/linkscope/blob/main/docs/architecture.md) · [API docs](https://github.com/moatazsmohamed/linkscope/blob/main/docs/api.md).
-- [Public telemetry](assets/blueprint/signature/status.md) — exact links, dated snapshots, stale and unknown values.
-- [Engineering blueprints](docs/SIGNATURE-LAB.md#engineering-blueprints) · [Runnable experiments](docs/SIGNATURE-LAB.md#technical-experiments) · [Contribution guides](docs/SIGNATURE-LAB.md#collaboration-center).
-- [Repository quality and documentation guide](docs/REPOSITORY-QUALITY.md) — what is documented, where to verify, and what is not claimed.
-
-</details>
+<p align="center">Public signals are dated observations, not real-time monitoring.</p>
 
 <a id="open-source" name="open-source"></a>
 <div align="center"><img src="assets/blueprint/v3/heading-lab.svg" width="100%" alt="Open source and developer lab" /></div>
@@ -100,7 +66,7 @@ console.log(f.currency(1500));
 console.log(numberToArabicWords(11000));
 ```
 
-Built on the platform Intl API: formatting, Hijri dates, date-only values, plural categories, sorting and bidirectional text. Zero dependencies. [Source and examples](https://github.com/moatazsmohamed/arabic-intl) · [Interactive documentation](https://moatazsmohamed.github.io/arabic-intl/).
+Built on the platform Intl API: formatting, Hijri dates, date-only values, plural categories, sorting and bidirectional text. Zero dependencies.
 
 </details>
 
@@ -115,22 +81,18 @@ Built on the platform Intl API: formatting, Hijri dates, date-only values, plura
 <div align="center"><a href="https://github.com/moatazsmohamed/arabic-intl"><img src="assets/blueprint/profile/expertise-rtl.svg" width="24.3%" alt="RTL and accessibility" /></a> <a href="https://github.com/moatazsmohamed/sanad-showcase"><img src="assets/blueprint/profile/expertise-apis.svg" width="24.3%" alt="APIs and databases" /></a> <a href="https://github.com/moatazsmohamed/portfolio"><img src="assets/blueprint/profile/expertise-ai.svg" width="24.3%" alt="AI and RAG" /></a> <a href="https://github.com/moatazsmohamed/arabic-intl/actions"><img src="assets/blueprint/profile/expertise-testing.svg" width="24.3%" alt="Testing and CI" /></a></div>
 
 <details>
-<summary><strong>About me — focus, stack, and how to explore my work</strong></summary>
+<summary><strong>About me — focus and stack</strong></summary>
 
-I'm Moataz Mohamed, a second-year IT student and full-stack developer based in Alexandria, Egypt. I build Arabic-first software across web, mobile, data-rich dashboards and practical AI.
+I’m Moataz Mohamed, a second-year IT student and full-stack developer in Alexandria, Egypt. I build Arabic-first software across web, mobile, data-rich dashboards and practical AI.
 
-- **Product engineering:** [ICPC Hub](https://github.com/moatazsmohamed/icpc-hub), [SANAD](https://github.com/moatazsmohamed/sanad-showcase), [Madar](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/PROJECT-SHOWCASES.md#madar).
-- **Reliable systems:** [HARIS](https://github.com/moatazsmohamed/haris), [Warehouse Manager](https://github.com/moatazsmohamed/warehouse-manager-showcase), [MOTRIX HUB](https://github.com/moatazsmohamed/motrix-hub).
-- **Developer experience:** [arabic-intl](https://github.com/moatazsmohamed/arabic-intl), [Fullstack Starter](https://github.com/moatazsmohamed/fullstack-starter).
-- **Learning projects:** [Microservices price comparison](https://github.com/moatazsmohamed/product-price-comparison), [GiftLink capstone](https://github.com/moatazsmohamed/giftlink).
-
-Technical focus: TypeScript, React, Next.js, PostgreSQL, Supabase, Node.js, Tailwind CSS, Linux and GitHub Actions. [Full project casebook](https://github.com/moatazsmohamed/moatazsmohamed/blob/main/docs/ENGINEERING-CASEBOOK.md).
+Technical focus: TypeScript, React, Next.js, PostgreSQL, Supabase, Node.js, Tailwind CSS, Linux and GitHub Actions.
 
 </details>
 
 <a id="alexandria-live" name="alexandria-live"></a>
 <div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/ultimate/scene-light.svg"><img src="assets/blueprint/ultimate/scene.svg" width="100%" alt="Alexandria local-time artwork: lighthouse, Qaitbay and Mediterranean, with estimated day or night phase" /></picture></a></div>
-<p align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><strong>Open Alexandria Live — real-time Cairo clock ↗</strong></a> · README artwork is a scheduled snapshot.</p>
+<div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><img src="assets/blueprint/gallery/cta-live-clock.svg" width="45%" alt="Open live Cairo clock" /></a></div>
+<p align="center">README artwork is a scheduled snapshot; the live page uses Cairo time.</p>
 <div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/ultimate/languages-light.svg"><img src="assets/blueprint/ultimate/languages.svg" width="100%" alt="Language spectrum by GitHub language bytes for selected public repositories" /></picture></div>
 
 <details>
@@ -139,9 +101,9 @@ Technical focus: TypeScript, React, Next.js, PostgreSQL, Supabase, Node.js, Tail
 - Improve Arabic-first developer tools and documented accessibility patterns.
 - Expand reproducible tests, public examples, and engineering case studies.
 - Iterate on practical security, education, and developer experience projects.
-- Follow [recent public project activity](assets/blueprint/signature/status.md#public-activity-radar) for observed changes rather than inferred work status.
+- Follow recent public project activity for observed changes rather than inferred work status.
 
-These are suggested directions, not committed deadlines or completed milestones. [Snapshot and motion details](docs/ULTIMATE.md).
+These are suggested directions, not committed deadlines or completed milestones. Snapshot and motion details.
 
 </details>
 

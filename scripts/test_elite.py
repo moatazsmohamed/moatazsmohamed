@@ -13,11 +13,11 @@ class EliteTests(unittest.TestCase):
         for p in (ROOT/'assets/blueprint/elite').glob('*.svg'):
             root=ET.parse(p).getroot()
             self.assertTrue(root.attrib.get('aria-label'))
-            self.assertIn(p.relative_to(ROOT).as_posix(), self.r)
+            if p.name == "hero-mobile.svg": self.assertIn(p.relative_to(ROOT).as_posix(), self.r)
     def test_new_links(self):
         self.assertTrue((ROOT/'docs/START-HERE.md').exists())
         for path in ('https://github.com/moatazsmohamed/ALEXPLORE','https://github.com/moatazsmohamed/nexo-game','https://nexo.moataz.is-a.dev'):
-            self.assertIn(path,self.r)
+            self.assertIn(path,self.r+(ROOT/"docs/PROJECT-GALLERY.md").read_text())
     def test_local_images(self):
         for ref in re.findall(r'(?:src|srcset)="([^"]+)"',self.r):
             self.assertTrue((ROOT/ref).is_file(),ref)

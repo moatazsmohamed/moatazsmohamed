@@ -6,12 +6,15 @@ Full-stack developer in Alexandria, Egypt, focused on Arabic-first software, pro
 
 | Project | What to explore | Links |
 | --- | --- | --- |
+| BATU Talent Hub | Student skills, peer services and university opportunities; source private | [Public website](https://batu-hub.vercel.app/) |
 | HARIS | Owner-verified surface security checks and Arabic remediation reports; not a penetration test | [Source](https://github.com/moatazsmohamed/haris) · [Demo](https://haris-bay.vercel.app) |
 | ICPC Hub | Competitive programming practice, a judge and coach dashboard | [Source](https://github.com/moatazsmohamed/icpc-hub) · [Demo](https://icpc-hub.vercel.app) |
 | NEXO | Egyptian Arabic and English digital-safety game with offline installation after download | [Source](https://github.com/moatazsmohamed/nexo-game) · [Play](https://nexo.moataz.is-a.dev) |
 | SANAD | Arabic university platform — public visual case study; source private | [Showcase](https://github.com/moatazsmohamed/sanad-showcase) |
 | ALEXPLORE | Alexandria travel guide and trip planner, a web workshop project | [Source](https://github.com/moatazsmohamed/ALEXPLORE) |
 | MOTRIX HUB | Project operations dashboard for a single operator | [Repository](https://github.com/moatazsmohamed/motrix-hub) |
+
+[Complete project collection](PROJECT-GALLERY.md)
 
 ## For developers
 
