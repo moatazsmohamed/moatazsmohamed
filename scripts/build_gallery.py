@@ -1,6 +1,7 @@
 """V12 gold navigation and one-card-per-product gallery."""
 from build_blueprint import OUT, svg, t, rect, path, circle, icon, GOLD, IVORY, DIM, BG, PANEL, LINE
 (OUT/'gallery').mkdir(exist_ok=True)
+(OUT/'navigation-v14').mkdir(exist_ok=True)
 
 # Descriptions are based on public repository metadata, existing showcase docs, or the public BATU landing page.
 PROJECTS=[
@@ -33,6 +34,26 @@ def button(slug,label):
     b=rect(.5,.5,w-1,h-1,PANEL,'#635838',7)+rect(1,1,3,h-2,GOLD,'none',2)
     b+=t(14,30,label,15,GOLD,700)+path('M215 17H225V27 M225 17 215 27',GOLD,width=1.4)
     svg('gallery/cta-'+slug+'.svg',w,h,b,label)
+# A new path avoids stale cached V12/V13 thumbnails.
+# Every button uses the same intrinsic dimensions and type scale.
+NAV_LABELS={
+ 'start':'Start here', 'portfolio':'Portfolio', 'explorer':'Project explorer',
+ 'live':'Alexandria Live', 'linkedin':'LinkedIn', 'casebook':'Casebook',
+ 'all-projects':'Project index', 'repositories':'Repositories',
+ 'intelligence':'Live dashboard', 'sources':'Data sources', 'quality':'Repo review',
+ 'profiles':'Project profiles', 'notes':'Profile evidence', 'live-clock':'Cairo live clock'
+}
+NAV_WIDTH=164
+NAV_HEIGHT=34
+
+def navigation_button(slug,label):
+    w,h=NAV_WIDTH,NAV_HEIGHT
+    # Restrained outline: one consistent optical baseline, no oversized type.
+    b=rect(.5,.5,w-1,h-1,'#141719','#645332',7)
+    b+=t(12,22,label,12.8,'#F4D16A',600)
+    b+=path(f'M{w-23} 12h9v9m0 -9 -9 9','#F4D16A',width=1.35)
+    svg('navigation-v14/cta-'+slug+'.svg',w,h,b,BUTTONS[slug])
+
 def project(slug,name,category,lines,stack,kind,featured):
     w,h=(490,188) if featured else (326,130)
     b=rect(.5,.5,w-1,h-1,PANEL,LINE,11)+grid(w,h)+rect(1,1,3,h-2,GOLD,'none',2)
@@ -51,5 +72,6 @@ def heading():
 def main():
     heading()
     for slug,label in BUTTONS.items():button(slug,label)
+    for slug,label in NAV_LABELS.items():navigation_button(slug,label)
     for p in PROJECTS:project(*p)
 if __name__=='__main__':main()
