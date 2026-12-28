@@ -1,6 +1,6 @@
 # Public project and link observations
 
-Checked attempt: **2026-12-28 15:10 UTC**.
+Checked attempt: **2026-12-28 15:14 UTC**.
 
 HTTP results are one observation, not uptime or vulnerability testing. Redirects, access restrictions and timeouts are distinct from failures. Public repository push dates and latest stable releases are separate; no release is not an error. BATU source is private and excluded.
 
@@ -10,21 +10,21 @@ HTTP results are one observation, not uptime or vulnerability testing. Redirects
 
 | Link | HTTP observation | Checked UTC |
 | --- | --- | --- |
-| [BATU Talent Hub](https://batu-hub.vercel.app/) | 200 · responded | 2026-12-28 15:10 |
-| [HARIS](https://haris-bay.vercel.app/) | 200 · responded | 2026-12-28 15:10 |
-| [ICPC Hub](https://icpc-hub.vercel.app/) | 200 · responded | 2026-12-28 15:10 |
-| [SANAD](https://sanad-academic.vercel.app/) | 200 · responded | 2026-12-28 15:10 |
-| [NEXO](https://nexo.moataz.is-a.dev/) | 200 · responded | 2026-12-28 15:10 |
-| [LinkScope](https://linkscope-beryl.vercel.app/) | 200 · responded | 2026-12-28 15:10 |
-| [Personal portfolio](https://mo3taz.me/) | 200 · responded | 2026-12-28 15:10 |
-| [Certificates](https://moatazsmohamed.github.io/certificates/) | 200 · responded | 2026-12-28 15:10 |
-| [Alexandria Live](https://moatazsmohamed.github.io/developer-lab/alexandria-live/) | 200 · responded | 2026-12-28 15:10 |
-| [arabic-intl docs](https://moatazsmohamed.github.io/arabic-intl/) | 200 · responded | 2026-12-28 15:10 |
-| [HARIS screenshot](https://raw.githubusercontent.com/moatazsmohamed/haris/main/docs/screenshots/report.png) | 200 · responded | 2026-12-28 15:10 |
-| [ICPC screenshot](https://raw.githubusercontent.com/moatazsmohamed/icpc-hub/main/docs/screenshots/03-solve.png) | 200 · responded | 2026-12-28 15:10 |
-| [SANAD screenshot](https://raw.githubusercontent.com/moatazsmohamed/sanad-showcase/main/02-features.jpg) | 200 · responded | 2026-12-28 15:10 |
-| [NEXO screenshot](https://raw.githubusercontent.com/moatazsmohamed/nexo-showcase/main/assets/02-bay-of-messages.jpg) | 200 · responded | 2026-12-28 15:10 |
-| [Warehouse screenshot](https://raw.githubusercontent.com/moatazsmohamed/warehouse-manager-showcase/main/assets/stock-count-step-4.png) | 200 · responded | 2026-12-28 15:10 |
+| [BATU Talent Hub](https://batu-hub.vercel.app/) | 200 · responded | 2026-12-28 15:14 |
+| [HARIS](https://haris-bay.vercel.app/) | 200 · responded | 2026-12-28 15:14 |
+| [ICPC Hub](https://icpc-hub.vercel.app/) | 200 · responded | 2026-12-28 15:14 |
+| [SANAD](https://sanad-academic.vercel.app/) | 200 · responded | 2026-12-28 15:14 |
+| [NEXO](https://nexo.moataz.is-a.dev/) | 200 · responded | 2026-12-28 15:14 |
+| [LinkScope](https://linkscope-beryl.vercel.app/) | 200 · responded | 2026-12-28 15:14 |
+| [Personal portfolio](https://mo3taz.me/) | 200 · responded | 2026-12-28 15:14 |
+| [Certificates](https://moatazsmohamed.github.io/certificates/) | 200 · responded | 2026-12-28 15:14 |
+| [Alexandria Live](https://moatazsmohamed.github.io/developer-lab/alexandria-live/) | 200 · responded | 2026-12-28 15:14 |
+| [arabic-intl docs](https://moatazsmohamed.github.io/arabic-intl/) | 200 · responded | 2026-12-28 15:14 |
+| [HARIS screenshot](https://raw.githubusercontent.com/moatazsmohamed/haris/main/docs/screenshots/report.png) | 200 · responded | 2026-12-28 15:14 |
+| [ICPC screenshot](https://raw.githubusercontent.com/moatazsmohamed/icpc-hub/main/docs/screenshots/03-solve.png) | 503 · server_error | 2026-12-28 15:14 |
+| [SANAD screenshot](https://raw.githubusercontent.com/moatazsmohamed/sanad-showcase/main/02-features.jpg) | 200 · responded | 2026-12-28 15:14 |
+| [NEXO screenshot](https://raw.githubusercontent.com/moatazsmohamed/nexo-showcase/main/assets/02-bay-of-messages.jpg) | 200 · responded | 2026-12-28 15:14 |
+| [Warehouse screenshot](https://raw.githubusercontent.com/moatazsmohamed/warehouse-manager-showcase/main/assets/stock-count-step-4.png) | 200 · responded | 2026-12-28 15:14 |
 
 ## Project repository evidence
 

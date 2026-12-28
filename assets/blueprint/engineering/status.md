@@ -11,8 +11,8 @@ Only the six selected public repositories are monitored. Results describe GitHub
 | [HARIS](https://github.com/moatazsmohamed/haris) | main · [66f39ef](https://github.com/moatazsmohamed/haris/commit/66f39efa37e02e33cea795853677f942d1f5056e) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/haris/actions/runs/52161181573) |
 | [ICPC Hub](https://github.com/moatazsmohamed/icpc-hub) | main · [c92e878](https://github.com/moatazsmohamed/icpc-hub/commit/c92e878d8b0d3365ee71168cc3033a4db8ec92b5) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/icpc-hub/actions/runs/52148823364) |
 | [arabic-intl](https://github.com/moatazsmohamed/arabic-intl) | main · [afc8ac2](https://github.com/moatazsmohamed/arabic-intl/commit/afc8ac2e0f7f8880846111e7a971eb14a11b4467) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/arabic-intl/actions/runs/52160332788) |
-| [NEXO](https://github.com/moatazsmohamed/nexo-game) | main · [74cfb41](https://github.com/moatazsmohamed/nexo-game/commit/74cfb41852173e8976aada6524edd92488fd3bdb) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/nexo-game/actions/runs/52309528388) |
-| [Fullstack Starter](https://github.com/moatazsmohamed/fullstack-starter) | main · [d073435](https://github.com/moatazsmohamed/fullstack-starter/commit/d0734355b3f08c632bf615348d4e9389b57a8a57) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52309445911) |
+| [NEXO](https://github.com/moatazsmohamed/nexo-game) | main · [86d8338](https://github.com/moatazsmohamed/nexo-game/commit/86d83385912c213f29420848fa2647ee2174c1f8) | PASS · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/nexo-game/actions/runs/52321570325) |
+| [Fullstack Starter](https://github.com/moatazsmohamed/fullstack-starter) | main · [305280c](https://github.com/moatazsmohamed/fullstack-starter/commit/305280ce22ad511cb46d476fa10a042502fd4cbe) | RUNNING · 1 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52323553016) |
 | [MOTRIX HUB](https://github.com/moatazsmohamed/motrix-hub) | master · [e643688](https://github.com/moatazsmohamed/motrix-hub/commit/e6436886c2d81a0e3620a055877a2a17b95fb905) | NO RUN · 0 run(s) | 2026-12-28 | [Actions](https://github.com/moatazsmohamed/motrix-hub/actions) |
 
 ## Release radar
@@ -32,7 +32,7 @@ A package manifest version is **not** a published release. Latest stable GitHub 
 
 ## Activity and achievements
 
-Contribution calendar snapshot: 2026-12-28. 6,669 contributions in the recorded yearly calendar.
+Contribution calendar snapshot: 2026-12-28. 6,687 contributions in the recorded yearly calendar.
 
 [Native contribution history](https://github.com/moatazsmohamed#js-contribution-activity-description) · [Native achievements](https://github.com/moatazsmohamed?tab=achievements) · [Public repositories](https://github.com/moatazsmohamed?tab=repositories)
 

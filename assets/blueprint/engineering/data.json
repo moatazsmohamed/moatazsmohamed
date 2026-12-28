@@ -71,7 +71,7 @@
       "slug": "nexo-game",
       "label": "NEXO",
       "branch": "main",
-      "head": "74cfb41852173e8976aada6524edd92488fd3bdb",
+      "head": "86d83385912c213f29420848fa2647ee2174c1f8",
       "head_date": "2026-12-28",
       "checked_at": "2026-12-28",
       "manifest": "0.1.0",
@@ -79,7 +79,7 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52309528388"
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52321570325"
       },
       "release": {
         "state": "none"
@@ -89,15 +89,15 @@
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
       "branch": "main",
-      "head": "d0734355b3f08c632bf615348d4e9389b57a8a57",
+      "head": "305280ce22ad511cb46d476fa10a042502fd4cbe",
       "head_date": "2026-12-28",
       "checked_at": "2026-12-28",
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
-        "state": "passed",
+        "state": "pending",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52309445911"
+        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52323553016"
       },
       "release": {
         "state": "none"
