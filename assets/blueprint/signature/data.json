@@ -40,14 +40,14 @@
     {
       "slug": "nexo-game",
       "label": "NEXO",
-      "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
-      "date": "2026-12-27",
+      "head": "0d3b0e4135bbe9c413cd513e2aab9691fc627707",
+      "date": "2026-12-28",
       "stale": false
     },
     {
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
-      "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+      "head": "02745dc1a06f4429ce58fd9f6e9d6a134cfeda00",
       "date": "2026-12-28",
       "stale": false
     },

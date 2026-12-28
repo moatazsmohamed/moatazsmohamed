@@ -18,7 +18,7 @@
         "url": "https://github.com/moatazsmohamed/haris/actions/runs/52161181573"
       },
       "release": {
-        "state": "unknown"
+        "state": "none"
       }
     },
     {
@@ -71,25 +71,7 @@
       "slug": "nexo-game",
       "label": "NEXO",
       "branch": "main",
-      "head": "d3278eebeea04d758cb6782cabe2220996d82e74",
-      "head_date": "2026-12-27",
-      "checked_at": "2026-12-28",
-      "manifest": "0.1.0",
-      "stale": false,
-      "ci": {
-        "state": "passed",
-        "count": 1,
-        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52154819753"
-      },
-      "release": {
-        "state": "unknown"
-      }
-    },
-    {
-      "slug": "fullstack-starter",
-      "label": "Fullstack Starter",
-      "branch": "main",
-      "head": "66f65059ea973d593029c039df75c03325e0ecdf",
+      "head": "0d3b0e4135bbe9c413cd513e2aab9691fc627707",
       "head_date": "2026-12-28",
       "checked_at": "2026-12-28",
       "manifest": "0.1.0",
@@ -97,10 +79,28 @@
       "ci": {
         "state": "passed",
         "count": 1,
-        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52292634981"
+        "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52297151464"
       },
       "release": {
-        "state": "unknown"
+        "state": "none"
+      }
+    },
+    {
+      "slug": "fullstack-starter",
+      "label": "Fullstack Starter",
+      "branch": "main",
+      "head": "02745dc1a06f4429ce58fd9f6e9d6a134cfeda00",
+      "head_date": "2026-12-28",
+      "checked_at": "2026-12-28",
+      "manifest": "0.1.0",
+      "stale": false,
+      "ci": {
+        "state": "passed",
+        "count": 1,
+        "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52296212652"
+      },
+      "release": {
+        "state": "none"
       }
     },
     {
@@ -118,7 +118,7 @@
         "url": "https://github.com/moatazsmohamed/motrix-hub/actions"
       },
       "release": {
-        "state": "unknown"
+        "state": "none"
       }
     }
   ]
