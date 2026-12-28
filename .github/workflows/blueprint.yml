@@ -46,6 +46,8 @@ jobs:
           fi
       - name: Run local evidence tests
         run: |
+          python scripts/build_elite.py
+          python scripts/test_elite.py
           python scripts/test_intelligence.py
           python scripts/test_engineering.py
           python scripts/test_ultimate.py
