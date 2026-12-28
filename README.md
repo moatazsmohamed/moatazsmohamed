@@ -121,7 +121,8 @@ Technical focus: TypeScript, React, Next.js, PostgreSQL, Supabase, Node.js, Tail
 </details>
 
 <a id="alexandria-live" name="alexandria-live"></a>
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/ultimate/scene-light.svg"><img src="assets/blueprint/ultimate/scene.svg" width="100%" alt="Alexandria local-time artwork: lighthouse, Qaitbay and Mediterranean, with estimated day or night phase" /></picture></div>
+<div align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/ultimate/scene-light.svg"><img src="assets/blueprint/ultimate/scene.svg" width="100%" alt="Alexandria local-time artwork: lighthouse, Qaitbay and Mediterranean, with estimated day or night phase" /></picture></a></div>
+<p align="center"><a href="https://moatazsmohamed.github.io/developer-lab/alexandria-live/"><strong>Open Alexandria Live — real-time Cairo clock ↗</strong></a> · README artwork is a scheduled snapshot.</p>
 <div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/blueprint/ultimate/languages-light.svg"><img src="assets/blueprint/ultimate/languages.svg" width="100%" alt="Language spectrum by GitHub language bytes for selected public repositories" /></picture></div>
 
 <details>
