@@ -13,7 +13,7 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/blueprint'; DIR=OUT/'intelligence'
 OWNER='moatazsmohamed'
 TECH={'next':'Next.js','react':'React','typescript':'TypeScript','vite':'Vite','three':'Three.js','@supabase/supabase-js':'Supabase','@prisma/client':'Prisma','tailwindcss':'Tailwind CSS','vitest':'Vitest','zod':'Zod','eslint':'ESLint'}
-ENDPOINTS=[('Portfolio','https://portfolio-moataz.vercel.app'),('ICPC Hub','https://icpc-hub.vercel.app'),('SANAD','https://sanad-academic.vercel.app'),('LinkScope','https://linkscope-beryl.vercel.app'),('arabic-intl docs','https://moatazsmohamed.github.io/arabic-intl/'),('Certificates','https://moatazsmohamed.github.io/certificates/'),('Personal domain','https://mo3taz.me')]
+ENDPOINTS=[('BATU Talent Hub','https://batu-hub.vercel.app/'),('HARIS','https://haris-bay.vercel.app/'),('NEXO','https://nexo.moataz.is-a.dev/'),('Portfolio','https://portfolio-moataz.vercel.app'),('ICPC Hub','https://icpc-hub.vercel.app'),('SANAD','https://sanad-academic.vercel.app'),('LinkScope','https://linkscope-beryl.vercel.app'),('arabic-intl docs','https://moatazsmohamed.github.io/arabic-intl/'),('Certificates','https://moatazsmohamed.github.io/certificates/'),('Personal domain','https://mo3taz.me')]
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*a,**k): return None
 

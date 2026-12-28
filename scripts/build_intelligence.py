@@ -27,7 +27,7 @@ def main():
             yy=109+idx*17
             col=('#247149' if a!='#F4C94E' else '#83C9A2') if p['state']=='responded' and not p.get('stale') else dim
             out+=circle(24,yy-4,2.5,col)+t(35,yy,p['label'],11.1,i,600)+t(475,yy,('stale' if p.get('stale') else str(p.get('code',p['state']))),10.8,dim,500,True,'text-anchor="end"')
-        return out+t(19,247,'Point-in-time public HTTP checks; not uptime/SLA.',10.4,dim)
+        return out+t(19,247,f'Showing {min(7,len(h))} of {len(h)} · HTTP snapshot, not uptime.',10.4,dim)
     def bars(b,i,dim,l,a):
         maxima=max([x['count'] for x in m] or [1]) or 1;out=''
         for j,p in enumerate(m[-12:]):

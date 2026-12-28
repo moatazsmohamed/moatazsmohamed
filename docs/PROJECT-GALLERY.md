@@ -2,9 +2,11 @@
 
 Selected public work, grouped by featured products and additional projects. Each product appears once in the profile gallery. Private source repositories are not linked.
 
+[Real product screens](PROJECT-SCREENS.md) · [Current public project observations](../assets/blueprint/showcase/status.md)
+
 | Project | Public access |
 | --- | --- |
-| BATU Talent Hub | [Public website](https://batu-hub.vercel.app/) — source private |
+| BATU Talent Hub | [Public website](https://batu-hub.vercel.app/) · [Case study](ENGINEERING-CASEBOOK.md#batu-talent-hub) — source private |
 | HARIS | [Source](https://github.com/moatazsmohamed/haris) · [Case study](ENGINEERING-CASEBOOK.md#haris) |
 | SANAD | [Showcase](https://github.com/moatazsmohamed/sanad-showcase) |
 | ICPC Hub | [Source](https://github.com/moatazsmohamed/icpc-hub) · [Demo](https://icpc-hub.vercel.app) |

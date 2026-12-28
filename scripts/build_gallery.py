@@ -2,6 +2,7 @@
 from build_blueprint import OUT, svg, t, rect, path, circle, icon, GOLD, IVORY, DIM, BG, PANEL, LINE
 (OUT/'gallery').mkdir(exist_ok=True)
 (OUT/'navigation-v14').mkdir(exist_ok=True)
+(OUT/'gallery-mobile').mkdir(exist_ok=True)
 
 # Descriptions are based on public repository metadata, existing showcase docs, or the public BATU landing page.
 PROJECTS=[
@@ -66,6 +67,16 @@ def project(slug,name,category,lines,stack,kind,featured):
     b+=t(17,h-32,stack,11 if featured else 10,GOLD,550,True)
     b+=t(17,h-13,'EXPLORE ↗',10,IVORY,600,True)
     svg('gallery/project-'+slug+'.svg',w,h,b,name+' — '+ ' '.join(lines))
+def mobile_project(slug,name,category,lines,stack,kind,featured):
+    # Same project and link, shorter image typography at mobile widths.
+    w,h=490,160
+    b=rect(.5,.5,w-1,h-1,PANEL,LINE,11)+rect(1,1,4,h-2,GOLD,'none',2)
+    b+=icon(kind,18,18,45)
+    b+=t(76,46,category,20,GOLD,700,True)
+    # Compact names fit the 490-wide artboard and remain legible at half-width.
+    b+=t(21,107,name,36 if len(name)<16 else 31,IVORY,800)
+    b+=path('M451 125h17v17m0 -17 -17 17',GOLD,width=2.1)
+    svg('gallery-mobile/project-'+slug+'.svg',w,h,b,name+' — '+' '.join(lines))
 def heading():
     b=rect(.5,.5,999,57,PANEL,LINE,8)+path('M17 15L7 41 M29 15L19 41',GOLD,width=2.4)+t(43,37,'Product collection',24,IVORY,800)+t(980,35,'SELECTED WORK',12,GOLD,600,True,'text-anchor="end"')
     svg('gallery/heading.svg',1000,58,b,'Product collection — selected projects')
@@ -73,5 +84,7 @@ def main():
     heading()
     for slug,label in BUTTONS.items():button(slug,label)
     for slug,label in NAV_LABELS.items():navigation_button(slug,label)
-    for p in PROJECTS:project(*p)
+    for p in PROJECTS:
+        project(*p)
+        mobile_project(*p)
 if __name__=='__main__':main()

@@ -6,6 +6,19 @@ Arabic-first software, real product workflows and documented implementation deci
 
 [Back to my profile](https://github.com/moatazsmohamed) · [Project atlas](#project-atlas) · [Developer tools](#arabic-intl)
 
+## BATU Talent Hub
+
+**Arabic-first student skills and opportunity marketplace · independent academic project**
+
+- **Problem:** student skills, peer services, quick work and opportunities can be scattered across different university groups.
+- **Solution:** the public interface offers talent discovery, services, jobs, projects, community, quick gigs and auctions. The public homepage describes a four-step workflow: register with a university email, publish or browse, send a request, deliver and rate.
+- **Product decision:** make Arabic discovery and student-oriented workflows central. The project is independent and does not claim official university endorsement.
+- **Evidence and limits:** the public landing page was inspected on 28 December 2026. The screenshot is real; no usage, conversion, production performance or private system implementation is inferred from it.
+
+<p align="center"><a href="https://batu-hub.vercel.app/"><img src="../assets/blueprint/showcase/batu-public.jpg" width="760" alt="Actual BATU Talent Hub public home page"></a></p>
+
+[Public site](https://batu-hub.vercel.app/) · [Product screens](PROJECT-SCREENS.md#batu-talent-hub). Source remains private.
+
 ## MOTRIX HUB
 
 **Digital operations center · internal single-operator application**
@@ -69,6 +82,8 @@ Students, faculty, project supervisors and university administrators need a shar
 [Public showcase](https://github.com/moatazsmohamed/sanad-showcase) · [Live website](https://sanad-academic.vercel.app)
 
 ## Project atlas
+
+[Actual public product screens](PROJECT-SCREENS.md) · [Public status and release observations](../assets/blueprint/showcase/status.md)
 
 More projects across team operations, business workflows, education, games and developer infrastructure.
 

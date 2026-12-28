@@ -1,0 +1,17 @@
+{
+  "name": "Moataz Mohamed / Alexandria Blueprint",
+  "version": "24",
+  "colors": {
+    "gold": "#F4C94E",
+    "canvas": "#0E1215",
+    "panel": "#12171C",
+    "text": "#F5F0DE",
+    "muted": "#B5B2A6",
+    "border": "#3B3E40"
+  },
+  "navigation": {"width": 164, "height": 34, "radius": 7},
+  "font": {"sans": "system-ui, sans-serif", "mono": "ui-monospace, monospace"},
+  "motion": {"reducedMotion": "static", "decorativeDurationSeconds": [6, 12]},
+  "timeZone": "Africa/Cairo",
+  "clock": "24-hour"
+}

@@ -21,13 +21,13 @@ def phase(now):
     hour=local.hour+local.minute/60
     return local, noon-half <= hour < noon+half
 
-def scene(now, light=False):
+def scene(now, light=False, still=False):
     local,day=phase(now)
     bg,ink,dim,border,accent=('#F7F1E2','#202C31','#52605D','#C5B999','#8D6500') if light else ('#10151B','#F5F0DE','#AEB8B7','#3B4446',GOLD)
     b=rect(0,0,1000,240,bg,border,12)
     b+='<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="'+border+'" stroke-width=".6" opacity=".4"/></pattern><radialGradient id="glow"><stop stop-color="'+accent+'" stop-opacity=".32"/><stop offset="1" stop-color="'+accent+'" stop-opacity="0"/></radialGradient></defs>'
     b+=rect(12,12,976,216,'url(#grid)','none',10)
-    b+='<style>.wave{animation:wave 9s ease-in-out infinite}.beacon{animation:beacon 6s ease-in-out infinite;transform-origin:663px 43px}.boat{animation:bob 5s ease-in-out infinite}@keyframes wave{50%{transform:translateX(7px)}}@keyframes beacon{50%{opacity:.16;transform:scaleX(.7)}}@keyframes bob{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.wave,.beacon,.boat{animation:none}}</style>'
+    if not still:b+='<style>.wave{animation:wave 9s ease-in-out infinite}.beacon{animation:beacon 6s ease-in-out infinite;transform-origin:663px 43px}.boat{animation:bob 5s ease-in-out infinite}@keyframes wave{50%{transform:translateX(7px)}}@keyframes beacon{50%{opacity:.16;transform:scaleX(.7)}}@keyframes bob{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.wave,.beacon,.boat{animation:none}}</style>'
     b+=t(25,35,'ALEXANDRIA  /  LOCAL TIME',12,accent,700,True)
     b+=t(24,79,'Pharos after hours' if not day else 'Mediterranean daylight',30,ink,800)
     b+=t(25,110,local.strftime('%H:%M')+'  EGYPT LOCAL TIME',20,accent,700,True)
@@ -49,11 +49,20 @@ def scene(now, light=False):
     for y in [73,94,119]: b+=rect(658,y,10,10,accent,'none',2)
     b+=path('M790 166V141H803V134H814V141H825V121H839V112H852V121H866V112H879V121H892V141H905V134H917V141H932V166Z',accent,bg,1.6)
     b+=path('M839 134H879 M801 150H923 M856 166V150H866V166',accent,width=.9)
+    # Architectural linework: courses, arched apertures, parapets, foundations.
+    for yy in (72,79,91,98,108,126,143,154):
+        b+=path(f'M646 {yy}H680' if yy<110 else f'M619 {yy}H706',dim,width=.55,extra='opacity=".52"')
+    for xx in (806,836,881,909):
+        b+=path(f'M{xx} 158v-9q4 -6 8 0v9',dim,width=.8)
+    b+=path('M581 164H747 M785 168H938 M593 169H736 M797 173H925',dim,width=.8,extra='opacity=".7"')
+    b+=path('M650 43H676 M653 35H673 M655 47V62 M671 47V62',dim,width=.8)
+    b+=circle(663,48,3,accent)
+    b+=path('M456 173H967',border,width=.7,extra='stroke-dasharray="5 4" opacity=".55"')
     b+=path('M466 171L533 168 568 172 603 164 638 172 677 167 712 172 751 164 793 172 826 167 870 170 903 166 972 174',accent,width=1.1)
     b+='<g class="wave">'+''.join(path(f'M{476+i*88} {183+j*13}q20 -6 40 0t40 0',dim,width=.8) for j in range(3) for i in range(5))+'</g>'
     b+='<g class="boat">'+path('M755 180H790L784 186H762Z M772 178V155L787 178Z',accent,bg,1.2)+'</g>'
     b+=t(968,222,'PHAROS · QAITBAY · MEDITERRANEAN',10,dim,600,True,'text-anchor="end"')
-    svg('ultimate/scene'+('-light' if light else '')+'.svg',1000,240,b,'Alexandria artwork, '+('daylight' if day else 'night')+', scheduled local-time snapshot')
+    svg('ultimate/scene'+('-light' if light else '')+('-still' if still else '')+'.svg',1000,240,b,'Alexandria artwork, '+('daylight' if day else 'night')+', scheduled local-time snapshot')
 
 def aggregate(rows):
     counts=Counter(); n=0
@@ -93,7 +102,9 @@ def main():
     a=p.parse_args()
     now=datetime.fromisoformat(a.at) if a.at else datetime.now(timezone.utc)
     if now.tzinfo is None: p.error('--at requires timezone')
-    for light in [False,True]:scene(now,light)
+    for light in [False,True]:
+        scene(now,light)
+        scene(now,light,still=True)
     if not a.scene_only:
         for light in [False,True]:languages(light)
         stills()

@@ -18,3 +18,23 @@ The original geometric monogram combines two **M** forms (Moataz Mohamed) and a 
 The profile uses standard GitHub links and disclosures. SVG artwork supplies the identity and decorative animation, not embedded JavaScript. GitHub's own profile navigation and contact links remain native.
 
 [Back to profile](https://github.com/moatazsmohamed)
+
+## Shared identity package (V22)
+
+[Machine-readable brand tokens](BRAND-TOKENS.json) provide a single palette, typography, compact navigation dimensions, motion guidance and Cairo clock convention. The following CSS variables are a portable equivalent for the personal portfolio and related personal domains; individual product brands remain independent.
+
+```css
+:root {
+  --brand-gold: #F4C94E;
+  --brand-canvas: #0E1215;
+  --brand-panel: #12171C;
+  --brand-text: #F5F0DE;
+  --brand-muted: #B5B2A6;
+  --brand-border: #3B3E40;
+}
+@media (prefers-reduced-motion: reduce) {
+  .decorative-motion { animation: none; }
+}
+```
+
+Use the original MM/Pharos mark for personal identity; do not recolor or override separate product identities. These tokens are published in the profile repository for reuse. External sites must explicitly adopt them; this file does not imply they have already migrated.

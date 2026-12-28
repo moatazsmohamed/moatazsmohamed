@@ -61,3 +61,7 @@ To render the whole profile, run `python scripts/build_blueprint.py` then `pytho
 
 
 [Public project atlas — 23 repository profiles](PUBLIC-PROJECT-ATLAS.md). Private and personal repositories are not included.
+
+## V17 / V21 observations
+
+[Public project status and release observations](../assets/blueprint/showcase/status.md) are refreshed on the daily GitHub Actions run and profile updates. The fixed allowlist checks selected public websites and product screenshot sources; network errors and restricted responses are not misclassified as confirmed downtime. Private repositories are never queried for public display.

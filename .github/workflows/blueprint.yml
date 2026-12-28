@@ -14,6 +14,8 @@ on:
       - 'scripts/refresh_intelligence.py'
       - 'scripts/test_intelligence.py'
       - 'experiments/**'
+      - 'docs/**'
+      - 'assets/blueprint/showcase/**'
       - 'scripts/refresh_blueprint.py'
       - '.github/workflows/blueprint.yml'
 permissions:
@@ -37,6 +39,11 @@ jobs:
         run: |
           python scripts/refresh_blueprint.py
           python scripts/build_lower.py
+      - name: Refresh public project links and credential evidence
+        if: github.event_name != 'schedule' || github.event.schedule == '17 4 * * *'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/refresh_showcase.py
       - name: Build final artwork and accessibility alternatives
         run: |
           if [ '${{ github.event.schedule }}' = '17 10,16,22 * * *' ]; then
@@ -50,6 +57,7 @@ jobs:
           python scripts/build_gallery.py
           python scripts/test_elite.py
           python scripts/test_gallery.py
+          python scripts/test_showcase.py
           python scripts/test_intelligence.py
           python scripts/test_engineering.py
           python scripts/test_ultimate.py
