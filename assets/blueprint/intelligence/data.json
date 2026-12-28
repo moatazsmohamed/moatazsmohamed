@@ -685,9 +685,9 @@
         "ESLint"
       ],
       "languages": {
-        "TypeScript": 42208,
-        "JavaScript": 16615,
-        "CSS": 8418
+        "TypeScript": 68588,
+        "JavaScript": 21547,
+        "CSS": 12944
       },
       "checked_at": "2026-12-28",
       "stale": false
