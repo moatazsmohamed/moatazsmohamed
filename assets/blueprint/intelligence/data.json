@@ -1017,11 +1017,11 @@
       },
       {
         "month": "2026-12",
-        "count": 4431,
+        "count": 4432,
         "observed_days": 28
       }
     ],
-    "total": 6668
+    "total": 6669
   },
   "engineering": {
     "as_of": "2026-12-28",
@@ -1100,7 +1100,7 @@
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
-          "state": "pending",
+          "state": "passed",
           "count": 1,
           "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52309528388"
         },
@@ -1118,7 +1118,7 @@
         "manifest": "0.1.0",
         "stale": false,
         "ci": {
-          "state": "pending",
+          "state": "passed",
           "count": 1,
           "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52309445911"
         },

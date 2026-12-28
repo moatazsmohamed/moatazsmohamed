@@ -77,7 +77,7 @@
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
-        "state": "pending",
+        "state": "passed",
         "count": 1,
         "url": "https://github.com/moatazsmohamed/nexo-game/actions/runs/52309528388"
       },
@@ -95,7 +95,7 @@
       "manifest": "0.1.0",
       "stale": false,
       "ci": {
-        "state": "pending",
+        "state": "passed",
         "count": 1,
         "url": "https://github.com/moatazsmohamed/fullstack-starter/actions/runs/52309445911"
       },
