@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "github": {
     "repositories": 7,
     "stars": 13,
     "forks": 0,
-    "checked_at": "2026-12-30",
+    "checked_at": "2026-12-31",
     "stale": false
   },
   "npm": {
-    "downloads": 1317,
-    "start": "2026-11-30",
-    "end": "2026-12-29",
-    "checked_at": "2026-12-30",
+    "downloads": 1335,
+    "start": "2026-12-01",
+    "end": "2026-12-30",
+    "checked_at": "2026-12-31",
     "stale": false
   },
   "heads": [
@@ -40,15 +40,15 @@
     {
       "slug": "nexo-game",
       "label": "NEXO",
-      "head": "f8e697e6dbbcee4ff973170d892dfb4292ee80e5",
-      "date": "2026-12-30",
+      "head": "e8b4aa3fd74f89d30fecd7601595cda94ab2ca7f",
+      "date": "2026-12-31",
       "stale": false
     },
     {
       "slug": "fullstack-starter",
       "label": "Fullstack Starter",
-      "head": "56d90a700ce301d3e1a2bdfc11fccc80a39e9d54",
-      "date": "2026-12-30",
+      "head": "1bca601b17d192a33b7fdf9b2a5de8d096f60f0a",
+      "date": "2026-12-31",
       "stale": false
     },
     {
