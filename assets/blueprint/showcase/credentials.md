@@ -1,6 +1,6 @@
 # Credential evidence
 
-Source: [public credential register](https://moatazsmohamed.github.io/certificates/). Observed 2026-12-31 12:25 UTC.
+Source: [public credential register](https://moatazsmohamed.github.io/certificates/). Observed 2027-01-01 12:53 UTC.
 
 **28 listed credentials · 20 with public issuer links · 8 without a public link.**
 
