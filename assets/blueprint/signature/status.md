@@ -1,6 +1,6 @@
 # Signature Lab — public telemetry
 
-Snapshot: 2027-01-01. Metadata only; no private repository or account data.
+Snapshot: 2027-01-02. Metadata only; no private repository or account data.
 
 ## Public activity radar
 
@@ -20,6 +20,6 @@ Stars and forks are totals across the seven selected public repositories (not al
 npm downloads are requests for arabic-intl in the reported date window; they are not unique installs or developers.
 
 - GitHub: stale snapshot; repositories: 7, stars: 13, forks: 0, checked_at: 2026-12-31
-- npm: downloads: 1349, start: 2026-12-02, end: 2026-12-31, checked_at: 2027-01-01
+- npm: downloads: 1355, start: 2026-12-03, end: 2027-01-01, checked_at: 2027-01-02
 
 Data refreshes through the existing scheduled profile workflow. An API failure retains the last observation and labels it stale.

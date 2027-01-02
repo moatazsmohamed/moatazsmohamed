@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "github": {
     "repositories": 7,
     "stars": 13,
@@ -9,10 +9,10 @@
     "stale": true
   },
   "npm": {
-    "downloads": 1349,
-    "start": "2026-12-02",
-    "end": "2026-12-31",
-    "checked_at": "2027-01-01",
+    "downloads": 1355,
+    "start": "2026-12-03",
+    "end": "2027-01-01",
+    "checked_at": "2027-01-02",
     "stale": false
   },
   "heads": [
